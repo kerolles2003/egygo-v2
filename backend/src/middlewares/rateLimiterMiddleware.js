@@ -55,3 +55,32 @@ export const passwordResetLimiter = rateLimit({
   },
   statusCode: HTTP_STATUS.TOO_MANY_REQUESTS,
 });
+
+/**
+ * AI chat limiter - per signed-in user (or per IP for guests):
+ * 10 messages per minute and 100 per day, to stay inside the free LLM quotas.
+ */
+const chatKey = (req) => (req.userId ? `user:${req.userId}` : `ip:${req.ip}`);
+const chatLimitMessage = {
+  success: false,
+  source: "none",
+  reply: "You're sending messages too fast. Please wait a moment. / استنى شوية وجرب تاني.",
+};
+export const chatBurstLimiter = rateLimit({
+  windowMs: 60 * 1000,
+  max: 10,
+  keyGenerator: chatKey,
+  message: chatLimitMessage,
+  statusCode: HTTP_STATUS.TOO_MANY_REQUESTS,
+  standardHeaders: true,
+  legacyHeaders: false,
+});
+export const chatDailyLimiter = rateLimit({
+  windowMs: 24 * 60 * 60 * 1000,
+  max: 100,
+  keyGenerator: chatKey,
+  message: chatLimitMessage,
+  statusCode: HTTP_STATUS.TOO_MANY_REQUESTS,
+  standardHeaders: true,
+  legacyHeaders: false,
+});

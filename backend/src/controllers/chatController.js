@@ -143,6 +143,16 @@ export const aiChat = async (req, res) => {
         message: "Message is required",
       });
     }
+    if (message.length > aiChatService.MAX_MESSAGE_LENGTH) {
+      return res.status(HTTP_STATUS.BAD_REQUEST).json({
+        success: false,
+        source: "none",
+        reply: `Message is too long (max ${aiChatService.MAX_MESSAGE_LENGTH} characters).`,
+      });
+    }
+    if (history != null && (!Array.isArray(history) || history.length > 100)) {
+      return res.status(HTTP_STATUS.BAD_REQUEST).json({ success: false, message: "Invalid history" });
+    }
 
     // Process chat through AI service with history
     const result = await aiChatService.processAIChat(message, history || []);

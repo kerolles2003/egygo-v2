@@ -1,5 +1,6 @@
 import express from "express";
-import { authenticate } from "../middlewares/authMiddleware.js";
+import { authenticate, optionalAuth } from "../middlewares/authMiddleware.js";
+import { chatBurstLimiter, chatDailyLimiter } from "../middlewares/rateLimiterMiddleware.js";
 import * as chatController from "../controllers/chatController.js";
 
 const router = express.Router();
@@ -32,6 +33,6 @@ router.get("/:tripId/access", authenticate, chatController.checkChatAccess);
  * @desc    AI Tour Guide Chat (Nefertiti)
  * @access  Public
  */
-router.post("/", chatController.aiChat);
+router.post("/", optionalAuth, chatBurstLimiter, chatDailyLimiter, chatController.aiChat);
 
 export default router;

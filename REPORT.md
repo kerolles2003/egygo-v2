@@ -10,7 +10,7 @@ EgyGo is a monorepo with two deployable parts:
 | Web app | `frontend/` | Next.js 15 (server-rendered), React 19 | Render Web Service (`next start`) |
 | Database | — | MongoDB | MongoDB Atlas (free M0) |
 
-External services: Cloudinary (images), Brevo (transactional email, HTTP API), Stripe (payments + webhook), Agora (calls), Google Gemini (AI chat), Firebase Cloud Messaging (optional push).
+External services: Cloudinary (images), Brevo (transactional email, HTTP API), Stripe (payments + webhook), Agora (calls), Google Gemini + Groq fallback (AI chat, both free tiers), Firebase Cloud Messaging (optional push).
 
 The frontend has 12 server-rendered routes and an `/api` rewrite, so it needs `next start`; a static export is not possible.
 
@@ -25,7 +25,7 @@ The frontend has 12 server-rendered routes and an `/api` rewrite, so it needs `n
 | Security | OTP codes are logged to the console and returned in the register response **only when `NODE_ENV=development`** (previously always, including production) | On a public deployment anyone could otherwise verify an email address they don't own |
 | Firebase | `firebase.js` reads `FIREBASE_SERVICE_ACCOUNT` (raw JSON or base64) **or** `FIREBASE_PROJECT_ID`/`FIREBASE_CLIENT_EMAIL`/`FIREBASE_PRIVATE_KEY`; if missing or invalid: a warning, push disabled, no crash. `notificationService` skips push when disabled | Previously the server crashed without Firebase vars |
 | CORS / proxy | `FRONTEND_URL` accepts a comma-separated list (REST and Socket.IO); `app.set("trust proxy", 1)` | Several frontend origins; correct client IPs for rate limiting on Render |
-| AI chat | `gemini-2.5-flash` tried first (older preview models kept as fallbacks) | Retired preview models slowed the first reply |
+| AI chat | Rewritten assistant (`backend/src/services/aiChatService.js`): **Gemini function calling** (`gemini-flash-lite-latest`, then `gemini-flash-latest`, via `@google/genai`; Google's aliases, so retired model versions don't break it) replaces keyword intent detection. Read-only MongoDB tools: `searchPlaces(query, province?, category?)`, `getProvince(slug)`, `listGuides(province?, language?)` (public guide fields only: name, languages, price/hour, rating, profile page), `getFaq(question)` (FAQ collection + built-in "how EgyGo works" facts). Multi-turn memory (last 10 messages, ≤ 6000 chars). System prompt: answer in the user's language, only tool facts for places/guides/prices, admit unknowns, short answers, link pages like `/Governorate/{slug}`. **Free fallback: Groq** (`openai/gpt-oss-120b`, OpenAI-compatible API) with the same tools when Gemini errors/times out/is rate limited; skipped with a warning if `GROQ_API_KEY` is missing. Retired Gemini models removed. Protections: 1000-char message limit, 20 s timeout per model call, max 4 tool rounds, per-user (or per-IP for guests) limits of 10 messages/minute and 100/day | Answers were stateless, missed Arabic questions and only knew places |
 | Data | `npm run seed` (`src/seed/seedPlaces.js`) and `backend/data/` (27 governorates, 307 places), idempotent | Fresh databases were empty |
 | Frontend | Fallback backend URL changed from a dead host to `http://localhost:5001` | A missing env var fails visibly in development |
 | Config | `backend/.env.example`, `frontend/.env.example`, `render.yaml` | Documented configuration and a Blueprint |
@@ -56,7 +56,7 @@ The frontend has 12 server-rendered routes and an `/api` rewrite, so it needs `n
 | CORS: allowed origin passes (REST + Socket.IO), unknown origin blocked, comma-separated list honoured | ✅ |
 | Firebase config: none / raw JSON / base64 / three vars / invalid | ✅ Enabled only with valid credentials, never crashes |
 | Frontend `npm run build` and `next start`: all main routes 200 (including `/reset-password` with and without a token), unknown route 404, `/api` rewrite → backend, server-rendered pages show live data | ✅ |
-| AI chat `POST /api/chat` | ✅ (database answers; Gemini needs `GEMINI_API_KEY`) |
+| AI chat `POST /api/chat` | ✅ 10 questions (Arabic + English, follow-ups, guide search, booking FAQ, off-topic, unknown place) answered correctly from tools, both on Gemini (Flash-Lite) and Groq-only (`gpt-oss-120b`). Gemini Flash often returned 503 "high demand", so Lite is tried first; links to non-existent pages are removed from replies |
 
 Not testable without real keys: real email delivery via Brevo, Cloudinary uploads, Stripe checkout/webhook, Agora calls, Gemini answers, push. The new reset page was verified by build, routing and the API flow, not by visual browser testing.
 
@@ -65,9 +65,11 @@ Not testable without real keys: real email delivery via Brevo, Cloudinary upload
 2. `forgot-password` in **production** returns 500 if email sending fails, but 200 for unknown emails. During an email outage this reveals whether an account exists.
 3. The "Resend code" link on the OTP screen is a placeholder (`alert(...)`); the API endpoint `/api/auth/resend-otp` exists.
 4. The auth rate limit is strict: 5 requests per 15 minutes per IP, shared by register/login/forgot/reset.
-5. The FAQ collection used by the AI chat starts empty (answers fall through to database search and Gemini).
-6. `backend/package.json` scripts `seed:trips` and `test:e2e*` point to a `scripts/` folder that is not in the repository.
-7. Mongoose logs duplicate-index warnings (harmless).
+5. The FAQ and Guide collections start empty, so the AI chat answers "how EgyGo works" from built-in platform info and reports that no verified guides exist yet.
+6. The seeded place data labels ticket prices as USD, but many values look like EGP (e.g. Grand Egyptian Museum "400 USD"); the AI chat repeats them as stored.
+7. Free-tier AI quotas are small (Groq `gpt-oss-120b`: 8K tokens/minute; Gemini daily per-model limits). The chat is rate limited per user (10/min, 100/day); under heavy use it shows a short "assistant unavailable" message.
+8. `backend/package.json` scripts `seed:trips` and `test:e2e*` point to a `scripts/` folder that is not in the repository.
+9. Mongoose logs duplicate-index warnings (harmless).
 
 ## 5. Deploying on Render
 
@@ -99,7 +101,8 @@ URLs assume the default service names. If Render adds a suffix (e.g. `egygo-api-
 | `STRIPE_SECRET_KEY` | payments | Stripe Dashboard → Developers → API keys (test mode: `sk_test_…`) |
 | `STRIPE_WEBHOOK_SECRET` | payments | Stripe webhook endpoint signing secret (§5.4) |
 | `AGORA_APP_ID`, `AGORA_APP_CERTIFICATE` | calls | console.agora.io → project (App ID + Token mode) |
-| `GEMINI_API_KEY` | AI chat | aistudio.google.com → Get API key |
+| `GEMINI_API_KEY` | AI chat (primary, Gemini Flash-Lite → Flash) | aistudio.google.com → Get API key |
+| `GROQ_API_KEY` | AI chat fallback (optional, `openai/gpt-oss-120b`) | console.groq.com → API Keys |
 | `FIREBASE_SERVICE_ACCOUNT` | optional | Firebase service-account JSON (one line or base64) |
 
 **egygo-web** (baked in at build time: redeploy after changing)
