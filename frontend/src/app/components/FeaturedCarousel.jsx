@@ -103,8 +103,14 @@ const FeaturedCarousel = () => {
                                         alt={item.title}
                                         fill
                                         className={styles.image}
-                                        // Add error handling for images if using external URLs
-                                        onError={(e) => { e.target.src = '/images/destination/placeholder.jpg'; }}
+                                        // Fall back once to a local image; the guard prevents an error -> retry loop
+                                        onError={(e) => {
+                                            const img = e.currentTarget;
+                                            if (img.dataset.fallback) return;
+                                            img.dataset.fallback = '1';
+                                            img.srcset = '';
+                                            img.src = '/images/destination/Giza.jpeg';
+                                        }}
                                     />
                                 </div>
 

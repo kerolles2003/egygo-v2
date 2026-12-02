@@ -225,7 +225,12 @@ export default function GuideDetailsPage() {
                                                     src={doc.url}
                                                     alt={doc.type}
                                                     className={styles.documentImage}
-                                                    onError={(e) => { e.target.src = '/assets/images/placeholder-document.png'; }}
+                                                    onError={(e) => {
+                                                        // Try the fallback once only (prevents an error -> retry loop)
+                                                        if (e.currentTarget.dataset.fallback) return;
+                                                        e.currentTarget.dataset.fallback = '1';
+                                                        e.currentTarget.src = '/assets/images/placeholder-document.png';
+                                                    }}
                                                 />
                                             </div>
                                             <div className={styles.documentDetails}>

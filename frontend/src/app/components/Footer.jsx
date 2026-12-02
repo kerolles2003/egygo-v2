@@ -58,11 +58,7 @@ const Footer = () => {
           <div className={styles.linkColumn}>
             <h3>Explore</h3>
             <ul className={styles.linkList}>
-              <li><Link href="/attractions">Attractions</Link></li>
-              <li><Link href="/hotels">Hotels</Link></li>
-              <li><Link href="/restaurants">Restaurants</Link></li>
-              <li><Link href="/events">Events</Link></li>
-              <li><Link href="/itineraries">Itineraries</Link></li>
+              <li><Link href="/ExploreDestinations">Attractions</Link></li>
             </ul>
           </div>
 
@@ -70,11 +66,7 @@ const Footer = () => {
           <div className={styles.linkColumn}>
             <h3>Information</h3>
             <ul className={styles.linkList}>
-              <li><Link href="/visitor-info">Visitor Info</Link></li>
-              <li><Link href="/blog">Blog</Link></li>
-              <li><Link href="/map">Map</Link></li>
-              <li><Link href="/contact">Contact Us</Link></li>
-              <li><Link href="/about">About Us</Link></li>
+              <li><Link href="/AboutUs">About Us</Link></li>
             </ul>
           </div>
 
@@ -134,11 +126,6 @@ const Footer = () => {
         {/* Bottom Bar */}
         <div className={styles.bottomBar}>
           <div>&copy; 2024 Egypt Tourism. All rights reserved.</div>
-          <div className={styles.bottomLinks}>
-            <Link href="/privacy">Privacy Policy</Link>
-            <Link href="/terms">Terms of Service</Link>
-            <Link href="/sitemap">Sitemap</Link>
-          </div>
         </div>
 
       </div>
