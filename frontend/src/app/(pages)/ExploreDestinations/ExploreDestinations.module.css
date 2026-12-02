@@ -1,0 +1,641 @@
+/* === MODERN PREMIUM TRAVEL PLATFORM DESIGN === */
+/* Color Palette: Primary #00797C, Secondary #0A2342, Accent #F2C94C */
+
+/* --- Hero Section --- */
+.heroSection {
+  position: relative;
+  min-height: 500px;
+  background: linear-gradient(135deg, #0A2342, #00797C);
+  background-size: cover;
+  background-position: center;
+  padding: 150px 0 80px 0;
+  margin-bottom: 4rem;
+  overflow: hidden;
+}
+
+.heroSection::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(10, 35, 66, 0.3);
+  backdrop-filter: blur(1px) saturate(180%);
+  -webkit-backdrop-filter: blur(8px) saturate(180%);
+  z-index: 1;
+}
+
+.heroContent {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: white;
+  animation: fadeInUp 1s ease-out;
+}
+
+.heroTitle {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 700;
+  margin-bottom: 1rem;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  letter-spacing: -0.02em;
+}
+
+.heroSubtitle {
+  font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+  font-weight: 300;
+  opacity: 0.9;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --- Section Styling --- */
+.section {
+  margin-bottom: 5rem;
+}
+
+.sectionTitle {
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  font-weight: 700;
+  color: #0A2342;
+  margin-bottom: 0;
+  position: relative;
+}
+
+/* --- Governorate Header with Search --- */
+.governorateHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+/* --- Compact Search Bar --- */
+.searchBarContainer {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 30px;
+  padding: 4px 16px;
+  box-shadow: 0 4px 15px rgba(0, 121, 124, 0.1);
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+  max-width: 350px;
+  min-width: 280px;
+}
+
+.searchBarContainer:focus-within {
+  box-shadow: 0 6px 20px rgba(0, 121, 124, 0.15);
+  border-color: #00797C;
+}
+
+.searchIcon {
+  font-size: 1.2rem;
+  margin-right: 8px;
+  color: #00797C;
+  transition: transform 0.3s ease;
+}
+
+.searchBarContainer:focus-within .searchIcon {
+  transform: scale(1.05);
+}
+
+.searchInput {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 0.95rem;
+  padding: 8px 4px;
+  color: #0A2342;
+  background: transparent;
+}
+
+.searchInput::placeholder {
+  color: #9ca3af;
+  font-weight: 400;
+}
+
+.clearButton {
+  background: #f3f4f6;
+  border: none;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #6b7280;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+  margin-left: 6px;
+  flex-shrink: 0;
+}
+
+.clearButton:hover {
+  background: #e5e7eb;
+  color: #374151;
+  transform: rotate(90deg);
+}
+
+.searchResults {
+  text-align: left;
+  margin-top: 0.5rem;
+  margin-bottom: 1.5rem;
+  color: #6c757d;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* --- No Results State --- */
+.noResults {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  margin-top: 2rem;
+}
+
+.noResultsIcon {
+  font-size: 4rem;
+  margin-bottom: 1.5rem;
+  opacity: 0.5;
+}
+
+.noResultsTitle {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #0A2342;
+  margin-bottom: 0.5rem;
+}
+
+.noResultsText {
+  font-size: 1.1rem;
+  color: #6c757d;
+  margin-bottom: 0;
+}
+
+.clearSearchLink {
+  background: none;
+  border: none;
+  color: #00797C;
+  text-decoration: underline;
+  cursor: pointer;
+  font-weight: 600;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.clearSearchLink:hover {
+  color: #0A2342;
+}
+
+/* --- CTA Link --- */
+.ctaLink {
+  color: #F2C94C;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.ctaLink:hover {
+  color: #e6b800;
+  text-decoration: none;
+  transform: translateX(4px);
+}
+
+.ctaLink::after {
+  content: '→';
+  transition: transform 0.3s ease;
+}
+
+.ctaLink:hover::after {
+  transform: translateX(4px);
+}
+
+/* --- Destination Cards --- */
+.destinationCard {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  position: relative;
+}
+
+.destinationCard::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, transparent, rgba(0, 121, 124, 0.02));
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: 1;
+}
+
+.destinationCard:hover {
+  transform: scale(1.02) translateY(-8px);
+  box-shadow: 0 20px 48px rgba(0, 121, 124, 0.15);
+}
+
+.destinationCard:hover::before {
+  opacity: 1;
+}
+
+.cardImageWrapper {
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px 16px 0 0;
+}
+
+/* --- Image Skeleton Loader --- */
+.imageSkeleton {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 250px;
+  background: linear-gradient(90deg, #e0e0e0 25%, #f0f0f0 50%, #e0e0e0 75%);
+  background-size: 200% 100%;
+  z-index: 10;
+}
+
+.skeletonShimmer {
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.6) 50%,
+    transparent 100%
+  );
+  animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    left: -100%;
+  }
+  100% {
+    left: 100%;
+  }
+}
+
+.imageHidden {
+  opacity: 0;
+  transition: opacity 0.4s ease-in;
+}
+
+.imageVisible {
+  opacity: 1;
+  transition: opacity 0.4s ease-in;
+}
+
+.cardImage {
+  object-fit: cover;
+  height: 250px;
+  width: 100%;
+  transition: transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.destinationCard:hover .cardImage {
+  transform: scale(1.08);
+}
+
+.cardImageOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(180deg, transparent 0%, rgba(10, 35, 66, 0.1) 100%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.destinationCard:hover .cardImageOverlay {
+  opacity: 1;
+}
+
+.cardBody {
+  padding: 1.75rem;
+  position: relative;
+  z-index: 2;
+}
+
+.cardTitle {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  color: #0A2342;
+  line-height: 1.3;
+}
+
+.cardText {
+  font-size: 1rem;
+  color: #64748b;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+/* --- Governorate Tiles with Cover Image --- */
+.governorateTile {
+  border-radius: 16px;
+  transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+  height: 100%;
+  min-height: 280px;
+}
+
+.governorateTile:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 16px 40px rgba(0, 121, 124, 0.2);
+}
+
+.tileImageWrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 280px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+}
+
+.tileOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(10, 35, 66, 0.3);
+  backdrop-filter: blur(1px) saturate(180%);
+  -webkit-backdrop-filter: blur(8px) saturate(180%);
+  transition: all 0.3s ease;
+  z-index: 1;
+}
+
+.governorateTile:hover .tileOverlay {
+  background: rgba(10, 35, 66, 0.4);
+  backdrop-filter: blur(5px) saturate(200%);
+  -webkit-backdrop-filter: blur(10px) saturate(200%);
+}
+
+.tileContent {
+  position: relative;
+  z-index: 2;
+  padding: 1.5rem;
+  color: white;
+  width: 100%;
+  text-align: left;
+}
+
+
+
+
+
+.tileTitle {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: white;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+}
+
+.tileDesc {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.4;
+  text-align: left;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+  font-weight: 400;
+  margin: 0;
+}
+
+/* Enhanced Governorate Tile Colors */
+.tileDefault {
+  background: linear-gradient(135deg, #f8fafc, #e2e8f0);
+}
+
+.tileGiza {
+  background: linear-gradient(135deg, #ecfdf5, #d1fae5);
+  border-color: rgba(34, 197, 94, 0.2);
+}
+
+.tileCairo {
+  background: linear-gradient(135deg, #fffbeb, #fef3c7);
+  border-color: rgba(245, 158, 11, 0.2);
+}
+
+.tileAlexandria {
+  background: linear-gradient(135deg, #eff6ff, #dbeafe);
+  border-color: rgba(59, 130, 246, 0.2);
+}
+
+.tileLuxor {
+  background: linear-gradient(135deg, #fff7ed, #fed7aa);
+  border-color: rgba(249, 115, 22, 0.2);
+}
+
+.tileAswan {
+  background: linear-gradient(135deg, #f9fafb, #f3f4f6);
+  border-color: rgba(107, 114, 128, 0.2);
+}
+
+.tileSharm {
+  background: linear-gradient(135deg, #fdf2f8, #fce7f3);
+  border-color: rgba(236, 72, 153, 0.2);
+}
+
+/* --- See More Button --- */
+.seeMoreBtn {
+  background: linear-gradient(135deg, #00797C, #0A2342);
+  color: white;
+  border: none;
+  padding: 14px 40px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 121, 124, 0.3);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.seeMoreBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 121, 124, 0.4);
+  background: linear-gradient(135deg, #0A2342, #00797C);
+  color: white;
+}
+
+.seeMoreBtn:active {
+  transform: translateY(0);
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 768px) {
+  .heroSection {
+    padding: 60px 0;
+    margin-bottom: 3rem;
+  }
+  
+  .heroTitle {
+    font-size: 2.5rem;
+  }
+  
+  .section {
+    margin-bottom: 3rem;
+  }
+  
+  .sectionTitle {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+  }
+  
+  .governorateHeader {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+  }
+  
+  .searchBarContainer {
+    width: 100%;
+    max-width: 100%;
+    min-width: auto;
+  }
+  
+  .cardBody {
+    padding: 1.5rem;
+  }
+  
+  .cardTitle {
+    font-size: 1.25rem;
+  }
+  
+  .governorateTile {
+    min-height: 240px;
+  }
+  
+  .tileImageWrapper {
+    min-height: 240px;
+  }
+  
+  .tileContent {
+    padding: 1.5rem 1rem;
+  }
+}
+  
+
+
+@media (max-width: 576px) {
+  .sectionTitle {
+    font-size: 1.75rem;
+  }
+  
+  .governorateHeader {
+    gap: 1rem;
+  }
+  
+  .searchBarContainer {
+    padding: 4px 14px;
+  }
+  
+  .searchIcon {
+    font-size: 1.1rem;
+    margin-right: 6px;
+  }
+  
+  .searchInput {
+    font-size: 0.9rem;
+    padding: 8px 4px;
+  }
+  
+  .searchInput::placeholder {
+    font-size: 0.85rem;
+  }
+  
+  .clearButton {
+    width: 22px;
+    height: 22px;
+    font-size: 0.9rem;
+  }
+  
+  .searchResults {
+    font-size: 0.85rem;
+  }
+  
+  .noResultsIcon {
+    font-size: 3rem;
+  }
+  
+  .noResultsTitle {
+    font-size: 1.5rem;
+  }
+  
+  .noResultsText {
+    font-size: 1rem;
+  }
+  
+  .cardImage {
+    height: 200px;
+  }
+  
+  .governorateTile {
+    min-height: 220px;
+  }
+  
+  .tileImageWrapper {
+    min-height: 220px;
+  }
+  
+  .tileContent {
+    padding: 1.25rem 1rem;
+  }
+  
+
+  
+  .tileTitle {
+    font-size: 1.25rem;
+  }
+  
+  .tileDesc {
+    font-size: 0.85rem;
+  }
+}

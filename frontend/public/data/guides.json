@@ -1,0 +1,1327 @@
+[
+  { 
+    "id": 1,
+    "slug": "ahmed-ali",
+    "card": {
+      "name": "Ahmed Ali",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face",
+      "rating": 4.9,
+      "reviewsCount": 54,
+      "pricePerHour": 35,
+      "specialization": "Egyptologist – Cairo & Giza"
+    },
+    "filters": {
+      "serviceLocations": ["Cairo", "Giza"],
+      "landmarkSpecialties": [
+        "Pyramids of Giza",
+        "Khan el-Khalili Bazaar",
+        "Egyptian Museum"
+      ],
+      "languages": ["Arabic", "English", "French", "German"],
+      "maxPricePerHour": 35,
+      "minRating": 4.5
+    },
+    "profile": {
+      "aboutMe": "As a seasoned Egyptologist and a proud local of Cairo, I've dedicated my life to unraveling the mysteries of ancient Egypt. My passion lies in bringing history to life, making every stone and hieroglyph tell a story. With over 10 years of experience guiding tourists from across the globe, I specialize in personalized tours of the Giza Pyramids, Khan el-Khalili bazaar, and the Egyptian Museum. I believe in creating unforgettable experiences that connect you deeply with Egypt's vibrant culture and rich heritage. Let's explore together!",
+      "verified": true,
+      "certifications": [
+        "Verified — Cairo University, Faculty of Egyptology",
+        "Licensed by the Egyptian Tourism Authority"
+      ],
+      "languages": ["Arabic", "English", "French", "German"],
+      "hourlyRate": 35,
+      "flashInfo": {
+        "experienceYears": 10,
+        "mainCity": "Cairo",
+        "skills": [
+          "Storytelling",
+          "Photography Assistance",
+          "Private Tour Planning",
+          "Museum Interpretation"
+        ]
+      },
+      "gallery": [
+        "https://images.unsplash.com/photo-1553913861-c0fddf2619ee?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1539650116574-75c0c6d73ab2?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1540979388789-6cee28a1cdc9?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1574267432048-5d164ca306dc?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1568322445389-f64ac2515020?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=800&h=600&fit=crop"
+      ],
+      "reviews": [
+        {
+          "name": "Sarah J.",
+          "rating": 5,
+          "review": "Ahmed made our trip to the pyramids truly magical! His knowledge is incredible, and his stories brought everything to life. Highly recommend!",
+          "date": "2024-02-14"
+        },
+        {
+          "name": "Mark T.",
+          "rating": 5,
+          "review": "Best guide we could have asked for. Fluent in German, very friendly, and tailored the tour perfectly to our interests.",
+          "date": "2024-03-02"
+        },
+        {
+          "name": "Emily R.",
+          "rating": 4,
+          "review": "Great experience with Ahmed. Informative and engaging, though I wished we had more time at the museum.",
+          "date": "2024-04-09"
+        },
+        {
+          "name": "David C.",
+          "rating": 5,
+          "review": "Fantastic! Ahmed's passion for Egypt is contagious. Booking again for our next visit!",
+          "date": "2024-06-21"
+        }
+      ]
+    }
+  },
+
+    {
+      "id": 2,
+      "slug": "mona-samir",
+      "card": {
+        "name": "Ahmde Samir",
+        "avatar": "https://images.unsplash.com/photo-1544723795-3fb6469f5b39?w=400&h=400&fit=crop&crop=face",
+        "rating": 4.8,
+        "reviewsCount": 41,
+        "pricePerHour": 30,
+        "specialization": "Alexandria & Mediterranean Coast"
+      },
+      "filters": {
+        "serviceLocations": ["Alexandria"],
+        "landmarkSpecialties": [
+          "Alexandria Library & Citadel",
+          "Corniche Alexandria"
+        ],
+        "languages": ["Arabic", "English", "Italian"],
+        "maxPricePerHour": 30,
+        "minRating": 4.5
+      },
+      "profile": {
+        "aboutMe": "I was born and raised in Alexandria, the Mediterranean Pearl. I specialize in cultural walking tours, food experiences, and photographic journeys through Alexandria Library, Citadel of Qaitbay, and historic downtown architecture.",
+        "verified": true,
+        "certifications": ["Alexandria University — History & Tourism"],
+        "languages": ["Arabic", "English", "Italian"],
+        "hourlyRate": 30,
+        "flashInfo": {
+          "experienceYears": 7,
+          "mainCity": "Alexandria",
+          "skills": ["Historical Tours", "Food Experience", "Sea Tour Planning"]
+        },
+        "gallery": [
+          "https://images.unsplash.com/photo-1594736797933-d0402ba515df?w=800&h=600&fit=crop",
+          "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=800&h=600&fit=crop",
+          "https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?w=800&h=600&fit=crop",
+          "https://images.unsplash.com/photo-1587222979596-c06e7a49ad67?w=800&h=600&fit=crop",
+          "https://images.unsplash.com/photo-1564659248364-22fcf21b5db2?w=800&h=600&fit=crop",
+          "https://images.unsplash.com/photo-1592753470502-6fdc4ea3a03f?w=800&h=600&fit=crop"
+        ],
+        "reviews": [
+          {
+            "name": "Kevin L.",
+            "rating": 5,
+            "review": "Her storytelling and energy are unmatched. Loved every minute!",
+            "date": "2024-03-18"
+          },
+          {
+            "name": "Marco T.",
+            "rating": 5,
+            "review": "Mona showed us hidden gems in Alexandria that we never would have found. Amazing local knowledge!",
+            "date": "2024-04-12"
+          },
+          {
+            "name": "Sofia R.",
+            "rating": 4,
+            "review": "Great food tour experience! She knows all the best local spots in Alexandria.",
+            "date": "2024-05-08"
+          },
+          {
+            "name": "James P.",
+            "rating": 5,
+            "review": "Perfect guide for Alexandria's historic sites. Very professional and knowledgeable.",
+            "date": "2024-06-15"
+          }
+        ]
+      }
+    }
+,
+  {
+    "id": 1,
+    "slug": "omar-el-sayed",
+    "card": {
+      "name": "Omar El Sayed",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop&crop=face",
+      "rating": 4.9,
+      "reviewsCount": 120,
+      "pricePerHour": 25,
+      "specialization": "Dahab — Blue Hole Diving Experiences"
+    },
+    "filters": {
+      "serviceLocations": ["Dahab"],
+      "landmarkSpecialties": ["Dahab Blue Hole"],
+      "languages": ["Arabic", "English"],
+      "maxPricePerHour": 25,
+      "minRating": 4.5
+    },
+    "profile": {
+      "aboutMe": "Professional diving instructor specializing in Blue Hole and underwater photography. I provide private snorkeling tours with full guidance and safety.",
+      "verified": true,
+      "certifications": ["PADI Certified Scuba Instructor"],
+      "languages": ["Arabic", "English"],
+      "hourlyRate": 25,
+      "flashInfo": {
+        "experienceYears": 7,
+        "mainCity": "Dahab",
+        "skills": ["Scuba Diving", "Underwater Photography", "Snorkeling Tours"]
+      },
+      "gallery": [
+        "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1583212292454-1fe6229603b7?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1544198365-f5d60b6d8190?w=800&h=600&fit=crop"
+      ],
+      "reviews": [
+        {
+          "name": "Valentina R.",
+          "rating": 5,
+          "review": "Best diving experience! Omar knows Blue Hole like a map!",
+          "date": "2024-06-14"
+        }
+      ]
+    }
+  },
+
+  {
+    "id": 2,
+    "slug": "sara-khaled",
+    "card": {
+      "name": "Sara Khaled",
+      "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop&crop=face",
+      "rating": 4.8,
+      "reviewsCount": 98,
+      "pricePerHour": 30,
+      "specialization": "Dahab — Hiking & Blue Hole"
+    },
+    "filters": {
+      "serviceLocations": ["Dahab"],
+      "landmarkSpecialties": ["Dahab Blue Hole", "Mount Sinai Trek"],
+      "languages": ["Arabic", "English", "French"],
+      "maxPricePerHour": 30,
+      "minRating": 4.5
+    },
+    "profile": {
+      "aboutMe": "Adventure guide specializing in hiking and underwater experiences in Dahab.",
+      "verified": true,
+      "certifications": ["Adventure Hiking Certification — Egypt Tourism"],
+      "languages": ["Arabic", "English", "French"],
+      "hourlyRate": 30,
+      "flashInfo": {
+        "experienceYears": 6,
+        "mainCity": "Dahab",
+        "skills": ["Hiking Tours", "Desert Camping", "Blue Hole Snorkeling"]
+      },
+      "gallery": [
+        "https://images.unsplash.com/photo-1551632811-561732d1e306?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1547036967-23d11aacaee0?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1517824806704-9040b037703b?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800&h=600&fit=crop"
+      ],
+      "reviews": [
+        {
+          "name": "Emily J.",
+          "rating": 5,
+          "review": "Best hiking guide in Dahab! She handled everything perfectly.",
+          "date": "2024-05-12"
+        }
+      ]
+    }
+  },
+
+  {
+    "id": 3,
+    "slug": "john-adams",
+    "card": {
+      "name": "John Adams",
+      "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&fit=crop&crop=face",
+      "rating": 4.7,
+      "reviewsCount": 85,
+      "pricePerHour": 27,
+      "specialization": "Dahab — Diving & Photography"
+    },
+    "filters": {
+      "serviceLocations": ["Dahab"],
+      "landmarkSpecialties": ["Dahab Blue Hole"],
+      "languages": ["English", "German"],
+      "maxPricePerHour": 27,
+      "minRating": 4.5
+    },
+    "profile": {
+      "aboutMe": "Certified scuba diving instructor, specialized in Blue Hole diving tours and underwater photography.",
+      "verified": true,
+      "certifications": ["PADI Rescue Diver"],
+      "languages": ["English", "German"],
+      "hourlyRate": 27,
+      "flashInfo": {
+        "experienceYears": 8,
+        "mainCity": "Dahab",
+        "skills": ["Underwater Photography", "Advanced Diving", "Safety & Training"]
+      },
+      "gallery": [
+        "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1583212292454-1fe6229603b7?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1544198365-f5d60b6d8190?w=800&h=600&fit=crop"
+      ],
+      "reviews": [
+        {
+          "name": "Oliver S.",
+          "rating": 5,
+          "review": "Incredible underwater photos. John is very professional!",
+          "date": "2024-08-02"
+        }
+      ]
+    }
+  },
+
+  {
+    "id": 4,
+    "slug": "mariam-samir",
+    "card": {
+      "name": "Mariam Samir",
+      "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400&h=400&fit=crop&crop=face",
+      "rating": 4.8,
+      "reviewsCount": 72,
+      "pricePerHour": 22,
+      "specialization": "Dahab — Bedouin Culture & Blue Hole"
+    },
+    "filters": {
+      "serviceLocations": ["Dahab"],
+      "landmarkSpecialties": ["Dahab Blue Hole", "Canyon"],
+      "languages": ["Arabic", "English", "Spanish"],
+      "maxPricePerHour": 22,
+      "minRating": 4.5
+    },
+    "profile": {
+      "aboutMe": "Specialized in Bedouin culture, sunset camping, and beginner snorkeling tours.",
+      "verified": true,
+      "certifications": ["Certified Eco-Tour Guide — Dahab"],
+      "languages": ["Arabic", "English", "Spanish"],
+      "hourlyRate": 22,
+      "flashInfo": {
+        "experienceYears": 5,
+        "mainCity": "Dahab",
+        "skills": ["Camping", "Storytelling", "Snorkeling Guidance"]
+      },
+      "gallery": [
+        "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1551632811-561732d1e306?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1547036967-23d11aacaee0?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1517824806704-9040b037703b?w=800&h=600&fit=crop"
+      ],
+      "reviews": [
+        {
+          "name": "Isabella M.",
+          "rating": 5,
+          "review": "Amazing cultural experience! Mariam made us feel like family.",
+          "date": "2024-07-19"
+        }
+      ]
+    }
+  },
+
+  {
+    "id": 5,
+    "slug": "ahmed-salah",
+    "card": {
+      "name": "Ahmed Salah",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face",
+      "rating": 4.6,
+      "reviewsCount": 56,
+      "pricePerHour": 20,
+      "specialization": "Dahab — Private Boat & Blue Hole Tours"
+    },
+    "filters": {
+      "serviceLocations": ["Dahab"],
+      "landmarkSpecialties": ["Dahab Blue Hole"],
+      "languages": ["Arabic", "English", "Italian"],
+      "maxPricePerHour": 20,
+      "minRating": 4.5
+    },
+    "profile": {
+      "aboutMe": "Organizes private sea trips and snorkeling tours to the Blue Hole.",
+      "verified": false,
+      "certifications": [],
+      "languages": ["Arabic", "English", "Italian"],
+      "hourlyRate": 20,
+      "flashInfo": {
+        "experienceYears": 4,
+        "mainCity": "Dahab",
+        "skills": ["Boat Trip Planning", "Snorkeling", "Guest Safety"]
+      },
+      "gallery": [
+        "https://images.unsplash.com/photo-1564659248364-22fcf21b5db2?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1583212292454-1fe6229603b7?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&h=600&fit=crop"
+      ],
+      "reviews": []
+    }
+  },
+
+
+  {
+    "id": 6,
+    "slug": "nour-hassan",
+    "card": {
+      "name": "Nour Hassan",
+      "avatar": "https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?w=400&h=400&fit=crop&crop=face",
+      "rating": 5.0,
+      "reviewsCount": 164,
+      "pricePerHour": 35,
+      "specialization": "Luxor — Temple & Historical Tours"
+    },
+    "filters": {
+      "serviceLocations": ["Luxor"],
+      "landmarkSpecialties": ["Luxor Temple Complex"],
+      "languages": ["Arabic", "English"],
+      "maxPricePerHour": 35,
+      "minRating": 4.5
+    },
+    "profile": {
+      "aboutMe": "Certified Egyptologist, specialized in Luxor Temple, Karnak, and Valley of the Kings.",
+      "verified": true,
+      "certifications": ["Ministry of Tourism Licensed Egyptologist"],
+      "languages": ["Arabic", "English"],
+      "hourlyRate": 35,
+      "flashInfo": {
+        "experienceYears": 10,
+        "mainCity": "Luxor",
+        "skills": ["Egyptology", "Temple Tours", "Storytelling"]
+      },
+      "gallery": [
+        "https://images.unsplash.com/photo-1553913861-c0fddf2619ee?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1539650116574-75c0c6d73ab2?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1574267432048-5d164ca306dc?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1568322445389-f64ac2515020?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1540979388789-6cee28a1cdc9?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=800&h=600&fit=crop"
+      ],
+      "reviews": [
+        {
+          "name": "Satoshi H.",
+          "rating": 5,
+          "review": "Deep knowledge. She made history come alive!",
+          "date": "2024-04-08"
+        }
+      ]
+    }
+  },
+
+  {
+    "id": 7,
+    "slug": "hassan-mahmoud",
+    "card": {
+      "name": "Hassan Mahmoud",
+      "avatar": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&h=400&fit=crop&crop=face",
+      "rating": 4.9,
+      "reviewsCount": 110,
+      "pricePerHour": 32,
+      "specialization": "Luxor — Temple Storytelling Expert"
+    },
+    "filters": {
+      "serviceLocations": ["Luxor"],
+      "landmarkSpecialties": ["Luxor Temple Complex"],
+      "languages": ["Arabic", "English", "Spanish"],
+      "maxPricePerHour": 32,
+      "minRating": 4.5
+    },
+    "profile": {
+      "aboutMe": "Known for converting history into real stories. Perfect for families and groups.",
+      "verified": true,
+      "certifications": ["Egyptology Diploma"],
+      "languages": ["Arabic", "English", "Spanish"],
+      "hourlyRate": 32,
+      "flashInfo": {
+        "experienceYears": 9,
+        "mainCity": "Luxor",
+        "skills": ["History Storytelling", "Temple Guidance", "Group Management"]
+      },
+      "gallery": [
+        "https://images.unsplash.com/photo-1574267432048-5d164ca306dc?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1553913861-c0fddf2619ee?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1539650116574-75c0c6d73ab2?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1568322445389-f64ac2515020?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1540979388789-6cee28a1cdc9?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=800&h=600&fit=crop"
+      ],
+      "reviews": []
+    }
+  },
+
+  {
+    "id": 8,
+    "slug": "clara-williams",
+    "card": {
+      "name": "Clara Williams",
+      "avatar": "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=400&h=400&fit=crop&crop=face",
+      "rating": 4.7,
+      "reviewsCount": 77,
+      "pricePerHour": 28,
+      "specialization": "Luxor — Nile & Temple Tours"
+    },
+    "filters": {
+      "serviceLocations": ["Luxor"],
+      "landmarkSpecialties": ["Luxor Temple Complex"],
+      "languages": ["English", "French"],
+      "maxPricePerHour": 28,
+      "minRating": 4.5
+    },
+    "profile": {
+      "aboutMe": "Luxury cruise trip planner + guided temple tours.",
+      "verified": true,
+      "certifications": [],
+      "languages": ["English", "French"],
+      "hourlyRate": 28,
+      "flashInfo": {
+        "experienceYears": 5,
+        "mainCity": "Luxor",
+        "skills": ["Nile Cruises", "Photography Tours", "Luxury Planning"]
+      },
+      "gallery": [
+        "https://images.unsplash.com/photo-1564659248364-22fcf21b5db2?w=800&h=600&fit=crop"
+      ],
+      "reviews": []
+    }
+  },
+
+  {
+    "id": 9,
+    "slug": "youssef-adel",
+    "card": {
+      "name": "Youssef Adel",
+      "avatar": "https://images.unsplash.com/photo-1507591064344-4c6ce005b128?w=400&h=400&fit=crop&crop=face",
+      "rating": 4.8,
+      "reviewsCount": 89,
+      "pricePerHour": 30,
+      "specialization": "Luxor — Temples & Family Tours"
+    },
+    "filters": {
+      "serviceLocations": ["Luxor"],
+      "landmarkSpecialties": ["Luxor Temple Complex"],
+      "languages": ["Arabic", "German"],
+      "maxPricePerHour": 30,
+      "minRating": 4.5
+    },
+    "profile": {
+      "aboutMe": "Focus on family-friendly and senior-friendly temple tours.",
+      "verified": true,
+      "certifications": [],
+      "languages": ["Arabic", "German"],
+      "hourlyRate": 30,
+      "flashInfo": {
+        "experienceYears": 6,
+        "mainCity": "Luxor",
+        "skills": ["Comfort Tours", "Temple Guide", "German Interpretation"]
+      },
+      "gallery": [
+        "https://images.unsplash.com/photo-1574267432048-5d164ca306dc?w=800&h=600&fit=crop"
+      ],
+      "reviews": []
+    }
+  },
+
+  {
+    "id": 10,
+    "slug": "fatma-reda",
+    "card": {
+      "name": "Fatma Reda",
+      "avatar": "https://images.unsplash.com/photo-1485893226355-9a1c32a0c81e?w=400&h=400&fit=crop&crop=face",
+      "rating": 4.6,
+      "reviewsCount": 70,
+      "pricePerHour": 24,
+      "specialization": "Luxor — Cultural & Photography Tours"
+    },
+    "filters": {
+      "serviceLocations": ["Luxor"],
+      "landmarkSpecialties": ["Luxor Temple Complex"],
+      "languages": ["Arabic", "English"],
+      "maxPricePerHour": 24,
+      "minRating": 4.5
+    },
+    "profile": {
+      "aboutMe": "Offers photography-focused temple tours with storytelling.",
+      "verified": false,
+      "certifications": [],
+      "languages": ["Arabic", "English"],
+      "hourlyRate": 24,
+      "flashInfo": {
+        "experienceYears": 4,
+        "mainCity": "Luxor",
+        "skills": ["Photography Planning", "Temple Guiding", "Culture Sharing"]
+      },
+      "gallery": [
+        "https://images.unsplash.com/photo-1574267432048-5d164ca306dc?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1553913861-c0fddf2619ee?w=800&h=600&fit=crop"
+      ],
+      "reviews": [
+        {
+          "name": "Michael B.",
+          "rating": 5,
+          "review": "Fatma has an amazing eye for photography! She helped us get incredible shots at the temples.",
+          "date": "2024-04-15"
+        },
+        {
+          "name": "Sarah T.",
+          "rating": 4,
+          "review": "Great photography-focused tour. She knows all the best angles and lighting spots.",
+          "date": "2024-05-20"
+        },
+        {
+          "name": "Carlos M.",
+          "rating": 5,
+          "review": "Perfect guide for photography enthusiasts. Very knowledgeable about Luxor's culture too.",
+          "date": "2024-06-25"
+        }
+      ]
+    }
+  },
+
+
+  {
+    "id": 11,
+    "slug": "mohamed-nabil",
+    "card": {
+      "name": "Mohamed Nabil",
+      "avatar": "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&h=400&fit=crop&crop=face",
+      "rating": 4.9,
+      "reviewsCount": 143,
+      "pricePerHour": 33,
+      "specialization": "Alexandria — Library & Citadel Culture Tours"
+    },
+    "filters": {
+      "serviceLocations": ["Alexandria"],
+      "landmarkSpecialties": ["Alexandria Library & Citadel"],
+      "languages": ["Arabic", "English"],
+      "maxPricePerHour": 33,
+      "minRating": 4.5
+    },
+    "profile": {
+      "aboutMe": "Historian specialized in Alexandria's architecture & cultural tours.",
+      "verified": true,
+      "certifications": ["Bibliotheca Alexandrina Tour Certification"],
+      "languages": ["Arabic", "English"],
+      "hourlyRate": 33,
+      "flashInfo": {
+        "experienceYears": 8,
+        "mainCity": "Alexandria",
+        "skills": ["Historical Research", "Architecture Tours", "Citadel History"]
+      },
+      "gallery": [
+        "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=800&h=600&fit=crop"
+      ],
+      "reviews": [
+        {
+          "name": "Lisa M.",
+          "rating": 5,
+          "review": "Mohamed's deep knowledge of Alexandria's history is incredible. The library tour was fascinating!",
+          "date": "2024-03-25"
+        },
+        {
+          "name": "Ahmed S.",
+          "rating": 5,
+          "review": "Best architectural tour guide in Alexandria. He really knows his stuff about the citadel.",
+          "date": "2024-04-18"
+        },
+        {
+          "name": "Elena V.",
+          "rating": 4,
+          "review": "Very professional and informative. Great insights into Alexandria's cultural heritage.",
+          "date": "2024-05-22"
+        }
+      ]
+    }
+  },
+
+  {
+    "id": 12,
+    "slug": "emily-carter",
+    "card": {
+      "name": "Emily Carter",
+      "avatar": "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=400&h=400&fit=crop&crop=face",
+      "rating": 4.6,
+      "reviewsCount": 65,
+      "pricePerHour": 26,
+      "specialization": "Alexandria — Citadel Architecture Tours"
+    },
+    "filters": {
+      "serviceLocations": ["Alexandria"],
+      "landmarkSpecialties": ["Alexandria Library & Citadel"],
+      "languages": ["English"],
+      "maxPricePerHour": 26,
+      "minRating": 4.5
+    },
+    "profile": {
+      "aboutMe": "Specialized in architectural tours for foreigners.",
+      "verified": true,
+      "certifications": [],
+      "languages": ["English"],
+      "hourlyRate": 26,
+      "flashInfo": {
+        "experienceYears": 5,
+        "mainCity": "Alexandria",
+        "skills": ["Architecture", "Historical Walks", "Citadel Storytelling"]
+      },
+      "gallery": [
+        "https://images.unsplash.com/photo-1594736797933-d0402ba515df?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=800&h=600&fit=crop"
+      ],
+      "reviews": [
+        {
+          "name": "Robert K.",
+          "rating": 5,
+          "review": "Emily's architectural expertise made the citadel tour absolutely fascinating. Highly recommend!",
+          "date": "2024-04-05"
+        },
+        {
+          "name": "Catherine L.",
+          "rating": 4,
+          "review": "Great English-speaking guide. Perfect for foreign visitors wanting to understand Alexandria's architecture.",
+          "date": "2024-05-12"
+        },
+        {
+          "name": "David W.",
+          "rating": 5,
+          "review": "Excellent knowledge of historical buildings. Made our Alexandria visit memorable.",
+          "date": "2024-06-08"
+        }
+      ]
+    }
+  },
+
+  {
+    "id": 13,
+    "slug": "salma-farouk",
+    "card": {
+      "name": "Salma Farouk",
+      "avatar": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=400&h=400&fit=crop&crop=face",
+      "rating": 4.8,
+      "reviewsCount": 92,
+      "pricePerHour": 32,
+      "specialization": "Alexandria — Library Cultural Experience"
+    },
+    "filters": {
+      "serviceLocations": ["Alexandria"],
+      "landmarkSpecialties": ["Alexandria Library & Citadel"],
+      "languages": ["Arabic", "French"],
+      "maxPricePerHour": 32,
+      "minRating": 4.5
+    },
+    "profile": {
+      "aboutMe": "Focuses on literature, art, and storytelling inside the library museum.",
+      "verified": true,
+      "certifications": ["Cultural Tour License"],
+      "languages": ["Arabic", "French"],
+      "hourlyRate": 32,
+      "flashInfo": {
+        "experienceYears": 6,
+        "mainCity": "Alexandria",
+        "skills": ["Museum Narration", "Cultural Guidance", "French Interpretation"]
+      },
+      "gallery": [
+        "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1594736797933-d0402ba515df?w=800&h=600&fit=crop"
+      ],
+      "reviews": [
+        {
+          "name": "Pierre M.",
+          "rating": 5,
+          "review": "Salma's French is perfect and her knowledge of the library's cultural collections is outstanding!",
+          "date": "2024-03-30"
+        },
+        {
+          "name": "Marie D.",
+          "rating": 5,
+          "review": "Wonderful cultural experience! She made the library museum come alive with stories.",
+          "date": "2024-04-25"
+        },
+        {
+          "name": "Thomas L.",
+          "rating": 4,
+          "review": "Great storytelling skills. Perfect for anyone interested in literature and art.",
+          "date": "2024-05-18"
+        }
+      ]
+    }
+  },
+
+  {
+    "id": 14,
+    "slug": "yehia-mansour",
+    "card": {
+      "name": "Yehia Mansour",
+      "avatar": "https://images.unsplash.com/photo-1552058544-f2b08422138a?w=400&h=400&fit=crop&crop=face",
+      "rating": 4.7,
+      "reviewsCount": 80,
+      "pricePerHour": 29,
+      "specialization": "Alexandria — Citadel & Sea Coast Tours"
+    },
+    "filters": {
+      "serviceLocations": ["Alexandria"],
+      "landmarkSpecialties": ["Alexandria Library & Citadel"],
+      "languages": ["Arabic", "English", "Russian"],
+      "maxPricePerHour": 29,
+      "minRating": 4.5
+    },
+    "profile": {
+      "aboutMe": "Specialized in Russian tourist groups and coastal sea walks.",
+      "verified": true,
+      "certifications": [],
+      "languages": ["Arabic", "English", "Russian"],
+      "hourlyRate": 29,
+      "flashInfo": {
+        "experienceYears": 5,
+        "mainCity": "Alexandria",
+        "skills": ["Russian Interpretation", "Sea Tours", "Citadel Walkthroughs"]
+      },
+      "gallery": [
+        "https://images.unsplash.com/photo-1594736797933-d0402ba515df?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1564659248364-22fcf21b5db2?w=800&h=600&fit=crop"
+      ],
+      "reviews": [
+        {
+          "name": "Dmitri V.",
+          "rating": 5,
+          "review": "Yehia speaks excellent Russian! Perfect guide for our group from Moscow. Great coastal tour.",
+          "date": "2024-04-02"
+        },
+        {
+          "name": "Natasha K.",
+          "rating": 5,
+          "review": "Wonderful sea coast tour. He knows all the best photo spots along Alexandria's coastline.",
+          "date": "2024-05-15"
+        },
+        {
+          "name": "Boris M.",
+          "rating": 4,
+          "review": "Very professional Russian-speaking guide. Great knowledge of citadel history.",
+          "date": "2024-06-10"
+        }
+      ]
+    }
+  },
+
+  {
+    "id": 15,
+    "slug": "karim-fouad",
+    "card": {
+      "name": "Karim Fouad",
+      "avatar": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?w=400&h=400&fit=crop&crop=face",
+      "rating": 4.6,
+      "reviewsCount": 60,
+      "pricePerHour": 23,
+      "specialization": "Alexandria — Academic Library Tours"
+    },
+    "filters": {
+      "serviceLocations": ["Alexandria"],
+      "landmarkSpecialties": ["Alexandria Library & Citadel"],
+      "languages": ["Arabic", "English", "Italian"],
+      "maxPricePerHour": 23,
+      "minRating": 4.5
+    },
+    "profile": {
+      "aboutMe": "Specialized in student and academic tours inside the library.",
+      "verified": false,
+      "certifications": [],
+      "languages": ["Arabic", "English", "Italian"],
+      "hourlyRate": 23,
+      "flashInfo": {
+        "experienceYears": 3,
+        "mainCity": "Alexandria",
+        "skills": ["Academic Tours", "Library Navigation", "Italian Interpretation"]
+      },
+      "gallery": [
+        "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1594736797933-d0402ba515df?w=800&h=600&fit=crop"
+      ],
+      "reviews": [
+        {
+          "name": "Marco A.",
+          "rating": 5,
+          "review": "Perfect for our university group! Karim knows exactly how to make academic tours engaging.",
+          "date": "2024-04-20"
+        },
+        {
+          "name": "Giuseppe R.",
+          "rating": 4,
+          "review": "Great Italian-speaking guide. Very helpful for students visiting the library.",
+          "date": "2024-05-28"
+        },
+        {
+          "name": "Anna F.",
+          "rating": 5,
+          "review": "Excellent academic tour guide. Made our research visit to Alexandria Library very productive.",
+          "date": "2024-06-12"
+        }
+      ]
+    }
+  }
+
+,
+  {
+    "id": 1,
+    "slug": "youssef-hamdy",
+    "card": {
+      "name": "Youssef Hamdy",
+      "avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=400&h=400&fit=crop&crop=face",
+      "rating": 4.9,
+      "reviewsCount": 63,
+      "pricePerHour": 55,
+      "specialization": "Egyptologist – Giza Pyramids & Ancient Civilizations"
+    },
+    "filters": {
+      "serviceLocations": ["Giza", "Cairo"],
+      "landmarkSpecialties": ["Pyramids of Giza", "Sphinx", "Grand Egyptian Museum"],
+      "languages": ["Arabic", "English", "Spanish"],
+      "maxPricePerHour": 55,
+      "minRating": 4.7
+    },
+    "profile": {
+      "aboutMe": "Professional Egyptologist with over 12 years guiding travelers through the Pyramids of Giza and the Sphinx. I make ancient history exciting through storytelling and interactive explanations.",
+      "verified": true,
+      "certifications": [
+        "Egyptian Ministry of Tourism License",
+        "Bachelor’s in Egyptology – Cairo University"
+      ],
+      "languages": ["Arabic", "English", "Spanish"],
+      "hourlyRate": 55,
+      "flashInfo": {
+        "experienceYears": 12,
+        "mainCity": "Giza",
+        "skills": ["Photography Spots Expert", "Camel Tour Coordination", "Private VIP Tours"]
+      },
+      "gallery": [
+        "https://images.unsplash.com/photo-1553913861-c0fddf2619ee?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1574267432048-5d164ca306dc?w=800&h=600&fit=crop"
+      ],
+      "reviews": [
+        {
+          "name": "Anna D.",
+          "rating": 5,
+          "review": "Youssef turned a dream into reality — got us the BEST photo spots with zero crowds!",
+          "date": "2024-03-01"
+        },
+        {
+          "name": "Lucas H.",
+          "rating": 5,
+          "review": "Super knowledgeable and funny. Felt like we knew him forever!",
+          "date": "2024-04-10"
+        }
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "slug": "salma-fouad",
+    "card": {
+      "name": "Salma Fouad",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&h=400&fit=crop&crop=face",
+      "rating": 4.8,
+      "reviewsCount": 47,
+      "pricePerHour": 40,
+      "specialization": "History & Cultural Tours – Giza & Cairo"
+    },
+    "filters": {
+      "serviceLocations": ["Cairo", "Giza"],
+      "landmarkSpecialties": ["Pyramids of Giza", "Khan el-Khalili Bazaar"],
+      "languages": ["Arabic", "English", "Italian"],
+      "maxPricePerHour": 40,
+      "minRating": 4.6
+    },
+    "profile": {
+      "aboutMe": "I love connecting travelers with the hidden angles of Cairo — culture, local markets, and authentic Egyptian street food.",
+      "verified": true,
+      "certifications": ["Cairo Tourism Institute"],
+      "languages": ["Arabic", "English", "Italian"],
+      "hourlyRate": 40,
+      "flashInfo": {
+        "experienceYears": 8,
+        "mainCity": "Cairo",
+        "skills": ["Food Tours", "Storytelling", "Market Negotiation"]
+      },
+      "gallery": [
+        "https://images.unsplash.com/photo-1553913861-c0fddf2619ee?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1540979388789-6cee28a1cdc9?w=800&h=600&fit=crop"
+      ],
+      "reviews": [
+        {
+          "name": "Clara W.",
+          "rating": 5,
+          "review": "Loved her energy! She knows every single corner of Cairo. Amazing experience.",
+          "date": "2024-02-20"
+        }
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "slug": "khaled-mostafa",
+    "card": {
+      "name": "Khaled Mostafa",
+      "avatar": "https://images.unsplash.com/photo-1511367461989-f85a21fda167?w=400&h=400&fit=crop&crop=face",
+      "rating": 4.7,
+      "reviewsCount": 38,
+      "pricePerHour": 28,
+      "specialization": "Adventure & Camel Tours"
+    },
+    "filters": {
+      "serviceLocations": ["Giza"],
+      "landmarkSpecialties": ["Pyramids of Giza", "Sphinx"],
+      "languages": ["Arabic", "English"],
+      "maxPricePerHour": 28,
+      "minRating": 4.5
+    },
+    "profile": {
+      "aboutMe": "If you want stunning camel-ride photos with postcard views of the pyramids — I’m your guy.",
+      "verified": true,
+      "certifications": ["Egyptian Tour Guide Syndicate"],
+      "languages": ["Arabic", "English"],
+      "hourlyRate": 28,
+      "flashInfo": {
+        "experienceYears": 5,
+        "mainCity": "Giza",
+        "skills": ["Camel Tours", "Drone Photography Assistance"]
+      },
+      "gallery": [
+        "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1553913861-c0fddf2619ee?w=800&h=600&fit=crop"
+      ],
+      "reviews": [
+        {
+          "name": "John S.",
+          "rating": 4.5,
+          "review": "Super friendly and knows where to get perfect photos!",
+          "date": "2024-05-04"
+        }
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "slug": "mariam-saad",
+    "card": {
+      "name": "Mariam Saad",
+      "avatar": "https://images.unsplash.com/photo-1525134479668-1bee5c7c6845?w=400&h=400&fit=crop&crop=face",
+      "rating": 4.6,
+      "reviewsCount": 52,
+      "pricePerHour": 22,
+      "specialization": "Budget-Friendly Tours"
+    },
+    "filters": {
+      "serviceLocations": ["Giza", "Cairo"],
+      "landmarkSpecialties": ["Pyramids of Giza", "Egyptian Museum"],
+      "languages": ["Arabic", "English", "Spanish"],
+      "maxPricePerHour": 22,
+      "minRating": 4.5
+    },
+    "profile": {
+      "aboutMe": "Affordable tours without compromising on quality or experience.",
+      "verified": true,
+      "certifications": ["Tourism & Hotels – Helwan University"],
+      "languages": ["Arabic", "English", "Spanish"],
+      "hourlyRate": 22,
+      "flashInfo": {
+        "experienceYears": 4,
+        "mainCity": "Cairo",
+        "skills": ["Budget Planning", "Local Food Insights"]
+      },
+      "gallery": [
+        "https://images.unsplash.com/photo-1574267432048-5d164ca306dc?w=800&h=600&fit=crop"
+      ],
+      "reviews": [
+        {
+          "name": "Felipe M.",
+          "rating": 5,
+          "review": "Best value for money tour. Loved every stop!",
+          "date": "2024-06-29"
+        }
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "slug": "hassan-omar",
+    "card": {
+      "name": "Hassan Omar",
+      "avatar": "https://images.unsplash.com/photo-1463453091185-61582044d556?w=400&h=400&fit=crop&crop=face",
+      "rating": 4.9,
+      "reviewsCount": 71,
+      "pricePerHour": 70,
+      "specialization": "VIP & Exclusive Pyramids Access"
+    },
+    "filters": {
+      "serviceLocations": ["Giza"],
+      "landmarkSpecialties": ["Pyramids of Giza", "Sphinx"],
+      "languages": ["Arabic", "English", "Russian"],
+      "maxPricePerHour": 70,
+      "minRating": 4.8
+    },
+    "profile": {
+      "aboutMe": "VIP licensed guide. Skip-the-line access and private security at restricted areas inside the Pyramids.",
+      "verified": true,
+      "certifications": [
+        "VIP Tourism License",
+        "Ministry of Tourism Special Access Badge"
+      ],
+      "languages": ["Arabic", "English", "Russian"],
+      "hourlyRate": 70,
+      "flashInfo": {
+        "experienceYears": 14,
+        "mainCity": "Giza",
+        "skills": ["VIP Tours", "Luxury Itinerary Planning"]
+      },
+      "gallery": [
+        "https://images.unsplash.com/photo-1553913861-c0fddf2619ee?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1574267432048-5d164ca306dc?w=800&h=600&fit=crop"
+      ],
+      "reviews": [
+        {
+          "name": "Victoria P.",
+          "rating": 5,
+          "review": "Private access inside the pyramid. Worth every dollar!",
+          "date": "2024-03-17"
+        }
+      ]
+    }
+  }
+,
+{
+  "id": 6,
+  "slug": "ali-hassan",
+  "card": {
+    "name": "Ali Hassan",
+    "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop&crop=face",
+    "rating": 4.9,
+    "reviewsCount": 58,
+    "pricePerHour": 60,
+    "specialization": "Luxury Nile Cruise & Philae Temple Expert"
+  },
+  "filters": {
+    "serviceLocations": ["Aswan"],
+    "landmarkSpecialties": ["Aswan Nile Cruise", "Philae Temple", "Nubian Village"],
+    "languages": ["Arabic", "English", "French"],
+    "maxPricePerHour": 60,
+    "minRating": 4.7
+  },
+  "profile": {
+    "aboutMe": "Born in Aswan and specialized in Luxury Nile Cruises. I craft tailored cruise itineraries with private access to temples and Nubian cultural experiences.",
+    "verified": true,
+    "certifications": [
+      "Licensed Tour Guide — Aswan Tourism Office",
+      "Certificate in Nile River Cruise Management"
+    ],
+    "languages": ["Arabic", "English", "French"],
+    "hourlyRate": 60,
+    "flashInfo": {
+      "experienceYears": 11,
+      "mainCity": "Aswan",
+      "skills": ["Luxury Trip Planning", "Cruise Scheduling", "Cultural Storytelling"]
+    },
+    "gallery": [
+      "https://images.unsplash.com/photo-1564659248364-22fcf21b5db2?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1574267432048-5d164ca306dc?w=800&h=600&fit=crop"
+    ],
+    "reviews": [
+      {
+        "name": "Jessica L.",
+        "rating": 5,
+        "review": "A magical cruise experience! Ali made us feel like royalty onboard.",
+        "date": "2024-03-12"
+      }
+    ]
+  }
+},
+{
+  "id": 7,
+  "slug": "noor-adel",
+  "card": {
+    "name": "Noor Adel",
+    "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=400&fit=crop&crop=face",
+    "rating": 4.7,
+    "reviewsCount": 42,
+    "pricePerHour": 35,
+    "specialization": "Nile Cruise Events & Photography Friendly"
+  },
+  "filters": {
+    "serviceLocations": ["Aswan"],
+    "landmarkSpecialties": ["Aswan Nile Cruise", "Nubian Village"],
+    "languages": ["Arabic", "English", "Spanish"],
+    "maxPricePerHour": 35,
+    "minRating": 4.5
+  },
+  "profile": {
+    "aboutMe": "Cruise guide with a focus on nightlife events and portrait photography on deck.",
+    "verified": true,
+    "certifications": ["Tourism Guidance — Fayoum University"],
+    "languages": ["Arabic", "English", "Spanish"],
+    "hourlyRate": 35,
+    "flashInfo": {
+      "experienceYears": 5,
+      "mainCity": "Aswan",
+      "skills": ["Photography Assistance", "Event Hosting"]
+    },
+    "gallery": [
+      "https://images.unsplash.com/photo-1564659248364-22fcf21b5db2?w=800&h=600&fit=crop"
+    ],
+    "reviews": [
+      {
+        "name": "Adam K.",
+        "rating": 5,
+        "review": "Super friendly and took amazing photos for us during sunset!",
+        "date": "2024-06-01"
+      }
+    ]
+  }
+},
+{
+  "id": 8,
+  "slug": "mohamed-selim",
+  "card": {
+    "name": "Mohamed Selim",
+    "avatar": "https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?w=400&h=400&fit=crop&crop=face",
+    "rating": 4.6,
+    "reviewsCount": 34,
+    "pricePerHour": 20,
+    "specialization": "Budget Cruise & Temple Tours"
+  },
+  "filters": {
+    "serviceLocations": ["Aswan"],
+    "landmarkSpecialties": ["Aswan Nile Cruise", "Philae Temple"],
+    "languages": ["Arabic", "English"],
+    "maxPricePerHour": 20,
+    "minRating": 4.4
+  },
+  "profile": {
+    "aboutMe": "Budget-friendly Nile cruise guide. Best value tours for students and backpackers.",
+    "verified": true,
+    "certifications": ["Tour Guide License — Ministry of Tourism"],
+    "languages": ["Arabic", "English"],
+    "hourlyRate": 20,
+    "flashInfo": {
+      "experienceYears": 4,
+      "mainCity": "Aswan",
+      "skills": ["Budget Planning", "Temple Narration"]
+    },
+    "gallery": [
+      "https://images.unsplash.com/photo-1574267432048-5d164ca306dc?w=800&h=600&fit=crop"
+    ],
+    "reviews": [
+      {
+        "name": "Oliver P.",
+        "rating": 4.5,
+        "review": "Excellent experience for the price.",
+        "date": "2024-04-19"
+      }
+    ]
+  }
+},
+{
+  "id": 9,
+  "slug": "nadia-ismail",
+  "card": {
+    "name": "Nadia Ismail",
+    "avatar": "https://images.unsplash.com/photo-1557804506-669a67965ba0?w=400&h=400&fit=crop&crop=face",
+    "rating": 4.8,
+    "reviewsCount": 46,
+    "pricePerHour": 45,
+    "specialization": "Historical Temples — Philae & Kom Ombo"
+  },
+  "filters": {
+    "serviceLocations": ["Aswan"],
+    "landmarkSpecialties": ["Philae Temple", "Kom Ombo", "Aswan Nile Cruise"],
+    "languages": ["Arabic", "English", "German"],
+    "maxPricePerHour": 45,
+    "minRating": 4.6
+  },
+  "profile": {
+    "aboutMe": "Temple-focused tours for history lovers. Expect deep historical context & hidden legends.",
+    "verified": true,
+    "certifications": ["Master's Degree — Ancient Civilizations"],
+    "languages": ["Arabic", "English", "German"],
+    "hourlyRate": 45,
+    "flashInfo": {
+      "experienceYears": 9,
+      "mainCity": "Aswan",
+      "skills": ["Deep History Explanation", "Temple Navigation"]
+    },
+    "gallery": [
+      "https://images.unsplash.com/photo-1568322445389-f64ac2515020?w=800&h=600&fit=crop"
+    ],
+    "reviews": [
+      {
+        "name": "George M.",
+        "rating": 5,
+        "review": "The amount of knowledge she carries is unbelievable!",
+        "date": "2024-03-27"
+      }
+    ]
+  }
+},
+{
+  "id": 10,
+  "slug": "omer-rashed",
+  "card": {
+    "name": "Omer Rashed",
+    "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop&crop=face",
+    "rating": 4.9,
+    "reviewsCount": 79,
+    "pricePerHour": 70,
+    "specialization": "VIP Multi-day Cruises — Luxor → Aswan"
+  },
+  "filters": {
+    "serviceLocations": ["Aswan"],
+    "landmarkSpecialties": ["Aswan Nile Cruise", "Luxor Temples", "Private Cruise Planning"],
+    "languages": ["Arabic", "English", "Russian"],
+    "maxPricePerHour": 70,
+    "minRating": 4.8
+  },
+  "profile": {
+    "aboutMe": "I specialize in multi-day luxury cruises with private access and full itinerary planning.",
+    "verified": true,
+    "certifications": [
+      "Luxury Cruise Certification",
+      "Egypt Tourism Authority License"
+    ],
+    "languages": ["Arabic", "English", "Russian"],
+    "hourlyRate": 70,
+    "flashInfo": {
+      "experienceYears": 13,
+      "mainCity": "Aswan",
+      "skills": ["Full Trip Planning", "VIP Packages", "Private Rooms Negotiations"]
+    },
+    "gallery": [
+      "https://images.unsplash.com/photo-1551632811-561732d1e306?w=800&h=600&fit=crop",
+      "https://images.unsplash.com/photo-1587222979596-c06e7a49ad67?w=800&h=600&fit=crop"
+    ],
+    "reviews": [
+      {
+        "name": "Natalia B.",
+        "rating": 5,
+        "review": "VIP experience with private access and room upgrades!",
+        "date": "2024-06-08"
+      }
+    ]
+  }
+}
+
+]

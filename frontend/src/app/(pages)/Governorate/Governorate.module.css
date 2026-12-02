@@ -1,0 +1,581 @@
+/* ===== ANCIENT EGYPTIAN COLOR PALETTE - Updated ===== */
+/* Primary Colors: */
+/* --pyramid-gold: #D4AF37 (Ancient gold) */
+/* --desert-sand: #F4E4BC (Warm sand) */
+/* --papyrus-cream: #FAF7F0 (Papyrus background) */
+/* --nile-blue: #2C5F41 (Deep river blue) */
+/* --pharaoh-blue: #1E3A8A (Royal blue) */
+/* --hieroglyph-dark: #2D1B1B (Dark brown) */
+/* --accent-amber: #F59E0B (Amber accent) */
+
+/* ===== PAGE CONTAINER ===== */
+.pageContainer {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #FAF7F0 0%, #F4E4BC 100%);
+  margin-top: -80px;
+  padding-bottom: 60px;
+}
+
+/* ===== HEADER SECTION ===== */
+.headerSection {
+  background: #d19f6a;
+  color: white;
+  padding: 200px 0 40px;
+  box-shadow: 0 4px 20px rgba(212, 175, 55, 0.3);
+}
+
+.headerContent {
+  text-align: left;
+  max-width: 800px;
+  padding: 0 20px;
+}
+
+.pageTitle {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 0 0 16px 0;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.pageSubtitle {
+  font-size: 1.1rem;
+  opacity: 0.95;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.inner {
+  max-width: 1200px;
+  padding: 40px 0;
+}
+
+.grid {
+  margin: 0;
+  min-height: 500px;
+}
+
+/* ===== LEFT COLUMN (Cities) ===== */
+.leftCol {
+  background: linear-gradient(145deg, #FFFFFF, #FAF7F0);
+  border-radius: 16px;
+  padding: 28px;
+  border: 2px solid #E6D4A6;
+  height: fit-content;
+  max-height: calc(100vh - 120px);
+  position: sticky;
+  top: 20px;
+  box-shadow: 0 8px 32px rgba(212, 175, 55, 0.12);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.columnTitle {
+  font-weight: 600;
+  margin-bottom:20px;
+  color: #2D1B1B;
+  font-size: 1.2rem;
+  border-bottom: 3px solid #D4AF37;
+  padding-bottom: 8px;
+  text-transform: uppercase;
+  flex-shrink: 0;
+}
+
+.citiesWrap {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding-right: 8px;
+  flex: 1;
+}
+
+/* Custom Scrollbar for Governorates List */
+.citiesWrap::-webkit-scrollbar {
+  width: 8px;
+}
+
+.citiesWrap::-webkit-scrollbar-track {
+  background: #FAF7F0;
+  border-radius: 4px;
+}
+
+.citiesWrap::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #D4AF37, #B8941E);
+  border-radius: 4px;
+  transition: background 0.3s;
+}
+
+.citiesWrap::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, #C19A2E, #A67F1A);
+}
+
+/* Firefox Scrollbar */
+.citiesWrap {
+  scrollbar-width: thin;
+  scrollbar-color: #D4AF37 #FAF7F0;
+}
+
+.cityItem {
+  background: linear-gradient(135deg, #FFFFFF, #FAF7F0);
+  border: 2px solid #E6D4A6;
+  border-radius: 12px;
+  padding: 14px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+  text-align: left;
+  width: 100%;
+  min-height: 70px;
+  position: relative;
+  overflow: visible;
+}
+
+.cityItem > div {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.cityItem strong {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #2D1B1B;
+  margin-bottom: 4px;
+  white-space: normal;
+  word-wrap: break-word;
+  line-height: 1.3;
+}
+
+.cityItem::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.1), transparent);
+  transition: left 0.5s;
+}
+
+.cityItem:hover {
+  background: linear-gradient(135deg, #F4E4BC, #E6D4A6);
+  border-color: #D4AF37;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(212, 175, 55, 0.25);
+}
+
+.cityItem:hover::before {
+  left: 100%;
+}
+
+.activeCity {
+  border-color: #D4AF37;
+  background: linear-gradient(135deg, #F4E4BC, #E6D4A6);
+  box-shadow: 0 8px 25px rgba(212, 175, 55, 0.3);
+  transform: translateY(-1px);
+}
+
+.activeCity strong {
+  color: #2C5F41;
+}
+
+.cityDesc {
+  color: #8B7355;
+  font-size: 0.8rem;
+  margin-top: 2px;
+  font-style: italic;
+  white-space: normal;
+  word-wrap: break-word;
+  line-height: 1.3;
+}
+
+.bell {
+  font-size: 1.2rem;
+  opacity: 0.8;
+  filter: sepia(1) saturate(2) hue-rotate(25deg);
+  flex-shrink: 0;
+  margin-left: 8px;
+}
+
+/* ===== RIGHT COLUMN (Guides) ===== */
+.rightCol {
+  background: linear-gradient(145deg, #FFFFFF, #FAF7F0);
+  border-radius: 16px;
+  padding: 24px;
+  border: 2px solid #E6D4A6;
+  min-height: 500px;
+  box-shadow: 0 8px 32px rgba(212, 175, 55, 0.12);
+}
+
+.rightHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 28px;
+  gap: 20px;
+}
+
+.searchWrapper {
+  flex-shrink: 0;
+  position: relative;
+}
+
+.searchWrapper::before {
+  content: '🔍';
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1;
+  font-size: 1rem;
+}
+
+.search {
+  padding: 12px 16px 12px 40px;
+  border-radius: 12px;
+  border: 2px solid #E6D4A6;
+  width: 300px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  font-size: 0.95rem;
+  background: linear-gradient(135deg, #FFFFFF, #FAF7F0);
+  color: #2D1B1B;
+}
+
+.search:focus {
+  outline: none;
+  border-color: #D4AF37;
+  box-shadow: 0 0 0 4px rgba(212, 175, 55, 0.15);
+  background: #FFFFFF;
+}
+
+.search::placeholder {
+  color: #8B7355;
+  font-style: italic;
+}
+
+/* ===== GUIDE CARDS ===== */
+.cardsGrid {
+  margin: 0;
+}
+
+.card {
+  background: linear-gradient(145deg, #FFFFFF, #FAF7F0);
+  border: 2px solid #E6D4A6;
+  border-radius: 16px;
+  padding: 20px;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #D4AF37, #F59E0B, #D4AF37);
+  transform: scaleX(0);
+  transition: transform 0.4s ease;
+  transform-origin: left;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(212, 175, 55, 0.25);
+  border-color: #D4AF37;
+  background: linear-gradient(145deg, #FAF7F0, #F4E4BC);
+}
+
+.card:hover::before {
+  transform: scaleX(1);
+}
+
+.cardTop {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #D4AF37;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+  transition: all 0.3s ease;
+}
+
+.card:hover .avatar {
+  border-color: #F59E0B;
+  box-shadow: 0 6px 20px rgba(245, 158, 11, 0.4);
+  transform: scale(1.05);
+}
+
+.cardTitleWrap {
+  flex: 1;
+  min-width: 0;
+}
+
+.cardName {
+  font-weight:600;
+  margin-bottom: 6px;
+  color: #2D1B1B;
+  font-size: 1rem;
+  line-height: 1.3;
+  text-transform: capitalize;
+}
+
+.ratingWrap {
+  font-size: 0.9rem;
+  color: #8B7355;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.stars {
+  color: #F59E0B;
+  font-size: 1rem;
+}
+
+.rating {
+  font-weight: 600;
+  color: #2C5F41;
+}
+
+.reviews {
+  color: #8B7355;
+  font-style: italic;
+}
+
+.spec {
+  color: #2C5F41;
+  font-size: 0.9rem;
+  font-weight: 500;
+  font-style: italic;
+  line-height: 1.4;
+}
+
+.verifiedBadge {
+  display: inline-block;
+  background: linear-gradient(135deg, #10b981, #059669);
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 12px;
+  margin-top: 8px;
+  box-shadow: 0 2px 8px rgba(16, 185, 129, 0.3);
+}
+
+.cardBottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 2px solid #E6D4A6;
+}
+
+.price {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #2C5F41;
+  text-shadow: 1px 1px 2px rgba(44, 95, 65, 0.1);
+}
+
+.price small {
+  color: #8B7355;
+  font-weight: 500;
+}
+
+.viewBtn {
+  background: linear-gradient(135deg, #D4AF37, #F59E0B);
+  color: #FFFFFF;
+  border: none;
+  padding: 5px 5px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  text-transform: uppercase;
+  box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+  position: relative;
+  overflow: hidden;
+}
+
+.viewBtn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transition: left 0.5s;
+}
+
+.viewBtn:hover {
+  background: linear-gradient(135deg, #F59E0B, #D4AF37);
+  transform: translateY(-2px);
+  color: #FFFFFF;
+  text-decoration: none;
+  box-shadow: 0 8px 20px rgba(245, 158, 11, 0.4);
+}
+
+.viewBtn:hover::before {
+  left: 100%;
+}
+
+/* ===== EMPTY STATE ===== */
+.empty {
+  padding: 80px 20px;
+  text-align: center;
+  color: #8B7355;
+  font-size: 1.2rem;
+  font-style: italic;
+  background: linear-gradient(135deg, #FAF7F0, #F4E4BC);
+  border-radius: 12px;
+  border: 2px dashed #E6D4A6;
+  position: relative;
+}
+
+.empty::before {
+  content: '🏺';
+  display: block;
+  font-size: 3rem;
+  margin-bottom: 16px;
+  opacity: 0.6;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 991.98px) {
+  .leftCol {
+    position: relative;
+    top: auto;
+    margin-bottom: 28px;
+    padding: 24px;
+  }
+  
+  .rightHeader {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+  }
+  
+  .searchWrapper {
+    width: 100%;
+  }
+  
+  .search {
+    width: 100%;
+  }
+  
+  .columnTitle {
+    margin-bottom: 16px;
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .pageContainer {
+    padding: 40px 0;
+    background: linear-gradient(135deg, #FAF7F0 0%, #F4E4BC 50%, #E6D4A6 100%);
+  }
+  
+  .leftCol,
+  .rightCol {
+    padding: 20px;
+    border-radius: 12px;
+  }
+  
+  .cardTop {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+  }
+  
+  .cardTitleWrap {
+    text-align: center;
+  }
+  
+  .cardBottom {
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+  }
+  
+  .leftCol {
+    max-height: 400px;
+  }
+  
+  .citiesWrap {
+    max-height: 300px;
+    overflow-y: auto;
+    gap: 8px;
+  }
+  
+  .cityItem {
+    padding: 14px 18px;
+  }
+  
+  .avatar {
+    width: 64px;
+    height: 64px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .inner {
+    padding: 0 15px;
+  }
+  
+  .leftCol,
+  .rightCol {
+    padding: 18px;
+    margin: 0 -15px;
+    border-radius: 0;
+    border-left: none;
+    border-right: none;
+  }
+  
+  .search {
+    font-size: 16px; /* Prevent zoom on iOS */
+    padding: 14px 18px 14px 42px;
+  }
+  
+  .columnTitle {
+    font-size: 1.1rem;
+  }
+  
+  .cardName {
+    font-size: 1rem;
+  }
+  
+  .viewBtn {
+    padding: 14px 28px;
+    font-size: 0.9rem;
+    width: 100%;
+    text-align: center;
+  }
+}

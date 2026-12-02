@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Ismailia Museum",
+    "slug": "ismailia-museum",
+    "type": "archaeological",
+    "description": "The Ismailia Museum houses a fascinating collection of artifacts documenting the region's history from Pharaonic times through the modern era. The museum's Greco-Roman section is particularly notable, featuring mosaics, statues, and everyday objects from ancient settlements along the canal route. Special exhibits cover the Suez Canal's construction, including tools, photographs, and documents from Ferdinand de Lesseps' era. The museum's garden displays larger stone monuments and provides a peaceful setting for reflection on the area's layered history.",
+    "shortDescription": "Regional museum featuring Greco-Roman artifacts, Suez Canal construction history, and ancient Egyptian collections.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Ismailia_Museum.jpg/1280px-Ismailia_Museum.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.2654, 30.5903]
+    },
+    "address": "Mohammed Ali Quay, Ismailia, Ismailia Governorate",
+    "ticketPrice": 30,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "rating": 4.3,
+    "tags": ["museum", "archaeology", "Greco-Roman", "Suez Canal", "history"],
+    "sources": ["https://en.wikipedia.org/wiki/Ismailia_Museum"]
+  },
+  {
+    "name": "De Lesseps House",
+    "slug": "de-lesseps-house",
+    "type": "archaeological",
+    "description": "The historic residence of Ferdinand de Lesseps, the French diplomat who masterminded the Suez Canal's construction, has been converted into a museum. The beautifully preserved colonial-style house contains original furniture, personal belongings, construction plans, and correspondence related to the canal project. Visitors can explore rooms where crucial decisions were made and gain insights into the monumental engineering challenge of connecting the Mediterranean to the Red Sea. The house's architecture exemplifies 19th-century European colonial design adapted to Egyptian climate.",
+    "shortDescription": "Historic colonial residence of Ferdinand de Lesseps, now a museum showcasing Suez Canal construction history.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Colonial_house_museum.jpg/1280px-Colonial_house_museum.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.2701, 30.5845]
+    },
+    "address": "Mohammed Ali Street, Ismailia, Ismailia Governorate",
+    "ticketPrice": 25,
+    "openingHours": "9:00 AM - 4:00 PM",
+    "rating": 4.4,
+    "tags": ["historic house", "museum", "colonial", "Suez Canal", "Ferdinand de Lesseps"],
+    "sources": ["https://en.wikipedia.org/wiki/Ferdinand_de_Lesseps"]
+  },
+  {
+    "name": "Lake Timsah Waterfront",
+    "slug": "lake-timsah-waterfront",
+    "type": "entertainment",
+    "description": "Lake Timsah (Crocodile Lake) is a scenic saltwater lake connected to the Suez Canal, offering beautiful waterfront recreation in the heart of Ismailia. The corniche features walking and cycling paths, landscaped gardens, playgrounds, and cafes with lake views. Visitors enjoy watching ships transit through the canal section crossing the lake, creating a unique spectacle of massive vessels seemingly sailing through the city. The area is particularly popular for evening strolls when the setting sun reflects off the water.",
+    "shortDescription": "Scenic saltwater lake with waterfront promenade, cafes, and unique views of Suez Canal ships crossing the lake.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Lake_Timsah.jpg/1280px-Lake_Timsah.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.2621, 30.5989]
+    },
+    "address": "Lake Timsah Corniche, Ismailia, Ismailia Governorate",
+    "ticketPrice": 0,
+    "openingHours": "Open 24 hours",
+    "rating": 4.5,
+    "tags": ["lake", "waterfront", "promenade", "Suez Canal", "recreation", "scenic"],
+    "sources": ["https://en.wikipedia.org/wiki/Lake_Timsah"]
+  },
+  {
+    "name": "Ismailia Sports Club",
+    "slug": "ismailia-sports-club",
+    "type": "entertainment",
+    "description": "One of Egypt's oldest and most prestigious sports clubs, Ismailia Sports Club offers extensive recreational facilities including football fields, tennis courts, swimming pools, and a golf course. The club's beautiful grounds feature mature trees and gardens, making it a pleasant retreat for members and visitors. The club has produced numerous Egyptian national team athletes and maintains a strong community presence. Day passes allow visitors to enjoy the facilities, restaurants, and social atmosphere that has made the club an Ismailia institution since 1924.",
+    "shortDescription": "Historic sports club with comprehensive facilities including golf, tennis, swimming, and beautiful landscaped grounds.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Sports_club_facilities.jpg/1280px-Sports_club_facilities.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.2734, 30.6012]
+    },
+    "address": "Sultan Hussein Street, Ismailia, Ismailia Governorate",
+    "ticketPrice": 100,
+    "openingHours": "6:00 AM - 10:00 PM",
+    "rating": 4.4,
+    "tags": ["sports club", "recreation", "golf", "tennis", "swimming", "historic"],
+    "sources": ["https://en.wikipedia.org/wiki/Ismaily_SC"]
+  },
+  {
+    "name": "Mercure Ismailia Forsan Island",
+    "slug": "mercure-ismailia-forsan-island",
+    "type": "hotels",
+    "description": "Mercure Ismailia Forsan Island is a four-star resort hotel situated on a lush island in Lake Timsah, connected to the city by bridges. The hotel offers modern rooms with lake or garden views, a large outdoor pool, multiple restaurants serving international and Egyptian cuisine, and a spa. Water sports facilities, tennis courts, and landscaped gardens make it ideal for both leisure and business travelers. The unique island setting provides tranquility while remaining close to city attractions and the Suez Canal.",
+    "shortDescription": "Four-star island resort on Lake Timsah featuring pool, spa, water sports, and serene natural setting.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Island_resort_hotel.jpg/1280px-Island_resort_hotel.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.2589, 30.6134]
+    },
+    "address": "Forsan Island, Lake Timsah, Ismailia, Ismailia Governorate",
+    "ticketPrice": 1200,
+    "openingHours": "24/7 Check-in",
+    "rating": 4.3,
+    "tags": ["resort", "four-star", "island", "lake view", "spa", "water sports"],
+    "sources": ["https://en.wikipedia.org/wiki/Ismailia"]
+  },
+  {
+    "name": "Nefertari Hotel Ismailia",
+    "slug": "nefertari-hotel-ismailia",
+    "type": "hotels",
+    "description": "Nefertari Hotel is a reliable three-star establishment offering comfortable accommodations at reasonable rates in central Ismailia. The hotel features clean, well-appointed rooms with essential amenities, a restaurant serving Egyptian and continental breakfast, and a helpful staff familiar with local attractions. Its location near the train station and main commercial district makes it convenient for travelers exploring the Suez Canal region or conducting business in the city. The hotel provides good value for budget-conscious visitors.",
+    "shortDescription": "Comfortable three-star hotel in central Ismailia offering good value and convenient access to city attractions.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Budget_city_hotel.jpg/1280px-Budget_city_hotel.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.2689, 30.5867]
+    },
+    "address": "Sultan Hussein Street, Ismailia, Ismailia Governorate",
+    "ticketPrice": 450,
+    "openingHours": "24/7 Check-in",
+    "rating": 3.7,
+    "tags": ["hotel", "three-star", "budget-friendly", "central", "business"],
+    "sources": ["https://en.wikipedia.org/wiki/Ismailia"]
+  },
+  {
+    "name": "Ismailia International Film Festival",
+    "slug": "ismailia-film-festival",
+    "type": "events",
+    "description": "The Ismailia International Film Festival for Documentaries and Shorts is one of the oldest competitive film festivals in the Middle East, established in 1991. The week-long event screens documentary and short films from around the world, with competitions in various categories and prizes for outstanding work. Filmmakers, critics, and cinema enthusiasts gather for screenings, workshops, panel discussions, and networking opportunities. The festival has become an important platform for documentary filmmakers to showcase their work and engage with regional audiences.",
+    "shortDescription": "Prestigious international film festival for documentaries and shorts with screenings, competitions, and filmmaker workshops.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Film_festival_screening.jpg/1280px-Film_festival_screening.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.2712, 30.5921]
+    },
+    "address": "Ismailia Cultural Palace, Ismailia, Ismailia Governorate",
+    "ticketPrice": 40,
+    "openingHours": "June annually, 4:00 PM - 11:00 PM",
+    "rating": 4.6,
+    "tags": ["film festival", "international", "documentary", "cinema", "culture", "annual"],
+    "sources": ["https://en.wikipedia.org/wiki/Ismailia_International_Film_Festival"]
+  },
+  {
+    "name": "Suez Canal Crossing Day",
+    "slug": "suez-canal-crossing-day",
+    "type": "events",
+    "description": "Celebrated on October 6th as part of national Armed Forces Day, this event in Ismailia holds special significance as the city was on the front lines during the 1973 October War. Commemorations include military parades, air force flyovers, exhibitions of military equipment, and ceremonies honoring veterans. The Suez Canal crossing was a pivotal moment in Egyptian history, and Ismailia residents mark the day with patriotic fervor. Cultural performances, fireworks, and public gatherings create a festive yet respectful atmosphere honoring those who served.",
+    "shortDescription": "October 6 commemoration of the 1973 Suez Canal crossing with military parades, ceremonies, and patriotic celebrations.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/October_war_commemoration.jpg/1280px-October_war_commemoration.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.2678, 30.5934]
+    },
+    "address": "Liberation Square, Ismailia, Ismailia Governorate",
+    "ticketPrice": 0,
+    "openingHours": "October 6 annually, all day",
+    "rating": 4.7,
+    "tags": ["national day", "military", "commemoration", "October War", "patriotic", "annual"],
+    "sources": ["https://en.wikipedia.org/wiki/Crossing_of_the_Suez_Canal"]
+  }
+]

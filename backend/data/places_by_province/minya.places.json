@@ -1,0 +1,814 @@
+{
+  "Minya": {
+    "archaeological": [
+      {
+        "name": "Beni Hassan Tombs",
+        "slug": "beni-hassan-tombs-minya",
+        "type": "archaeological",
+        "description": "Ancient rock-cut tombs overlooking the Nile Valley, famous for Middle Kingdom wall paintings and burial architecture.",
+        "shortDescription": "Middle Kingdom tombs with vivid wall scenes.",
+        "images": [
+          "https://tourism.minya.gov.eg/assets/images/baniHassan/bani.jpg",
+          "https://tourism.minya.gov.eg/assets/images/baniHassan/amenmhat.jpg",
+          "https://tourism.minya.gov.eg/assets/images/baniHassan/khity.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.905524,
+            27.662056
+          ]
+        },
+        "address": "Beni Hassan, Minya, Egypt",
+        "openingHours": "8:00 AM - 5:00 PM",
+        "ticketPrice": 100
+      },
+      {
+        "name": "Tuna el-Gebel",
+        "slug": "tuna-el-gebel-minya",
+        "type": "archaeological",
+        "description": "A vast Greco-Roman necropolis with tombs, temples, and sacred animal catacombs linked to the cult of Thoth.",
+        "shortDescription": "Greco-Roman necropolis with tombs and catacombs.",
+        "images": [
+          "https://tourism.minya.gov.eg/assets/images/tuna/tunaelgabel.jpeg",
+          "https://tourism.minya.gov.eg/assets/images/tuna/tuna14.jpg",
+          "https://tourism.minya.gov.eg/assets/images/tuna/tuna12.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.738468,
+            27.773628
+          ]
+        },
+        "address": "Tuna el-Gebel, Minya, Egypt",
+        "openingHours": "8:00 AM - 4:00 PM",
+        "ticketPrice": 80
+      },
+      {
+        "name": "Tell el-Amarna",
+        "slug": "tell-el-amarna-minya",
+        "type": "archaeological",
+        "description": "The remains of Akhenaten's capital city Akhetaten, a key site of the Amarna Period with temples, palaces, and nearby tombs.",
+        "shortDescription": "Akhenaten's capital and Amarna Period heritage.",
+        "images": [
+          "https://tourism.minya.gov.eg/assets/images/tel_amarna/tel_amarna1.jpg",
+          "https://tourism.minya.gov.eg/assets/images/tel_amarna/tel_amarna2.jpg",
+          "https://tourism.minya.gov.eg/assets/images/tel_amarna/tel_amarna3.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.905524,
+            27.662056
+          ]
+        },
+        "address": "Tell el-Amarna, Minya, Egypt",
+        "openingHours": "8:00 AM - 5:00 PM",
+        "ticketPrice": 120
+      },
+      {
+        "name": "Fraser's Graves",
+        "slug": "frasers-graves-minya",
+        "type": "archaeological",
+        "description": "An Old Kingdom necropolis of rock-cut tombs near Tihna el-Gebel, known for early provincial elite burials.",
+        "shortDescription": "Old Kingdom rock-cut tombs near Minya.",
+        "images": [
+          "https://tourism.minya.gov.eg/assets/images/freezer/freezer.jpg",
+          "https://tourism.minya.gov.eg/assets/images/freezer/freezer1.jpg",
+          "https://tourism.minya.gov.eg/assets/images/freezer/freezer2.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.768333,
+            28.157167
+          ]
+        },
+        "address": "Near Tihna el-Gebel, Minya, Egypt",
+        "openingHours": "Typically 8:00 AM - 5:00 PM",
+        "ticketPrice": 0
+      },
+      {
+        "name": "Sultan's Corner (Zawyet Sultan)",
+        "slug": "zawyet-sultan-minya",
+        "type": "archaeological",
+        "description": "A historic cemetery and pilgrimage site near Minya City featuring domed tombs, mausoleums, and local religious heritage.",
+        "shortDescription": "Historic cemetery with mausoleums and shrines.",
+        "images": [
+          "https://tourism.minya.gov.eg/assets/images/zawya/zawya.jpg",
+          "https://tourism.minya.gov.eg/assets/images/zawya/zawya1.jpg",
+          "https://tourism.minya.gov.eg/assets/images/zawya/zawya2.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.814967,
+            28.065362
+          ]
+        },
+        "address": "East bank of the Nile near Minya, Egypt",
+        "openingHours": "Daytime access",
+        "ticketPrice": 0
+      },
+      {
+        "name": "Mallawy Museum",
+        "slug": "mallawy-museum-minya",
+        "type": "archaeological",
+        "description": "A regional museum showcasing artifacts from Minya’s archaeological sites across Pharaonic, Greco-Roman, Coptic, and Islamic eras.",
+        "shortDescription": "Regional museum for Minya’s multi-era heritage.",
+        "images": [
+          "https://tourism.minya.gov.eg/assets/images/mthaf/mat7af.jpg",
+          "https://tourism.minya.gov.eg/assets/images/mthaf/mat7af1.jpg",
+          "https://tourism.minya.gov.eg/assets/images/mthaf/mat7af2.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.844428,
+            27.735808
+          ]
+        },
+        "address": "Mallawi, Minya, Egypt",
+        "openingHours": "9:00 AM - 5:00 PM",
+        "ticketPrice": 0
+      },
+      {
+        "name": "El Ashmunein (Hermopolis Magna)",
+        "slug": "el-ashmunein-hermopolis-minya",
+        "type": "archaeological",
+        "description": "An ancient cult center of Thoth with temple ruins, colonnades, and remains from Pharaonic through Greco-Roman and Coptic periods.",
+        "shortDescription": "Hermopolis Magna ruins and open-air remains.",
+        "images": [
+          "https://tourism.minya.gov.eg/assets/images/ashmunin/ashmunin_main.jpg",
+          "https://tourism.minya.gov.eg/assets/images/ashmunin/ashmunin1.jpg",
+          "https://tourism.minya.gov.eg/assets/images/ashmunin/ashmunin2.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.80171,
+            27.781394
+          ]
+        },
+        "address": "El Ashmunein, Minya, Egypt",
+        "openingHours": "Daytime access",
+        "ticketPrice": 35
+      },
+      {
+        "name": "Deir el-Bersha",
+        "slug": "deir-el-bersha-minya",
+        "type": "archaeological",
+        "description": "A Middle Kingdom necropolis with rock-cut tombs of governors and officials, known for wall paintings including the Djehutyhotep statue-transport scene.",
+        "shortDescription": "Middle Kingdom necropolis with painted tombs.",
+        "images": [
+          "https://tourism.minya.gov.eg/assets/images/dirElbarsha/direlbarsha4.png",
+          "https://tourism.minya.gov.eg/assets/images/dirElbarsha/dirElbarsha.png",
+          "https://tourism.minya.gov.eg/assets/images/dirElbarsha/direlbarsha2.png"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.9,
+            27.73
+          ]
+        },
+        "address": "Deir el-Bersha, Minya, Egypt",
+        "openingHours": "8:00 AM - 4:00 PM",
+        "ticketPrice": 80
+      },
+      {
+        "name": "Sheikh Abada (Antinopolis)",
+        "slug": "sheikh-abada-antinopolis-minya",
+        "type": "archaeological",
+        "description": "Archaeological remains of the Roman city of Antinopolis, with layers of Greco-Roman urbanism and later Coptic and Islamic heritage.",
+        "shortDescription": "Roman Antinopolis ruins with multi-era layers.",
+        "images": [
+          "https://tourism.minya.gov.eg/assets/images/ebadah/ebadah.jpg",
+          "https://tourism.minya.gov.eg/assets/images/ebadah/ebadah1.jpg",
+          "https://tourism.minya.gov.eg/assets/images/ebadah/ebadah2.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.903611,
+            27.737222
+          ]
+        },
+        "address": "Sheikh Abada, Minya, Egypt",
+        "openingHours": "8:00 AM - 4:00 PM",
+        "ticketPrice": 60
+      },
+      {
+        "name": "Deir Abu Hinnis",
+        "slug": "deir-abu-hinnis-minya",
+        "type": "archaeological",
+        "description": "A cliffside Coptic site near Mallawi with rock-cut churches and early Christian art, associated with the Holy Family route.",
+        "shortDescription": "Rock-cut Coptic churches near Mallawi.",
+        "images": [
+          "https://tourism.minya.gov.eg/assets/images/dirAbohenes/dirAbohenes.jpg",
+          "https://tourism.minya.gov.eg/assets/images/dirAbohenes/dirAbohenes1.jpg",
+          "https://tourism.minya.gov.eg/assets/images/dirAbohenes/dirAbohenes2.png"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.753112,
+            28.091698
+          ]
+        },
+        "address": "Near Mallawi, Minya, Egypt",
+        "openingHours": "8:00 AM - 4:00 PM",
+        "ticketPrice": 0
+      },
+      {
+        "name": "Al-Asqalani Mosque",
+        "slug": "al-asqalani-mosque-minya",
+        "type": "archaeological",
+        "description": "A historic Ottoman-era mosque in Minya, known for its dome, minaret, and cultural-religious significance.",
+        "shortDescription": "Ottoman-era mosque and heritage landmark.",
+        "images": [
+          "https://tourism.minya.gov.eg/assets/images/3skalany/3skalany.jpg",
+          "https://tourism.minya.gov.eg/assets/images/3skalany/3skalany1.jpg",
+          "https://tourism.minya.gov.eg/assets/images/3skalany/3skalany2.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.7601,
+            28.0835
+          ]
+        },
+        "address": "Minya City, Minya, Egypt",
+        "openingHours": "During prayer times",
+        "ticketPrice": 0
+      },
+      {
+        "name": "Al-Yousifi Mosque",
+        "slug": "al-yousifi-mosque-minya",
+        "type": "archaeological",
+        "description": "A Fatimid-era mosque reflecting early Islamic architectural heritage in Upper Egypt.",
+        "shortDescription": "Fatimid-era mosque with historic minaret.",
+        "images": [
+          "https://tourism.minya.gov.eg/assets/images/yousfy/yousfy.jpg",
+          "https://tourism.minya.gov.eg/assets/images/yousfy/yousfy1.jpg",
+          "https://tourism.minya.gov.eg/assets/images/yousfy/yousfy2.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.7503,
+            28.0872
+          ]
+        },
+        "address": "Minya City, Minya, Egypt",
+        "openingHours": "During prayer times",
+        "ticketPrice": 0
+      },
+      {
+        "name": "Istabl Antar",
+        "slug": "istabl-antar-minya",
+        "type": "archaeological",
+        "description": "A cliffside area with rock-cut tombs dating to the Old and Middle Kingdoms, offering panoramic Nile Valley views.",
+        "shortDescription": "Rock-cut tombs and Nile Valley panoramas.",
+        "images": [
+          "https://tourism.minya.gov.eg/assets/images/istablantar/istablantar.jpg",
+          "https://tourism.minya.gov.eg/assets/images/istablantar/istablantar1.jpg",
+          "https://tourism.minya.gov.eg/assets/images/istablantar/istablantar2.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.8495,
+            27.9312
+          ]
+        },
+        "address": "Near Abu Qurqas, Minya, Egypt",
+        "openingHours": "8:00 AM - 5:00 PM",
+        "ticketPrice": 0
+      },
+      {
+        "name": "Tihna El-Gebel (Akoris)",
+        "slug": "tihna-el-gebel-akoris-minya",
+        "type": "archaeological",
+        "description": "A multi-period site (Akoris) with rock-cut tombs, temples, and later Coptic remains carved into desert cliffs.",
+        "shortDescription": "Layered Pharaonic-to-Coptic cliffside heritage.",
+        "images": [
+          "https://tourism.minya.gov.eg/assets/images/tihna/tihna.jpg",
+          "https://tourism.minya.gov.eg/assets/images/tihna/tihna1.jpg",
+          "https://tourism.minya.gov.eg/assets/images/tihna/tihna2.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.7991,
+            28.1336
+          ]
+        },
+        "address": "Tihna el-Gebel, Minya, Egypt",
+        "openingHours": "8:00 AM - 5:00 PM",
+        "ticketPrice": 0
+      },
+      {
+        "name": "Al-Wadaa Al-Omrawi Mosque",
+        "slug": "al-wadaa-al-omrawi-mosque-minya",
+        "type": "archaeological",
+        "description": "A historic Ottoman-era mosque in Minya City associated with local Sufi tradition.",
+        "shortDescription": "Historic mosque and spiritual landmark.",
+        "images": [
+          "https://tourism.minya.gov.eg/assets/images/wadaa/wadaa.jpg",
+          "https://tourism.minya.gov.eg/assets/images/wadaa/wadaa1.jpg",
+          "https://tourism.minya.gov.eg/assets/images/wadaa/wadaa2.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.7509,
+            28.0948
+          ]
+        },
+        "address": "Minya City, Minya, Egypt",
+        "openingHours": "During prayer times",
+        "ticketPrice": 0
+      },
+      {
+        "name": "Al-Lamty Mosque",
+        "slug": "al-lamty-mosque-minya",
+        "type": "archaeological",
+        "description": "A notable Ottoman-era mosque in Minya City with a calm atmosphere and classic Islamic architectural details.",
+        "shortDescription": "Ottoman-era mosque and heritage site.",
+        "images": [
+          "https://tourism.minya.gov.eg/assets/images/lamty/lamty.png",
+          "https://tourism.minya.gov.eg/assets/images/lamty/lamty1.jpg",
+          "https://tourism.minya.gov.eg/assets/images/lamty/lamty2.jpeg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.7501,
+            28.0985
+          ]
+        },
+        "address": "Minya City, Minya, Egypt",
+        "openingHours": "During prayer times",
+        "ticketPrice": 0
+      },
+      {
+        "name": "Al-Foli Mosque",
+        "slug": "al-foli-mosque-minya",
+        "type": "archaeological",
+        "description": "A major religious landmark in Minya named after Sheikh Ahmed Al-Foli, with a mausoleum and long-standing cultural traditions.",
+        "shortDescription": "Historic mosque and Sufi heritage landmark.",
+        "images": [
+          "https://tourism.minya.gov.eg/assets/images/foli/foli.jpg",
+          "https://tourism.minya.gov.eg/assets/images/foli/foli1.jpeg",
+          "https://tourism.minya.gov.eg/assets/images/foli/foli5.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.7541,
+            28.0873
+          ]
+        },
+        "address": "Minya City, Minya, Egypt",
+        "openingHours": "During prayer times",
+        "ticketPrice": 0
+      },
+      {
+        "name": "Ali Shaarawy Mosque",
+        "slug": "ali-shaarawy-mosque-minya",
+        "type": "archaeological",
+        "description": "A prominent modern Islamic landmark in Minya City reflecting neo-Islamic and Ottoman-inspired design.",
+        "shortDescription": "Modern landmark mosque in central Minya.",
+        "images": [
+          "https://tourism.minya.gov.eg/assets/images/shaarawy/shaarawy.jpg",
+          "https://tourism.minya.gov.eg/assets/images/shaarawy/shaarawy1.jpg",
+          "https://tourism.minya.gov.eg/assets/images/shaarawy/shaarawy2.jpeg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.7494,
+            28.0926
+          ]
+        },
+        "address": "Minya City, Minya, Egypt",
+        "openingHours": "During prayer times",
+        "ticketPrice": 0
+      },
+      {
+        "name": "Anba Bahur Church",
+        "slug": "anba-bahur-church-minya",
+        "type": "archaeological",
+        "description": "A key Coptic Orthodox church in Minya reflecting the region’s Christian community and heritage.",
+        "shortDescription": "Coptic church and community landmark.",
+        "images": [
+          "https://tourism.minya.gov.eg/assets/images/bahur/bahur.jpg",
+          "https://tourism.minya.gov.eg/assets/images/bahur/bahur1.jpg",
+          "https://tourism.minya.gov.eg/assets/images/bahur/bahur2.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.7518,
+            28.0941
+          ]
+        },
+        "address": "Minya City, Minya, Egypt",
+        "openingHours": "7:00 AM - 8:00 PM",
+        "ticketPrice": 0
+      },
+      {
+        "name": "Monastery of the Virgin Mary (Gabal Al-Tair, Samalut)",
+        "slug": "monastery-virgin-mary-gabal-al-tair-samalut-minya",
+        "type": "archaeological",
+        "description": "A major Christian pilgrimage destination at Gabal Al-Tair near Samalut, associated with the Holy Family route and a cliff-carved church.",
+        "shortDescription": "Holy Family pilgrimage monastery overlooking the Nile.",
+        "images": [
+          "https://tourism.minya.gov.eg/assets/images/virginmonastery/virginmonastery.jpg",
+          "https://tourism.minya.gov.eg/assets/images/virginmonastery/virginmonastery1.jpg",
+          "https://tourism.minya.gov.eg/assets/images/virginmonastery/virginmonastery2.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.7331,
+            28.3336
+          ]
+        },
+        "address": "Samalut, Minya, Egypt",
+        "openingHours": "8:00 AM - 6:00 PM",
+        "ticketPrice": 0
+      },
+      {
+        "name": "Al-Bahnasa (City of Martyrs) - Bani Mazar",
+        "slug": "al-bahnasa-city-of-martyrs-bani-mazar-minya",
+        "type": "archaeological",
+        "description": "Historically significant area (ancient Oxyrhynchus) with deep religious heritage, known as the City of Martyrs.",
+        "shortDescription": "Oxyrhynchus heritage and religious pilgrimage site.",
+        "images": [
+          "https://tourism.minya.gov.eg/assets/images/bahnasa/bahnasa_main.jpeg",
+          "https://tourism.minya.gov.eg/assets/images/bahnasa/bahnasa1.jpg",
+          "https://tourism.minya.gov.eg/assets/images/bahnasa/bahnasa7.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.6833,
+            28.5833
+          ]
+        },
+        "address": "West of Bani Mazar, Minya, Egypt",
+        "openingHours": "Open daily",
+        "ticketPrice": 0
+      },
+      {
+        "name": "The Aten Museum (Aton Museum) - Minya",
+        "slug": "aten-museum-minya",
+        "type": "archaeological",
+        "description": "A modern museum project celebrating Akhenaten and the Amarna Period, located on the Nile in Minya City.",
+        "shortDescription": "Modern museum focused on the Amarna Period.",
+        "images": [
+          "https://tourism.minya.gov.eg/assets/images/atony.jpg",
+          "https://tourism.minya.gov.eg/assets/images/atony1.jpg",
+          "https://tourism.minya.gov.eg/assets/images/atony2.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.7513,
+            28.0935
+          ]
+        },
+        "address": "Minya City, Minya, Egypt",
+        "openingHours": "9:00 AM - 5:00 PM",
+        "ticketPrice": 0
+      }
+    ],
+    "entertainment": [
+      {
+        "name": "Minya Corniche",
+        "slug": "minya-corniche",
+        "type": "entertainment",
+        "description": "A scenic waterfront promenade along the Nile River, popular for walking, sunsets, and river views.",
+        "shortDescription": "Nile-side promenade for walks and views.",
+        "images": [
+          "https://tourism.minya.gov.eg/assets/images/kornish/kornish4.jpg",
+          "https://tourism.minya.gov.eg/assets/images/kornish/kornish1.jpg",
+          "https://tourism.minya.gov.eg/assets/images/kornish/kornish6.jpeg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.7503,
+            28.1099
+          ]
+        },
+        "address": "Minya City, Minya, Egypt",
+        "openingHours": "24 hours",
+        "ticketPrice": 0
+      }
+    ],
+    "hotels": [
+      {
+        "name": "MG Nefertiti",
+        "slug": "mg-nefertiti-minya",
+        "type": "hotels",
+        "description": "Hotel on the Corniche in Minya.",
+        "shortDescription": "Corniche hotel in Minya.",
+        "images": [
+          "https://tourism.minya.gov.eg/assets/images/hotels/mg3.jpg",
+          "https://tourism.minya.gov.eg/assets/images/hotels/mgHotel.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.749678,
+            28.113913
+          ]
+        },
+        "address": "Corniche, Minya, Egypt",
+        "phone": "01220883347",
+        "email": "reservations@mgnefertiti.com",
+        "stars": 4
+      },
+      {
+        "name": "Grand Aton",
+        "slug": "grand-aton-minya",
+        "type": "hotels",
+        "description": "Hotel on the Corniche in Minya.",
+        "shortDescription": "Corniche hotel with basic amenities.",
+        "images": [
+          "https://tourism.minya.gov.eg/assets/images/hotels/Aton/aton1.jpg",
+          "https://tourism.minya.gov.eg/assets/images/hotels/Aton/aton2.jpg",
+          "https://tourism.minya.gov.eg/assets/images/hotels/Aton/aton3.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.751081,
+            28.113914
+          ]
+        },
+        "address": "Corniche, Minya, Egypt",
+        "phone": "010 00308020",
+        "stars": 3
+      },
+      {
+        "name": "Horus",
+        "slug": "horus-hotel-minya",
+        "type": "hotels",
+        "description": "Hotel on the Corniche in Minya.",
+        "shortDescription": "Corniche hotel with pool and restaurant.",
+        "images": [
+          "https://tourism.minya.gov.eg/assets/images/hotels/Horus/horus.jpg",
+          "https://tourism.minya.gov.eg/assets/images/hotels/Horus/horus1.jpg",
+          "https://tourism.minya.gov.eg/assets/images/hotels/Horus/horus2.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.750457,
+            28.115338
+          ]
+        },
+        "address": "Corniche, Minya, Egypt",
+        "phone": "086/2316660",
+        "email": "horusresortmenia@yahoo.com",
+        "stars": 4
+      },
+      {
+        "name": "Savoy",
+        "slug": "savoy-hotel-minya",
+        "type": "hotels",
+        "description": "Hotel at El Mahatta Square (Minya).",
+        "shortDescription": "Central Minya hotel.",
+        "images": [
+          "https://tourism.minya.gov.eg/assets/images/hotels/Savoy.png"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.754476,
+            28.097319
+          ]
+        },
+        "address": "El Mahatta Square, Minya, Egypt",
+        "phone": "086/2343494",
+        "email": "Reservation@savoy-elminya.com",
+        "stars": 4.5
+      },
+      {
+        "name": "Armed Forces Hotel",
+        "slug": "armed-forces-hotel-minya",
+        "type": "hotels",
+        "description": "Hotel on East Nile (Minya).",
+        "shortDescription": "Hotel near the Nile with facilities.",
+        "images": [
+          "https://tourism.minya.gov.eg/assets/images/hotels/Armed%20Forces%20Hotel.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.772246,
+            28.091574
+          ]
+        },
+        "address": "East Nile, Minya, Egypt",
+        "phone": "086/2366274",
+        "email": "marketing@afh.jo",
+        "stars": 3
+      },
+      {
+        "name": "C-Boat (Floating Hotel)",
+        "slug": "c-boat-floating-hotel-minya",
+        "type": "hotels",
+        "description": "Floating hotel at the Evangelical Authority marina (Minya).",
+        "shortDescription": "Floating hotel on the Nile.",
+        "images": [
+          "https://tourism.minya.gov.eg/assets/images/hotels/c-boat/c-boat1.jpg",
+          "https://tourism.minya.gov.eg/assets/images/hotels/c-boat/c-boat2.jpg",
+          "https://tourism.minya.gov.eg/assets/images/hotels/c-boat/c-boat3.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.758276,
+            28.102178
+          ]
+        },
+        "address": "Marina, Minya, Egypt",
+        "phone": "01278722340",
+        "email": "dahabiah@ceoss.org.eg",
+        "stars": 3
+      },
+      {
+        "name": "Cleopatra",
+        "slug": "cleopatra-hotel-minya",
+        "type": "hotels",
+        "description": "Hotel on Taha Hussein St (Minya).",
+        "shortDescription": "City hotel in Minya.",
+        "images": [
+          "https://tourism.minya.gov.eg/assets/images/hotels/cleo.png"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.749439,
+            28.112404
+          ]
+        },
+        "address": "Taha Hussein St, Minya, Egypt",
+        "phone": "086/2370800",
+        "email": "info@cleopatra.com",
+        "stars": 3
+      },
+      {
+        "name": "Lotus",
+        "slug": "lotus-hotel-minya",
+        "type": "hotels",
+        "description": "Hotel on Port Said St (Minya).",
+        "shortDescription": "Budget hotel in Minya.",
+        "images": [
+          "https://tourism.minya.gov.eg/assets/images/hotels/Lotus.png"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.752481,
+            28.101631
+          ]
+        },
+        "address": "Port Said St, Minya, Egypt",
+        "phone": "086/2364541",
+        "email": "Loutsnk1965@gmail.com",
+        "stars": 2
+      },
+      {
+        "name": "Ibn Khasib",
+        "slug": "ibn-khasib-hotel-minya",
+        "type": "hotels",
+        "description": "Hotel on Ragheb St (Minya).",
+        "shortDescription": "Simple city hotel.",
+        "images": [
+          "https://tourism.minya.gov.eg/assets/images/hotels/abn%20alkseb.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.75541,
+            28.09681
+          ]
+        },
+        "address": "Ragheb St, Minya, Egypt",
+        "phone": "086/2364535",
+        "stars": 3
+      },
+      {
+        "name": "Akhenaton",
+        "slug": "akhenaton-hotel-minya",
+        "type": "hotels",
+        "description": "Hotel on the Corniche (Minya).",
+        "shortDescription": "Corniche hotel.",
+        "images": [
+          "https://tourism.minya.gov.eg/assets/images/hotels/Akhenaton.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.749,
+            28.100132
+          ]
+        },
+        "address": "Corniche, Minya, Egypt",
+        "phone": "086/2365918",
+        "stars": 3.4
+      },
+      {
+        "name": "Omar Khayyam",
+        "slug": "omar-khayyam-hotel-minya",
+        "type": "hotels",
+        "description": "Hotel on Damran St (Minya).",
+        "shortDescription": "Popular city hotel.",
+        "images": [
+          "https://tourism.minya.gov.eg/assets/images/hotels/Omar%20Khayyam.png"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.758577,
+            28.099108
+          ]
+        },
+        "address": "Damran St, Minya, Egypt",
+        "phone": "086/2365666",
+        "stars": 2
+      },
+      {
+        "name": "Al Nile",
+        "slug": "al-nile-hotel-minya",
+        "type": "hotels",
+        "description": "Hotel on Taha Hussein St (Minya).",
+        "shortDescription": "City hotel in Minya.",
+        "images": [
+          "https://tourism.minya.gov.eg/assets/images/hotels/Al%20Nile.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.749,
+            28.100132
+          ]
+        },
+        "address": "Taha Hussein St, Minya, Egypt",
+        "phone": "086/2363204"
+      },
+      {
+        "name": "Palace",
+        "slug": "palace-hotel-minya",
+        "type": "hotels",
+        "description": "Hotel at Palace Square (Minya).",
+        "shortDescription": "Budget hotel near Palace Square.",
+        "images": [
+          "https://tourism.minya.gov.eg/assets/images/hotels/Palace.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.756613,
+            28.098467
+          ]
+        },
+        "address": "Palace Square, Minya, Egypt",
+        "phone": "086/2364021",
+        "email": "mohamed.adel2010.ma@gmail.com",
+        "stars": 2
+      },
+      {
+        "name": "Queen Isis Hotel",
+        "slug": "queen-isis-hotel-minya",
+        "type": "hotels",
+        "description": "Elegant hotel with traditional Egyptian decor.",
+        "shortDescription": "Traditional decor hotel in Minya.",
+        "images": [
+          "https://tourism.minya.gov.eg/assets/images/hotels/Isis/isis2.jpg",
+          "https://tourism.minya.gov.eg/assets/images/hotels/Isis/isis11.png",
+          "https://tourism.minya.gov.eg/assets/images/hotels/Isis/isis8.png"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.7511,
+            28.1102
+          ]
+        },
+        "address": "Minya, Egypt",
+        "phone": "01009992233",
+        "email": "info@queenisis.com",
+        "stars": 4
+      }
+    ],
+    "events": []
+  }
+}

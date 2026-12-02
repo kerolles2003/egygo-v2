@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Tell el-Maskhuta Archaeological Site",
+    "slug": "tell-el-maskhuta",
+    "type": "archaeological",
+    "description": "Tell el-Maskhuta is an ancient archaeological site believed to be the Biblical city of Pithom, one of the store cities built during the Exodus period. Excavations have revealed structures from multiple periods including the Late Period and Persian era. The site features remnants of temples, storage facilities, and residential areas that provide insights into ancient Egyptian life and the region's strategic importance along trade routes between Egypt and Asia.",
+    "shortDescription": "Ancient city ruins believed to be Biblical Pithom, featuring temples and storage facilities from Egyptian and Persian periods.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Archaeological_site_Egypt.jpg/1280px-Archaeological_site_Egypt.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.1089, 30.5769]
+    },
+    "address": "Tell el-Maskhuta, Sharqia Governorate",
+    "ticketPrice": 40,
+    "openingHours": "8:00 AM - 4:00 PM",
+    "rating": 4.1,
+    "tags": ["archaeology", "ancient Egypt", "Biblical site", "excavation", "historical"],
+    "sources": ["https://en.wikipedia.org/wiki/Pithom"]
+  },
+  {
+    "name": "Zagazig Museum",
+    "slug": "zagazig-museum",
+    "type": "archaeological",
+    "description": "Located in the capital of Sharqia Governorate, the Zagazig Museum houses an impressive collection of artifacts from the ancient city of Bubastis and surrounding areas. The museum's exhibits include statues of the cat goddess Bastet, for which Bubastis was famous, along with jewelry, pottery, and funerary objects from various dynasties. The collection offers a comprehensive look at the religious and daily life of ancient Egyptians in the eastern Delta region.",
+    "shortDescription": "Regional museum featuring artifacts from ancient Bubastis, including statues of the cat goddess Bastet.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Egyptian_museum_interior.jpg/1280px-Egyptian_museum_interior.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.5021, 30.5877]
+    },
+    "address": "University Street, Zagazig, Sharqia Governorate",
+    "ticketPrice": 25,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "rating": 4.2,
+    "tags": ["museum", "Bastet", "archaeology", "ancient Egypt", "Delta"],
+    "sources": ["https://en.wikipedia.org/wiki/Zagazig"]
+  },
+  {
+    "name": "Zagazig Zoo and Gardens",
+    "slug": "zagazig-zoo",
+    "type": "entertainment",
+    "description": "Zagazig Zoo is a family-friendly destination featuring a diverse collection of animals, botanical gardens, and recreational facilities. The zoo houses various species of mammals, birds, and reptiles in well-maintained enclosures, while the surrounding gardens provide shaded walking paths and picnic areas. Children's playgrounds, a small train, and food kiosks make it a popular weekend destination for families from across the governorate.",
+    "shortDescription": "Family zoo and botanical garden with diverse animals, playgrounds, and recreational facilities for all ages.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Zoo_gardens.jpg/1280px-Zoo_gardens.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.5134, 30.5921]
+    },
+    "address": "Farouq Street, Zagazig, Sharqia Governorate",
+    "ticketPrice": 20,
+    "openingHours": "9:00 AM - 6:00 PM",
+    "rating": 4.0,
+    "tags": ["zoo", "family", "gardens", "entertainment", "children"],
+    "sources": ["https://en.wikipedia.org/wiki/Zagazig"]
+  },
+  {
+    "name": "Harraz Mall and Entertainment Center",
+    "slug": "harraz-mall",
+    "type": "entertainment",
+    "description": "Harraz Mall is Zagazig's premier shopping and entertainment complex, offering a modern retail experience with international and local brands, a food court, and a cinema multiplex. The mall features air-conditioned comfort, ample parking, and family entertainment zones including gaming arcades and children's play areas. Its contemporary design and diverse offerings have made it a popular destination for shopping and leisure activities in the eastern Delta region.",
+    "shortDescription": "Modern shopping mall with retail stores, cinema, food court, and entertainment facilities for the whole family.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Shopping_mall_interior.jpg/1280px-Shopping_mall_interior.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.4987, 30.5843]
+    },
+    "address": "Ring Road, Zagazig, Sharqia Governorate",
+    "ticketPrice": 0,
+    "openingHours": "10:00 AM - 11:00 PM",
+    "rating": 4.3,
+    "tags": ["mall", "shopping", "cinema", "entertainment", "family"],
+    "sources": ["https://en.wikipedia.org/wiki/Zagazig"]
+  },
+  {
+    "name": "Tolip Al Salam Hotel",
+    "slug": "tolip-al-salam-hotel",
+    "type": "hotels",
+    "description": "Tolip Al Salam Hotel is a distinguished four-star property offering upscale accommodations in Zagazig. The hotel features elegantly decorated rooms with modern amenities, multiple dining options including Egyptian and international restaurants, a fitness center, and spacious conference halls. Its professional service and comprehensive facilities cater to both business travelers and tourists exploring the Sharqia region, making it the preferred choice for discerning visitors.",
+    "shortDescription": "Upscale four-star hotel with elegant rooms, multiple restaurants, and excellent conference facilities in Zagazig.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Luxury_hotel_exterior.jpg/1280px-Luxury_hotel_exterior.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.5078, 30.5812]
+    },
+    "address": "Al Salam Street, Zagazig, Sharqia Governorate",
+    "ticketPrice": 950,
+    "openingHours": "24/7 Check-in",
+    "rating": 4.4,
+    "tags": ["hotel", "luxury", "four-star", "business", "restaurant"],
+    "sources": ["https://en.wikipedia.org/wiki/Zagazig"]
+  },
+  {
+    "name": "Bubastis Hotel",
+    "slug": "bubastis-hotel",
+    "type": "hotels",
+    "description": "Named after the ancient city, Bubastis Hotel offers comfortable three-star accommodations with a blend of modern comfort and local hospitality. The hotel provides clean, well-appointed rooms, a restaurant serving traditional Egyptian cuisine, and friendly service at competitive rates. Its convenient location in central Zagazig makes it an excellent base for visitors exploring archaeological sites and experiencing authentic life in the eastern Delta.",
+    "shortDescription": "Comfortable three-star hotel offering good value accommodations and traditional Egyptian hospitality in central Zagazig.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Mid_range_hotel.jpg/1280px-Mid_range_hotel.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.5103, 30.5889]
+    },
+    "address": "Galaa Street, Zagazig, Sharqia Governorate",
+    "ticketPrice": 500,
+    "openingHours": "24/7 Check-in",
+    "rating": 3.9,
+    "tags": ["hotel", "three-star", "budget-friendly", "central location"],
+    "sources": ["https://en.wikipedia.org/wiki/Zagazig"]
+  },
+  {
+    "name": "Sharqia International Festival",
+    "slug": "sharqia-international-festival",
+    "type": "events",
+    "description": "The Sharqia International Festival is an annual cultural celebration showcasing folk arts, music, and traditions from across Egypt and the Arab world. The multi-day event features traditional dance performances, handicraft exhibitions, poetry recitals, and culinary displays representing the region's rich heritage. Local artisans demonstrate traditional crafts while musicians perform on traditional instruments, creating an immersive experience of authentic Egyptian and Arab culture.",
+    "shortDescription": "Annual cultural festival celebrating folk arts, music, traditional crafts, and culinary heritage from Egypt and Arab nations.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Cultural_festival_performance.jpg/1280px-Cultural_festival_performance.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.5165, 30.5934]
+    },
+    "address": "Sharqia Cultural Palace, Zagazig, Sharqia Governorate",
+    "ticketPrice": 25,
+    "openingHours": "April annually, 4:00 PM - 11:00 PM",
+    "rating": 4.5,
+    "tags": ["festival", "culture", "folk arts", "music", "crafts", "annual"],
+    "sources": ["https://en.wikipedia.org/wiki/Sharqia_Governorate"]
+  },
+  {
+    "name": "Ahmed Orabi Memorial Day",
+    "slug": "ahmed-orabi-memorial-day",
+    "type": "events",
+    "description": "This annual commemoration honors Ahmed Orabi, the nationalist leader born in Sharqia who led the Orabi Revolution against British colonial influence. The event includes historical lectures, patriotic performances, exhibitions about Orabi's life and the nationalist movement, and wreath-laying ceremonies at memorial sites. Schools and cultural organizations participate in activities that educate new generations about this pivotal figure in Egyptian history and the struggle for independence.",
+    "shortDescription": "Annual memorial celebrating nationalist hero Ahmed Orabi with lectures, exhibitions, and patriotic performances.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Ahmed_Orabi.jpg/1280px-Ahmed_Orabi.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.4721, 30.5234]
+    },
+    "address": "Orabi Village, Sharqia Governorate",
+    "ticketPrice": 0,
+    "openingHours": "September 9 annually, 9:00 AM - 5:00 PM",
+    "rating": 4.2,
+    "tags": ["memorial", "history", "nationalism", "cultural", "annual event"],
+    "sources": ["https://en.wikipedia.org/wiki/Ahmed_Orabi"]
+  }
+]

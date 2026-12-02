@@ -1,0 +1,353 @@
+[
+  {
+    "name": "Cairo",
+    "slug": "cairo",
+    "description": "Egypt's capital and largest city, home to ancient pyramids, the Egyptian Museum, and vibrant Islamic Cairo.",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Cairo_-_Egypt.jpg/1280px-Cairo_-_Egypt.jpg",
+    "location": {
+      "type": "Point",
+      "coordinates": [31.2357, 30.0444]
+    },
+    "capital": "Cairo",
+    "population": 9500000,
+    "area": 3085
+  },
+  {
+    "name": "Giza",
+    "slug": "giza",
+    "description": "Home to the Great Pyramids, the Sphinx, and some of the world's most iconic ancient monuments.",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/All_Gizah_Pyramids.jpg/1280px-All_Gizah_Pyramids.jpg",
+    "location": {
+      "type": "Point",
+      "coordinates": [31.2089, 30.0131]
+    },
+    "capital": "Giza",
+    "population": 8800000,
+    "area": 13184
+  },
+  {
+    "name": "Alexandria",
+    "slug": "alexandria",
+    "description": "Egypt's second-largest city and major Mediterranean port, founded by Alexander the Great.",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Bibliotheca_Alexandrina.jpg/1280px-Bibliotheca_Alexandrina.jpg",
+    "location": {
+      "type": "Point",
+      "coordinates": [29.9187, 31.2001]
+    },
+    "capital": "Alexandria",
+    "population": 5200000,
+    "area": 2679
+  },
+  {
+    "name": "Luxor",
+    "slug": "luxor",
+    "description": "Ancient Thebes, the world's greatest open-air museum with temples, tombs, and pharaonic treasures.",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Luxor_Temple_courtyard.jpg/1280px-Luxor_Temple_courtyard.jpg",
+    "location": {
+      "type": "Point",
+      "coordinates": [32.6396, 25.6872]
+    },
+    "capital": "Luxor",
+    "population": 1300000,
+    "area": 2960
+  },
+  {
+    "name": "Aswan",
+    "slug": "aswan",
+    "description": "Southern frontier city known for the High Dam, Nubian culture, and beautiful Nile scenery.",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Aswan_Nile_R03.jpg/1280px-Aswan_Nile_R03.jpg",
+    "location": {
+      "type": "Point",
+      "coordinates": [32.8998, 24.0889]
+    },
+    "capital": "Aswan",
+    "population": 1600000,
+    "area": 34608
+  },
+  {
+    "name": "Red Sea",
+    "slug": "red-sea",
+    "description": "Premier diving and resort destination with pristine coral reefs and year-round sunshine.",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Hurghada_seafront.jpg/1280px-Hurghada_seafront.jpg",
+    "location": {
+      "type": "Point",
+      "coordinates": [33.8116, 27.2579]
+    },
+    "capital": "Hurghada",
+    "population": 400000,
+    "area": 119099
+  },
+  {
+    "name": "South Sinai",
+    "slug": "south-sinai",
+    "description": "Home to Mount Sinai, St. Catherine's Monastery, and world-class Red Sea resorts like Sharm El Sheikh.",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Sharm_El_Sheikh_R01.jpg/1280px-Sharm_El_Sheikh_R01.jpg",
+    "location": {
+      "type": "Point",
+      "coordinates": [34.2547, 28.9684]
+    },
+    "capital": "Sharm El Sheikh",
+    "population": 100000,
+    "area": 31272
+  },
+  {
+    "name": "Dakahlia",
+    "slug": "dakahlia",
+    "description": "Nile Delta governorate known for agriculture, historic Mansoura, and traditional Egyptian culture.",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Mansoura_Cityscape.jpg/1280px-Mansoura_Cityscape.jpg",
+    "location": {
+      "type": "Point",
+      "coordinates": [31.3807, 31.0409]
+    },
+    "capital": "Mansoura",
+    "population": 6500000,
+    "area": 3538
+  },
+  {
+    "name": "Sharqia",
+    "slug": "sharqia",
+    "description": "Eastern Delta governorate rich in history, from ancient Tanis to modern agricultural centers.",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Zagazig_city.jpg/1280px-Zagazig_city.jpg",
+    "location": {
+      "type": "Point",
+      "coordinates": [31.5021, 30.5852]
+    },
+    "capital": "Zagazig",
+    "population": 7000000,
+    "area": 4179
+  },
+  {
+    "name": "Qalyubia",
+    "slug": "qalyubia",
+    "description": "Northern governorate home to industrial cities and agricultural lands near Cairo.",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Banha_City.jpg/1280px-Banha_City.jpg",
+    "location": {
+      "type": "Point",
+      "coordinates": [31.1840, 30.3262]
+    },
+    "capital": "Banha",
+    "population": 5600000,
+    "area": 1001
+  },
+  {
+    "name": "Port Said",
+    "slug": "port-said",
+    "description": "Strategic port city at the northern entrance of the Suez Canal.",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Port_Said_Lighthouse.jpg/1280px-Port_Said_Lighthouse.jpg",
+    "location": {
+      "type": "Point",
+      "coordinates": [32.3019, 31.2653]
+    },
+    "capital": "Port Said",
+    "population": 750000,
+    "area": 1345
+  },
+  {
+    "name": "Suez",
+    "slug": "suez",
+    "description": "Historic port city at the southern entrance of the Suez Canal.",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Suez_Canal.jpg/1280px-Suez_Canal.jpg",
+    "location": {
+      "type": "Point",
+      "coordinates": [32.5498, 29.9668]
+    },
+    "capital": "Suez",
+    "population": 750000,
+    "area": 17840
+  },
+  {
+    "name": "Ismailia",
+    "slug": "ismailia",
+    "description": "Beautiful canal city known for its gardens, colonial architecture, and strategic location.",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Ismailia_City.jpg/1280px-Ismailia_City.jpg",
+    "location": {
+      "type": "Point",
+      "coordinates": [32.2654, 30.5965]
+    },
+    "capital": "Ismailia",
+    "population": 1400000,
+    "area": 5067
+  },
+  {
+    "name": "Beheira",
+    "slug": "beheira",
+    "description": "Northwestern Delta governorate with rich agricultural lands and coastal access.",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Damanhur_City.jpg/1280px-Damanhur_City.jpg",
+    "location": {
+      "type": "Point",
+      "coordinates": [30.4686, 31.0361]
+    },
+    "capital": "Damanhur",
+    "population": 6200000,
+    "area": 9826
+  },
+  {
+    "name": "Kafr El Sheikh",
+    "slug": "kafr-el-sheikh",
+    "description": "Northern Delta governorate known for agriculture and Mediterranean coastline.",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Kafr_El_Sheikh_City.jpg/1280px-Kafr_El_Sheikh_City.jpg",
+    "location": {
+      "type": "Point",
+      "coordinates": [30.9390, 31.1107]
+    },
+    "capital": "Kafr El Sheikh",
+    "population": 3500000,
+    "area": 3467
+  },
+  {
+    "name": "Gharbia",
+    "slug": "gharbia",
+    "description": "Central Delta governorate with a rich textile industry and agricultural heritage.",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Tanta_City.jpg/1280px-Tanta_City.jpg",
+    "location": {
+      "type": "Point",
+      "coordinates": [31.0004, 30.7865]
+    },
+    "capital": "Tanta",
+    "population": 5000000,
+    "area": 1942
+  },
+  {
+    "name": "Monufia",
+    "slug": "monufia",
+    "description": "Delta governorate known for agriculture and as the birthplace of presidents Sadat and Mubarak.",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Shibin_El_Kom.jpg/1280px-Shibin_El_Kom.jpg",
+    "location": {
+      "type": "Point",
+      "coordinates": [30.9976, 30.5972]
+    },
+    "capital": "Shibin El Kom",
+    "population": 4200000,
+    "area": 1532
+  },
+  {
+    "name": "Damietta",
+    "slug": "damietta",
+    "description": "Northeastern coastal governorate famous for furniture manufacturing and Mediterranean beaches.",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Damietta_Nile.jpg/1280px-Damietta_Nile.jpg",
+    "location": {
+      "type": "Point",
+      "coordinates": [31.8133, 31.4175]
+    },
+    "capital": "Damietta",
+    "population": 1500000,
+    "area": 910
+  },
+  {
+    "name": "Minya",
+    "slug": "minya",
+    "description": "Middle Egypt governorate with significant Christian heritage and ancient archaeological sites.",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Minya_City.jpg/1280px-Minya_City.jpg",
+    "location": {
+      "type": "Point",
+      "coordinates": [30.7503, 28.0871]
+    },
+    "capital": "Minya",
+    "population": 5500000,
+    "area": 32279
+  },
+  {
+    "name": "Asyut",
+    "slug": "asyut",
+    "description": "Upper Egypt governorate known for its university, Coptic heritage, and agricultural production.",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Asyut_City.jpg/1280px-Asyut_City.jpg",
+    "location": {
+      "type": "Point",
+      "coordinates": [31.1837, 27.1783]
+    },
+    "capital": "Asyut",
+    "population": 4400000,
+    "area": 25926
+  },
+  {
+    "name": "Sohag",
+    "slug": "sohag",
+    "description": "Upper Egypt governorate rich in Coptic monasteries and pharaonic temples.",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Sohag_City.jpg/1280px-Sohag_City.jpg",
+    "location": {
+      "type": "Point",
+      "coordinates": [31.6948, 26.5569]
+    },
+    "capital": "Sohag",
+    "population": 4900000,
+    "area": 11022
+  },
+  {
+    "name": "Qena",
+    "slug": "qena",
+    "description": "Upper Egypt governorate with magnificent temples at Dendera and proximity to Luxor.",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Qena_City.jpg/1280px-Qena_City.jpg",
+    "location": {
+      "type": "Point",
+      "coordinates": [32.7298, 26.1551]
+    },
+    "capital": "Qena",
+    "population": 3200000,
+    "area": 10798
+  },
+  {
+    "name": "Beni Suef",
+    "slug": "beni-suef",
+    "description": "Upper Egypt governorate bridging Cairo and Middle Egypt, known for agricultural production.",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Beni_Suef_City.jpg/1280px-Beni_Suef_City.jpg",
+    "location": {
+      "type": "Point",
+      "coordinates": [31.0948, 29.0661]
+    },
+    "capital": "Beni Suef",
+    "population": 3200000,
+    "area": 10954
+  },
+  {
+    "name": "Fayoum",
+    "slug": "fayoum",
+    "description": "Oasis governorate with unique lakes, waterwheels, and ancient archaeological sites.",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Fayoum_Waterwheel.jpg/1280px-Fayoum_Waterwheel.jpg",
+    "location": {
+      "type": "Point",
+      "coordinates": [30.8428, 29.3084]
+    },
+    "capital": "Fayoum",
+    "population": 3600000,
+    "area": 6068
+  },
+  {
+    "name": "Matrouh",
+    "slug": "matrouh",
+    "description": "Northwestern coastal governorate with pristine Mediterranean beaches and WWII historical sites.",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Marsa_Matrouh_Beach.jpg/1280px-Marsa_Matrouh_Beach.jpg",
+    "location": {
+      "type": "Point",
+      "coordinates": [27.2373, 31.3543]
+    },
+    "capital": "Marsa Matrouh",
+    "population": 450000,
+    "area": 212112
+  },
+  {
+    "name": "North Sinai",
+    "slug": "north-sinai",
+    "description": "Strategic northeastern governorate with Mediterranean coastline and historical significance.",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Arish_City.jpg/1280px-Arish_City.jpg",
+    "location": {
+      "type": "Point",
+      "coordinates": [33.7991, 31.1319]
+    },
+    "capital": "Arish",
+    "population": 450000,
+    "area": 27564
+  },
+  {
+    "name": "New Valley",
+    "slug": "new-valley",
+    "description": "Western desert governorate encompassing the Kharga, Dakhla, and Farafra oases.",
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Kharga_Oasis.jpg/1280px-Kharga_Oasis.jpg",
+    "location": {
+      "type": "Point",
+      "coordinates": [30.5428, 25.4518]
+    },
+    "capital": "Kharga",
+    "population": 250000,
+    "area": 376505
+  }
+]

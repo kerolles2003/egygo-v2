@@ -1,0 +1,331 @@
+{
+  "Alexandria": {
+    "archaeological": [
+      {
+        "name": "Bibliotheca Alexandrina",
+        "slug": "bibliotheca-alexandrina",
+        "type": "archaeological",
+        "description": "Modern library and cultural center commemorating the ancient Library of Alexandria. Opened in 2002, this architectural marvel houses millions of books, four museums, a planetarium, and serves as a major cultural hub for the Mediterranean region.",
+        "shortDescription": "Modern library honoring the ancient Library of Alexandria with museums and planetarium.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/en/5/5e/Alexandria%27s_Bibliotheca.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            29.9088,
+            31.2089
+          ]
+        },
+        "address": "El-Shatby, Alexandria",
+        "ticketPrice": 70,
+        "openingHours": "10:00 AM - 7:00 PM (closed Fridays)",
+        "rating": 4.6,
+        "tags": [
+          "library",
+          "museum",
+          "cultural",
+          "architecture",
+          "planetarium"
+        ],
+        "phone": "+20 3 483 9999",
+        "website": "https://www.bibalex.org/",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bibliotheca_Alexandrina"
+        ]
+      },
+      {
+        "name": "Qaitbay Citadel",
+        "slug": "qaitbay-citadel",
+        "type": "archaeological",
+        "description": "15th-century defensive fortress built on the site of the ancient Lighthouse of Alexandria (one of the Seven Wonders). The citadel offers stunning Mediterranean views and houses a naval museum.",
+        "shortDescription": "15th-century fortress built on the site of the ancient Lighthouse of Alexandria.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/4/4a/QaitbeyCitadel.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            29.8853,
+            31.2139
+          ]
+        },
+        "address": "Eastern Harbour, Alexandria",
+        "ticketPrice": 60,
+        "openingHours": "9:00 AM - 5:00 PM daily",
+        "rating": 4.5,
+        "tags": [
+          "fortress",
+          "citadel",
+          "lighthouse",
+          "mediterranean",
+          "museum"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay"
+        ]
+      },
+      {
+        "name": "Catacombs of Kom el Shoqafa",
+        "slug": "catacombs-kom-el-shoqafa",
+        "type": "archaeological",
+        "description": "One of the Seven Wonders of the Middle Ages, this necropolis consists of a series of Alexandrian tombs, statues and archaeological objects. Dating from the 2nd century CE, it features a unique blend of Roman, Greek, and Egyptian art.",
+        "shortDescription": "2nd-century necropolis blending Roman, Greek, and Egyptian funerary art.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/7/72/...Catacombsa.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            29.8942,
+            31.1783
+          ]
+        },
+        "address": "Karmouz, Alexandria",
+        "ticketPrice": 80,
+        "openingHours": "9:00 AM - 5:00 PM daily",
+        "rating": 4.4,
+        "tags": [
+          "catacombs",
+          "tombs",
+          "roman",
+          "greek-egyptian",
+          "underground"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Catacombs_of_Kom_El_Shoqafa"
+        ]
+      }
+    ],
+    "entertainment": [
+      {
+        "name": "Montaza Palace Gardens",
+        "slug": "montaza-palace",
+        "type": "entertainment",
+        "description": "Vast palace and gardens complex on the Mediterranean coast. Built by Khedive Abbas II, the 150-hectare park features beautiful beaches, lush gardens, and the stunning Montaza Palace (exterior viewing only).",
+        "shortDescription": "150-hectare royal gardens with palace, beaches, and Mediterranean views.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/d/d2/Egypt-14A-148_-_Al-Montazah_Palace_%282216757121%29.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            30.0146,
+            31.2858
+          ]
+        },
+        "address": "Montaza, Alexandria",
+        "ticketPrice": 25,
+        "openingHours": "8:00 AM - 12:00 AM daily",
+        "rating": 4.5,
+        "tags": [
+          "palace",
+          "gardens",
+          "beach",
+          "park",
+          "royal"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Montaza_Palace"
+        ]
+      },
+      {
+        "name": "Alexandria Corniche",
+        "slug": "alexandria-corniche",
+        "type": "entertainment",
+        "description": "Beautiful 15km waterfront promenade along the Eastern Harbour and Mediterranean coast. Perfect for walking, dining at seafood restaurants, and enjoying sea views. The Corniche connects many of Alexandria's major attractions.",
+        "shortDescription": "15km Mediterranean waterfront promenade with dining and stunning sea views.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/4/43/Corniche_of_Alexandria.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            29.9187,
+            31.2001
+          ]
+        },
+        "address": "Corniche Road, Alexandria",
+        "ticketPrice": 0,
+        "openingHours": "24 hours",
+        "rating": 4.6,
+        "tags": [
+          "corniche",
+          "waterfront",
+          "walking",
+          "dining",
+          "seafood"
+        ],
+        "sources": [
+          "https://www.egypt.travel/en/things-to-do/alexandria-corniche"
+        ]
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Four Seasons Hotel Alexandria",
+        "slug": "four-seasons-alexandria",
+        "type": "hotels",
+        "description": "Luxury 5-star hotel on the Alexandria Corniche offering Mediterranean elegance with modern amenities. Features spacious rooms with sea views, private beach, spa, and fine dining.",
+        "shortDescription": "5-star luxury hotel on the Corniche with private beach and sea views.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/en/thumb/a/a1/Four_Seasons_logo.svg/250px-Four_Seasons_logo.svg.png"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            29.9581,
+            31.2472
+          ]
+        },
+        "address": "399 El Geish Avenue, San Stefano, Alexandria",
+        "ticketPrice": 0,
+        "openingHours": "24 hours",
+        "rating": 4.7,
+        "stars": 5,
+        "tags": [
+          "luxury",
+          "5-star",
+          "beach",
+          "mediterranean",
+          "spa"
+        ],
+        "phone": "+20 3 581 8000",
+        "website": "https://www.fourseasons.com/alexandria/",
+        "sources": [
+          "https://www.fourseasons.com/alexandria/"
+        ]
+      },
+      {
+        "name": "Hilton Alexandria Corniche",
+        "slug": "hilton-alexandria-corniche",
+        "type": "hotels",
+        "description": "Contemporary 5-star hotel centrally located on the Corniche with panoramic Mediterranean views. Offers modern rooms, rooftop pool, multiple restaurants, and easy access to Alexandria's attractions.",
+        "shortDescription": "Central 5-star hotel with rooftop pool and panoramic Mediterranean views.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/HiltonHotelsLogo.svg/960px-HiltonHotelsLogo.svg.png"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            29.9421,
+            31.2343
+          ]
+        },
+        "address": "544 El Geish Avenue, Alexandria",
+        "ticketPrice": 0,
+        "openingHours": "24 hours",
+        "rating": 4.4,
+        "stars": 5,
+        "tags": [
+          "5-star",
+          "corniche",
+          "pool",
+          "mediterranean-view"
+        ],
+        "phone": "+20 3 594 0000",
+        "sources": [
+          "https://www.hilton.com/en/hotels/hbeachi-hilton-alexandria-corniche/"
+        ]
+      },
+      {
+        "name": "Steigenberger Cecil Hotel",
+        "slug": "steigenberger-cecil-alexandria",
+        "type": "hotels",
+        "description": "Historic 4-star hotel dating back to 1929, once frequented by notable figures like Winston Churchill and Lawrence Durrell. Offers classic elegance, central location, and sea views.",
+        "shortDescription": "Historic 1929 hotel with classic elegance and literary heritage.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/9/90/Cecil_Hotel_Alexandria_%286896067741%29.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            29.8854,
+            31.1986
+          ]
+        },
+        "address": "16 Saad Zaghloul Square, Alexandria",
+        "ticketPrice": 0,
+        "openingHours": "24 hours",
+        "rating": 4.2,
+        "stars": 4,
+        "tags": [
+          "historic",
+          "4-star",
+          "heritage",
+          "central"
+        ],
+        "phone": "+20 3 487 7173",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cecil_Hotel_(Alexandria)"
+        ]
+      }
+    ],
+    "events": [
+      {
+        "name": "Alexandria Mediterranean Biennale",
+        "slug": "alexandria-biennale",
+        "type": "events",
+        "description": "International contemporary art biennale showcasing works from Mediterranean and international artists. Held biennially, it features exhibitions, workshops, and cultural exchanges.",
+        "shortDescription": "Biennial contemporary art exhibition featuring Mediterranean and international artists.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/4/43/Corniche_of_Alexandria.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            29.9088,
+            31.2089
+          ]
+        },
+        "address": "Various venues, Alexandria",
+        "ticketPrice": 50,
+        "openingHours": "Varies, held biennially",
+        "rating": 4.3,
+        "tags": [
+          "art",
+          "biennale",
+          "contemporary",
+          "cultural",
+          "exhibition"
+        ],
+        "eventDate": null,
+        "sources": [
+          "https://www.alexbiennale.gov.eg/"
+        ]
+      },
+      {
+        "name": "Alexandria International Film Festival",
+        "slug": "alexandria-film-festival",
+        "type": "events",
+        "description": "Annual film festival for Mediterranean countries, showcasing regional and international cinema. Established in 1979, it promotes cultural exchange through film screenings, competitions, and industry events.",
+        "shortDescription": "Annual Mediterranean film festival promoting regional and international cinema since 1979.",
+        "images": [
+          "https://res.cloudinary.com/dr0vwz9uc/image/upload/v1765894256/egygo/places/alexandria/alexandria-film-festival.png"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            29.8853,
+            31.2139
+          ]
+        },
+        "address": "Sayed Darwish Theatre, Alexandria",
+        "ticketPrice": 75,
+        "openingHours": "Varies, typically September-October",
+        "rating": 4.2,
+        "tags": [
+          "film",
+          "festival",
+          "mediterranean",
+          "annual",
+          "cinema"
+        ],
+        "eventDate": null,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Alexandria_International_Film_Festival"
+        ]
+      }
+    ]
+  }
+}

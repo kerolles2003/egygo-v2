@@ -1,0 +1,226 @@
+/* ===== GENERAL STYLES ===== */
+
+.navbar {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+  color: #000 ;
+
+}
+.navbar .navLinks{
+  color: black !important; /* يخلي النص أسود */
+  font-size: 20px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.bookNow {  
+  border-radius: 14px;
+  padding: 5px 20px;
+  color: white;
+  background: #000;
+  transition: 0.3s;
+}
+.bookNow:hover {
+  background: white;
+  color: #000 ;
+}
+.navLinks a {
+  color: #000000;        /* اللون الأسود */
+  font-size: 21حء;       /* حجم الخط */
+  font-weight: 500;      /* وزن متوسط */
+  text-decoration: none; /* بدون خط تحت */
+  transition: color 0.3s ease;
+}
+
+.navLinks a:hover {
+  color: #9F9F9F; /* لون ذهبي عند hover (لون EGYGO المميز) */
+  text-decoration: underline;
+}
+
+/* ===== HERO SECTION ===== */
+.heroSection {
+  position: relative;
+  background-image: url("/images/banner.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: left;
+    color: black;
+  
+}
+
+.heroContent {
+    position: relative;
+    z-index: 2;
+    color: black;
+    text-align: end;
+    
+}
+.heroContent h1 {
+  font-size: 60px;
+  font-weight: bold;
+}
+
+.exploreBtn {
+  margin-top: 15px;
+  border-radius: 30px;
+}
+
+/* ===== STORY SECTION ===== */
+.storySection {
+  background-image: url("/images/section2.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+}
+.storyImage {
+  border-radius: 10px;
+  object-fit: cover;
+  width: 100%;
+}
+.metaInfo {
+  display: flex;
+  gap: 15px;
+  font-weight: 500;
+    justify-content: flex-end;
+
+}
+.storyText{
+    text-align: end !important;
+}
+.storyText h2{
+    font-size: 50px;
+    font-weight: bold;
+}
+
+/* ===== SERVICES SECTION ===== */
+.servicesSection {
+  background-image: url("/images/section3.png");
+    background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+    color: white;
+}
+.serviceCard {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  border-radius: 15px;
+  transition: transform 0.3s ease;
+}
+.serviceCard:hover {
+  transform: translateY(-8px);
+}
+.waveDivider {
+  height: 50px;
+  background: url("https://via.placeholder.com/1200x50") repeat-x;
+}
+/* ===== devider===== */
+.sectionDivider {
+  background-image: url("/images/seprated.png");
+  background-size: cover;      /* الصورة تغطي العرض */
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 420px;               /* حسب ارتفاع الصورة */
+}
+/* ===== devider2===== */
+.sectionDivider2 {
+  background-image: url("/images/divider.png");
+  background-size: cover;      /* الصورة تغطي العرض */
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 420px;               /* حسب ارتفاع الصورة */
+}
+/* ===== GUIDE & TRAILS ===== */
+.guideTrailsSection {
+  background-color: #130712;
+    background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+  text-align: end;
+}
+.guideCard {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+.guideCard img {
+  border-radius: 50%;
+}
+.trailsList {
+  list-style: none;
+  padding: 0;
+}
+.trailsList li {
+  margin-bottom: 8px;
+}
+.seeMoreBtn {
+  border: 2px solid #ff00c8;
+  border-radius: 30px;
+  color: #ff00c8;
+  background: transparent;
+  transition: 0.3s;
+}
+.seeMoreBtn:hover {
+  background: #ff00c8;
+  color: #fff;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  background-color: #530030;
+  color: #fff;
+  text-align: center;
+}
+.footer a {
+  color: #fff;
+  margin: 0 10px;
+  text-decoration: none;
+}
+.footer a:hover {
+  text-decoration: underline;
+}
+.copyText {
+  font-size: 0.9rem;
+  margin-top: 10px;
+}
+.footerLinks a {
+  color: #FFD2BF;
+  font-size: 20px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.footerLinks a:hover {
+  color: #f4c542; /* ذهبي أو أي لون يعبر عن هوية EGYGO */
+  text-decoration: underline;
+}
+.footerLinks a:active {
+  opacity: 0.8;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .heroSection {
+    height: 80vh;
+    text-align: center;
+    justify-content: center;
+  }
+  .heroContent {
+    text-align: center;
+  }
+}

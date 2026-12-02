@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Dendera Temple Complex",
+    "slug": "dendera-temple-complex",
+    "type": "archaeological",
+    "description": "The Dendera Temple Complex is one of Egypt's best-preserved temple sites, dedicated to Hathor, goddess of love, music, and motherhood. The main temple features remarkably intact roof, vibrant ceiling paintings showing astronomical scenes including the famous Dendera Zodiac, and beautifully carved pillars with Hathor's face. Underground crypts, sacred lake, Roman mammisi (birth house), and Coptic church within the complex showcase layers of religious history. The temple's exceptional preservation allows visitors to experience ancient Egyptian religious architecture in nearly complete form, making it one of Upper Egypt's most impressive monuments.",
+    "shortDescription": "Exceptionally preserved Hathor temple with colorful astronomical ceilings, carved pillars, and underground crypts.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Dendera_Temple_Complex.jpg/1280px-Dendera_Temple_Complex.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.6608, 26.1419]
+    },
+    "address": "Dendera, Qena Governorate",
+    "ticketPrice": 140,
+    "openingHours": "7:00 AM - 5:00 PM",
+    "rating": 4.9,
+    "tags": ["temple", "Hathor", "Pharaonic", "archaeology", "ancient Egypt", "zodiac"],
+    "sources": ["https://en.wikipedia.org/wiki/Dendera_Temple_complex"]
+  },
+  {
+    "name": "Qena Museum",
+    "slug": "qena-museum",
+    "type": "archaeological",
+    "description": "The Qena Museum showcases archaeological treasures from the governorate's numerous ancient sites, particularly Dendera and surrounding areas. Collections include statuary, reliefs, jewelry, and everyday objects from Pharaonic times through the Greco-Roman period. Special exhibits focus on Hathor worship and the religious significance of Dendera. Coptic artifacts reflect the region's early Christian heritage, while Islamic-era displays feature ceramics and architectural elements. The museum provides essential context for understanding the area's archaeological sites and serves as an excellent introduction before visiting nearby temples.",
+    "shortDescription": "Regional museum featuring artifacts from Dendera and surrounding sites, focusing on Hathor worship and local history.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Regional_archaeology_museum.jpg/1280px-Regional_archaeology_museum.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.7267, 26.1639]
+    },
+    "address": "El Madina El Monawara Street, Qena, Qena Governorate",
+    "ticketPrice": 30,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "rating": 4.1,
+    "tags": ["museum", "archaeology", "Pharaonic", "Hathor", "Dendera"],
+    "sources": ["https://en.wikipedia.org/wiki/Qena"]
+  },
+  {
+    "name": "Qena Nile Corniche",
+    "slug": "qena-nile-corniche",
+    "type": "entertainment",
+    "description": "Qena's Nile corniche provides a scenic waterfront retreat with beautifully landscaped gardens, walking paths, and recreational facilities. The promenade features playgrounds for children, exercise stations, seating areas with river views, and cafes serving refreshments. Traditional felucca boats offer peaceful sailing experiences while modern coffee shops cater to younger generations. Evening hours bring vibrant social atmosphere as families stroll, friends gather, and everyone enjoys the cooling Nile breezes. The corniche represents successful urban development creating public spaces that enhance quality of life in Upper Egyptian cities.",
+    "shortDescription": "Scenic riverside promenade with gardens, cafes, playgrounds, and felucca rides offering Nile valley views.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Upper_Egypt_Nile_corniche.jpg/1280px-Upper_Egypt_Nile_corniche.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.7189, 26.1578]
+    },
+    "address": "Corniche El Nile, Qena, Qena Governorate",
+    "ticketPrice": 0,
+    "openingHours": "Open 24 hours",
+    "rating": 4.3,
+    "tags": ["corniche", "Nile", "waterfront", "gardens", "recreation", "family"],
+    "sources": ["https://en.wikipedia.org/wiki/Qena"]
+  },
+  {
+    "name": "Qena Family Entertainment Park",
+    "slug": "qena-family-park",
+    "type": "entertainment",
+    "description": "This modern entertainment park offers diverse recreational facilities for families and youth in Qena. The park features amusement rides including a Ferris wheel, carousel, and bumper cars, extensive green spaces with walking paths, children's playgrounds with modern equipment, and sports courts for football and basketball. Small artificial lakes with paddle boats provide water-based entertainment. Food kiosks and ice cream stands serve refreshments throughout the park. Special events and activities during holidays and weekends make it Qena's premier family destination, providing wholesome entertainment in a safe, well-maintained environment.",
+    "shortDescription": "Modern amusement park with rides, sports facilities, playgrounds, lakes, and family entertainment venues.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Family_entertainment_park.jpg/1280px-Family_entertainment_park.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.7312, 26.1701]
+    },
+    "address": "Ring Road, Qena, Qena Governorate",
+    "ticketPrice": 25,
+    "openingHours": "10:00 AM - 11:00 PM",
+    "rating": 4.2,
+    "tags": ["amusement park", "family", "rides", "playground", "sports", "entertainment"],
+    "sources": ["https://en.wikipedia.org/wiki/Qena_Governorate"]
+  },
+  {
+    "name": "Basma Hotel Qena",
+    "slug": "basma-hotel-qena",
+    "type": "hotels",
+    "description": "Basma Hotel is a comfortable three-star property serving Qena with reliable accommodations and good service. The hotel features clean, well-appointed rooms with modern amenities including air conditioning, satellite TV, and Wi-Fi, a restaurant serving Egyptian and international cuisine, and a rooftop terrace offering city views. The professional staff can arrange tours to Dendera Temple and other archaeological sites. Its central location provides easy access to the corniche, commercial areas, and transportation. The combination of comfort, convenience, and reasonable rates makes it popular with tourists and business travelers.",
+    "shortDescription": "Three-star hotel with comfortable rooms, restaurant, rooftop terrace, and tour arrangements to Dendera Temple.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Three_star_provincial_hotel.jpg/1280px-Three_star_provincial_hotel.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.7234, 26.1623]
+    },
+    "address": "El Gomhoreya Street, Qena, Qena Governorate",
+    "ticketPrice": 420,
+    "openingHours": "24/7 Check-in",
+    "rating": 3.8,
+    "tags": ["hotel", "three-star", "tours", "central", "archaeological sites"],
+    "sources": ["https://en.wikipedia.org/wiki/Qena"]
+  },
+  {
+    "name": "New Palace Hotel Qena",
+    "slug": "new-palace-hotel-qena",
+    "type": "hotels",
+    "description": "New Palace Hotel offers budget-friendly accommodations for travelers exploring Qena's archaeological treasures on limited budgets. The two-star hotel provides basic but clean rooms with essential amenities, air conditioning, and private bathrooms. A small restaurant serves Egyptian breakfast and simple meals. While facilities are modest, the hotel's very affordable rates, helpful staff who assist with transportation to Dendera Temple, and central location make it suitable for budget-conscious archaeological enthusiasts and backpackers. The friendly atmosphere and practical services compensate for limited luxury amenities.",
+    "shortDescription": "Budget hotel with basic clean rooms, helpful staff, and affordable rates for archaeological tourists.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Simple_budget_accommodation.jpg/1280px-Simple_budget_accommodation.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.7256, 26.1645]
+    },
+    "address": "Station Street, Qena, Qena Governorate",
+    "ticketPrice": 240,
+    "openingHours": "24/7 Check-in",
+    "rating": 3.3,
+    "tags": ["hotel", "budget", "affordable", "backpacker", "archaeological tours"],
+    "sources": ["https://en.wikipedia.org/wiki/Qena"]
+  },
+  {
+    "name": "Dendera Heritage Festival",
+    "slug": "dendera-heritage-festival",
+    "type": "events",
+    "description": "The annual Dendera Heritage Festival celebrates the region's extraordinary Pharaonic legacy centered on the Dendera Temple Complex. The multi-day event features lectures by Egyptologists about Hathor worship and temple astronomy, guided night tours of Dendera Temple, reenactments of ancient rituals, and exhibitions of artifacts. Traditional Upper Egyptian music and dance performances entertain visitors, while craft demonstrations showcase ancient techniques. The festival attracts archaeologists, tourists, and heritage enthusiasts from around the world, promoting Qena's archaeological treasures and fostering appreciation for ancient Egyptian civilization's achievements.",
+    "shortDescription": "Annual festival celebrating Dendera Temple with Egyptology lectures, night tours, ritual reenactments, and performances.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Archaeological_heritage_festival.jpg/1280px-Archaeological_heritage_festival.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.6615, 26.1425]
+    },
+    "address": "Dendera Temple Complex, Qena Governorate",
+    "ticketPrice": 100,
+    "openingHours": "March annually, 4:00 PM - 11:00 PM",
+    "rating": 4.7,
+    "tags": ["festival", "heritage", "archaeology", "Dendera", "Egyptology", "annual"],
+    "sources": ["https://en.wikipedia.org/wiki/Dendera_Temple_complex"]
+  },
+  {
+    "name": "Qena Sports Tournament",
+    "slug": "qena-sports-tournament",
+    "type": "events",
+    "description": "The annual Qena Sports Tournament brings together youth athletes from across Upper Egypt for competitions in football, basketball, handball, athletics, and other sports. The multi-day event promotes physical fitness, sportsmanship, and healthy competition among young people. Teams from schools, youth centers, and sports clubs compete in various age categories. The tournament includes opening ceremonies, award presentations, and social activities that foster friendships across communities. It serves as a platform for discovering athletic talent while promoting active lifestyles and positive youth development in the region.",
+    "shortDescription": "Annual youth sports tournament featuring football, basketball, athletics, and other competitions across age groups.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Youth_sports_tournament.jpg/1280px-Youth_sports_tournament.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.7289, 26.1667]
+    },
+    "address": "Qena Sports Stadium, Qena Governorate",
+    "ticketPrice": 10,
+    "openingHours": "May annually, 8:00 AM - 8:00 PM",
+    "rating": 4.1,
+    "tags": ["sports", "tournament", "youth", "competition", "athletics", "annual"],
+    "sources": ["https://en.wikipedia.org/wiki/Qena_Governorate"]
+  }
+]

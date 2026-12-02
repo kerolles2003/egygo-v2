@@ -1,0 +1,928 @@
+{
+  "Giza": {
+    "archaeological": [
+      {
+        "name": "Great Pyramid of Giza (Khufu)",
+        "slug": "great-pyramid-giza",
+        "type": "archaeological",
+        "description": "The oldest and largest pyramid at Giza, built for Pharaoh Khufu around 2560 BCE. Standing at 146.5 meters tall, it was the tallest man-made structure for over 3,800 years. The precision of its construction continues to amaze architects and engineers today.",
+        "shortDescription": "The last remaining Wonder of the Ancient World",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/All_Gizah_Pyramids.jpg/1280px-All_Gizah_Pyramids.jpg",
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Kheops-Pyramid.jpg/1280px-Kheops-Pyramid.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.1342, 29.9792]
+        },
+        "address": "Al Haram, Giza Governorate",
+        "ticketPrice": 13,
+        "currency": "USD",
+        "openingHours": "8:00 AM - 5:00 PM",
+        "rating": 4.8,
+        "reviewsCount": 15234,
+        "tags": ["pyramids", "ancient-egypt", "unesco", "seven-wonders"],
+        "phone": "+20 2 3383 8823",
+        "website": "https://www.egypt.travel",
+        "amenities": ["Guided Tours", "Audio Guide", "Gift Shop", "Parking", "Security"],
+        "facilities": ["Restrooms", "Ticket Office", "Information Center", "First Aid"],
+        "suggestedDuration": "2-3 hours",
+        "bestTimeToVisit": "Early morning (8-10 AM) to avoid crowds and heat",
+        "tips": [
+          { "text": "Arrive early to avoid crowds and intense heat", "category": "timing" },
+          { "text": "Tickets to enter inside the pyramid cost extra", "category": "money" },
+          { "text": "Wear comfortable shoes and bring water", "category": "general" },
+          { "text": "Photography inside the pyramid is restricted", "category": "general" }
+        ],
+        "reviews": [
+          {
+            "userName": "Sarah M.",
+            "userAvatar": "https://i.pravatar.cc/150?img=1",
+            "rating": 5,
+            "title": "Absolutely Mind-Blowing!",
+            "comment": "Standing before the Great Pyramid is an experience that words cannot fully capture. The sheer scale and precision of this ancient wonder left me speechless. Going inside was even more incredible!",
+            "date": "2024-11-15",
+            "helpful": 45
+          },
+          {
+            "userName": "James T.",
+            "userAvatar": "https://i.pravatar.cc/150?img=12",
+            "rating": 4,
+            "title": "Worth the visit but very crowded",
+            "comment": "Amazing historical site but prepare for crowds and persistent vendors. Go early in the morning for the best experience. The view is absolutely worth it!",
+            "date": "2024-10-28",
+            "helpful": 32
+          }
+        ]
+      },
+      {
+        "name": "Great Sphinx of Giza",
+        "slug": "great-sphinx-giza",
+        "type": "archaeological",
+        "description": "Iconic limestone statue with human head and lion body on the Giza Plateau. Believed to represent Pharaoh Khafre, this monumental sculpture is one of the world's most recognizable monuments. Carved from a single piece of limestone, it measures 73 meters long and 20 meters high.",
+        "shortDescription": "Mysterious guardian of the pyramids",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Great_Sphinx_of_Giza_-_20080716a.jpg/1280px-Great_Sphinx_of_Giza_-_20080716a.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.1376, 29.9753]
+        },
+        "address": "Al Haram, Giza Governorate",
+        "ticketPrice": 13,
+        "currency": "USD",
+        "openingHours": "8:00 AM - 5:00 PM",
+        "rating": 4.7,
+        "reviewsCount": 12890,
+        "tags": ["sphinx", "ancient-egypt", "limestone", "khafre"],
+        "phone": "+20 2 3383 8823",
+        "amenities": ["Viewing Platform", "Photo Opportunities", "Guided Tours"],
+        "facilities": ["Information Boards", "Restrooms"],
+        "suggestedDuration": "45 minutes - 1 hour",
+        "bestTimeToVisit": "Sunrise or late afternoon for best photos",
+        "tips": [
+          { "text": "Best viewed from the viewing platform", "category": "general" },
+          { "text": "Great for photos with pyramids in background", "category": "general" },
+          { "text": "Combine with pyramid visit for best value", "category": "money" }
+        ],
+        "reviews": [
+          {
+            "userName": "Michael R.",
+            "userAvatar": "https://i.pravatar.cc/150?img=13",
+            "rating": 5,
+            "title": "Majestic and Mysterious",
+            "comment": "The Sphinx is even more impressive in person! The detail and scale are remarkable. Don't miss the chance to see it at different times of day.",
+            "date": "2024-11-20",
+            "helpful": 28
+          }
+        ]
+      },
+      {
+        "name": "Pyramid of Khafre",
+        "slug": "pyramid-khafre",
+        "type": "archaeological",
+        "description": "Second largest Giza pyramid, retaining original casing stones at its peak.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Khafre%27s_Pyramid_Giza_Egypt_in_2015_2.jpg/1280px-Khafre%27s_Pyramid_Giza_Egypt_in_2015_2.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.1308, 29.9763]
+        },
+        "address": "Al Haram, Giza Governorate",
+        "ticketPrice": 100,
+        "openingHours": "8:00 AM - 5:00 PM",
+        "rating": 4.6,
+        "tags": ["pyramids", "ancient-egypt", "khafre"]
+      },
+      {
+        "name": "Pyramid of Menkaure",
+        "slug": "pyramid-menkaure",
+        "type": "archaeological",
+        "description": "Smallest of the three main Giza pyramids, built for Pharaoh Menkaure.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Menkaure_Pyramid.jpg/1280px-Menkaure_Pyramid.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.1281, 29.9722]
+        },
+        "address": "Al Haram, Giza Governorate",
+        "ticketPrice": 100,
+        "openingHours": "8:00 AM - 5:00 PM",
+        "rating": 4.5,
+        "tags": ["pyramids", "ancient-egypt", "menkaure"]
+      },
+      {
+        "name": "Solar Boat Museum",
+        "slug": "solar-boat-museum",
+        "type": "archaeological",
+        "description": "Museum housing the reconstructed Khufu ship, a ceremonial boat buried at the Great Pyramid.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Khufu_ship.jpg/1280px-Khufu_ship.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.1348, 29.9785]
+        },
+        "address": "Great Pyramid Complex, Al Haram, Giza",
+        "ticketPrice": 100,
+        "openingHours": "9:00 AM - 4:00 PM",
+        "rating": 4.4,
+        "tags": ["museum", "ancient-egypt", "boat", "khufu"]
+      },
+      {
+        "name": "Tomb of Queen Meresankh III",
+        "slug": "tomb-meresankh-iii",
+        "type": "archaeological",
+        "description": "Well-preserved tomb with colorful reliefs and statues of the queen.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Meresankh_III_tomb.jpg/1280px-Meresankh_III_tomb.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.1352, 29.9801]
+        },
+        "address": "Eastern Cemetery, Giza Necropolis",
+        "ticketPrice": 50,
+        "openingHours": "8:00 AM - 4:00 PM",
+        "rating": 4.3,
+        "tags": ["tomb", "ancient-egypt", "queen", "reliefs"]
+      },
+      {
+        "name": "Valley Temple of Khafre",
+        "slug": "valley-temple-khafre",
+        "type": "archaeological",
+        "description": "Ancient mortuary temple built of massive limestone blocks near the Sphinx.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Khafre_Valley_Temple.jpg/1280px-Khafre_Valley_Temple.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.1381, 29.9758]
+        },
+        "address": "Al Haram, Giza Governorate",
+        "ticketPrice": 80,
+        "openingHours": "8:00 AM - 5:00 PM",
+        "rating": 4.5,
+        "tags": ["temple", "ancient-egypt", "khafre", "limestone"]
+      },
+      {
+        "name": "Mastaba of Seshemnefer IV",
+        "slug": "mastaba-seshemnefer-iv",
+        "type": "archaeological",
+        "description": "Ancient Egyptian tomb with detailed hieroglyphic inscriptions and artwork.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Giza_Mastaba.jpg/1280px-Giza_Mastaba.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.1328, 29.9815]
+        },
+        "address": "Western Cemetery, Giza Necropolis",
+        "ticketPrice": 40,
+        "openingHours": "8:00 AM - 4:00 PM",
+        "rating": 4.1,
+        "tags": ["mastaba", "ancient-egypt", "tomb", "hieroglyphics"]
+      },
+      {
+        "name": "Tomb of Khentkaus I",
+        "slug": "tomb-khentkaus-i",
+        "type": "archaeological",
+        "description": "Unique stepped tomb of a queen who may have ruled Egypt independently.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Khentkaus_I_tomb.jpg/1280px-Khentkaus_I_tomb.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.1289, 29.9735]
+        },
+        "address": "Central Field, Giza Necropolis",
+        "ticketPrice": 60,
+        "openingHours": "8:00 AM - 4:00 PM",
+        "rating": 4.2,
+        "tags": ["tomb", "ancient-egypt", "queen", "pharaoh"]
+      },
+      {
+        "name": "Tomb of Hetepheres I",
+        "slug": "tomb-hetepheres-i",
+        "type": "archaeological",
+        "description": "Burial chamber of Khufu's mother containing magnificent golden furniture.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Egyptian_tomb_interior.jpg/1280px-Egyptian_tomb_interior.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.1356, 29.9798]
+        },
+        "address": "Eastern Cemetery, Giza Necropolis",
+        "ticketPrice": 50,
+        "openingHours": "8:00 AM - 4:00 PM",
+        "rating": 4.0,
+        "tags": ["tomb", "ancient-egypt", "queen", "artifacts"]
+      },
+      {
+        "name": "Tomb of Iasen",
+        "slug": "tomb-iasen",
+        "type": "archaeological",
+        "description": "Fifth Dynasty tomb with preserved offering scenes and daily life depictions.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Ancient_Egyptian_relief.jpg/1280px-Ancient_Egyptian_relief.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.1319, 29.9808]
+        },
+        "address": "Western Cemetery, Giza Necropolis",
+        "ticketPrice": 40,
+        "openingHours": "8:00 AM - 4:00 PM",
+        "rating": 3.9,
+        "tags": ["tomb", "ancient-egypt", "reliefs", "fifth-dynasty"]
+      },
+      {
+        "name": "Queen's Pyramids",
+        "slug": "queens-pyramids-giza",
+        "type": "archaeological",
+        "description": "Three smaller pyramids believed to be tombs of Khufu's wives.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Queens_Pyramids_Giza.jpg/1280px-Queens_Pyramids_Giza.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.1348, 29.9773]
+        },
+        "address": "East of Great Pyramid, Giza",
+        "ticketPrice": 80,
+        "openingHours": "8:00 AM - 5:00 PM",
+        "rating": 4.3,
+        "tags": ["pyramids", "ancient-egypt", "queens"]
+      },
+      {
+        "name": "Pyramid of Khentkaus II",
+        "slug": "pyramid-khentkaus-ii",
+        "type": "archaeological",
+        "description": "Step pyramid of a Fifth Dynasty queen near the Giza complex.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Step_pyramid_Egypt.jpg/1280px-Step_pyramid_Egypt.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.1272, 29.9718]
+        },
+        "address": "South of Menkaure Pyramid, Giza",
+        "ticketPrice": 50,
+        "openingHours": "8:00 AM - 4:00 PM",
+        "rating": 3.8,
+        "tags": ["pyramid", "ancient-egypt", "queen", "step-pyramid"]
+      },
+      {
+        "name": "Grand Egyptian Museum",
+        "slug": "grand-egyptian-museum",
+        "type": "archaeological",
+        "description": "World's largest archaeological museum dedicated to ancient Egyptian civilization.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Grand_Egyptian_Museum.jpg/1280px-Grand_Egyptian_Museum.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.1206, 29.9931]
+        },
+        "address": "Cairo-Alexandria Desert Road, Giza",
+        "ticketPrice": 400,
+        "openingHours": "9:00 AM - 6:00 PM",
+        "rating": 4.9,
+        "tags": ["museum", "ancient-egypt", "tutankhamun", "artifacts"],
+        "phone": "+20 2 3539 2504",
+        "website": "https://grandegyptianmuseum.org"
+      }
+    ],
+    "entertainment": [
+      {
+        "name": "Pharaonic Village",
+        "slug": "pharaonic-village",
+        "type": "entertainment",
+        "description": "Interactive living museum with costumed performers demonstrating ancient Egyptian life.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Pharaonic_Village_Cairo.jpg/1280px-Pharaonic_Village_Cairo.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.2089, 30.0067]
+        },
+        "address": "3 Al-Bahr Al-Aazam St, Giza",
+        "ticketPrice": 200,
+        "openingHours": "9:00 AM - 5:00 PM",
+        "rating": 4.2,
+        "tags": ["museum", "family", "entertainment", "educational"],
+        "phone": "+20 2 3571 8675",
+        "website": "http://www.pharaonicvillage.com"
+      },
+      {
+        "name": "Dream Park",
+        "slug": "dream-park-giza",
+        "type": "entertainment",
+        "description": "Egypt's largest amusement park with 30+ rides and themed zones.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Dream_Park_Egypt.jpg/1280px-Dream_Park_Egypt.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.0177, 30.0719]
+        },
+        "address": "Wahat Road, 6th of October City, Giza",
+        "ticketPrice": 250,
+        "openingHours": "10:00 AM - 12:00 AM (weekends), 10:00 AM - 10:00 PM (weekdays)",
+        "rating": 4.0,
+        "tags": ["amusement-park", "family", "rides"],
+        "phone": "+20 2 3835 2929",
+        "website": "http://www.dreampark-eg.com"
+      },
+      {
+        "name": "Giza Zoo",
+        "slug": "giza-zoo",
+        "type": "entertainment",
+        "description": "One of Africa's oldest zoos featuring diverse wildlife and botanical gardens.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Giza_Zoo_entrance.jpg/1280px-Giza_Zoo_entrance.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.2089, 30.0301]
+        },
+        "address": "Charles de Gaulle St, Giza",
+        "ticketPrice": 20,
+        "openingHours": "9:00 AM - 5:00 PM",
+        "rating": 3.8,
+        "tags": ["zoo", "family", "wildlife", "gardens"],
+        "phone": "+20 2 3571 2222"
+      },
+      {
+        "name": "Magic Galaxy",
+        "slug": "magic-galaxy-giza",
+        "type": "entertainment",
+        "description": "Indoor entertainment center with arcade games, bowling, and laser tag.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Entertainment_center_interior.jpg/1280px-Entertainment_center_interior.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [30.9738, 30.0212]
+        },
+        "address": "Mall of Arabia, 6th of October City, Giza",
+        "ticketPrice": 150,
+        "openingHours": "10:00 AM - 11:00 PM",
+        "rating": 4.1,
+        "tags": ["arcade", "bowling", "laser-tag", "family", "indoor"],
+        "phone": "+20 2 3837 1111"
+      },
+      {
+        "name": "KidZania Cairo",
+        "slug": "kidzania-cairo",
+        "type": "entertainment",
+        "description": "Interactive children's city where kids role-play adult professions.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/KidZania_interior.jpg/1280px-KidZania_interior.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [30.0693, 31.0211]
+        },
+        "address": "Cairo Festival City Mall, New Cairo (Giza Border)",
+        "ticketPrice": 300,
+        "openingHours": "10:00 AM - 9:00 PM",
+        "rating": 4.5,
+        "tags": ["kids", "educational", "interactive", "family"],
+        "phone": "+20 2 2617 0000",
+        "website": "http://www.kidzania.com/cairo"
+      },
+      {
+        "name": "Orman Botanical Garden",
+        "slug": "orman-botanical-garden",
+        "type": "entertainment",
+        "description": "Historic 28-acre botanical garden with rare plant species and peaceful walkways.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Botanical_garden_Cairo.jpg/1280px-Botanical_garden_Cairo.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.2101, 30.0289]
+        },
+        "address": "Giza Street, Dokki, Giza",
+        "ticketPrice": 10,
+        "openingHours": "9:00 AM - 5:00 PM",
+        "rating": 4.0,
+        "tags": ["garden", "nature", "peaceful", "botanical"]
+      },
+      {
+        "name": "Mall of Arabia",
+        "slug": "mall-of-arabia",
+        "type": "entertainment",
+        "description": "One of Egypt's largest shopping malls with entertainment and dining options.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Modern_shopping_mall.jpg/1280px-Modern_shopping_mall.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [30.9742, 30.0208]
+        },
+        "address": "6th of October City, Giza",
+        "ticketPrice": 0,
+        "openingHours": "10:00 AM - 12:00 AM",
+        "rating": 4.2,
+        "tags": ["shopping", "mall", "entertainment", "dining"],
+        "phone": "+20 2 3837 0000"
+      },
+      {
+        "name": "Aqua Park 6th October",
+        "slug": "aqua-park-6th-october",
+        "type": "entertainment",
+        "description": "Water park with slides, wave pools, and family-friendly aquatic attractions.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Water_park_slides.jpg/1280px-Water_park_slides.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [30.9856, 30.0334]
+        },
+        "address": "6th of October City, Giza",
+        "ticketPrice": 180,
+        "openingHours": "10:00 AM - 6:00 PM (Summer season)",
+        "rating": 3.9,
+        "tags": ["water-park", "family", "summer", "slides"]
+      },
+      {
+        "name": "Crazy Water Park",
+        "slug": "crazy-water-park",
+        "type": "entertainment",
+        "description": "Adventure water park featuring extreme slides and wave pools.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Water_park_aerial.jpg/1280px-Water_park_aerial.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [30.9912, 30.0412]
+        },
+        "address": "Waslet Dahshur Road, Giza",
+        "ticketPrice": 200,
+        "openingHours": "10:00 AM - 7:00 PM (Summer season)",
+        "rating": 4.0,
+        "tags": ["water-park", "adventure", "family", "summer"]
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Marriott Mena House",
+        "slug": "mena-house-hotel",
+        "type": "hotels",
+        "description": "Historic luxury hotel with direct pyramid views, established in 1869.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Mena_House_Hotel%2C_Cairo.jpg/1280px-Mena_House_Hotel%2C_Cairo.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.1318, 29.9858]
+        },
+        "address": "6 Pyramids Road, Giza",
+        "ticketPrice": 0,
+        "openingHours": "24 hours",
+        "rating": 4.7,
+        "stars": 5,
+        "tags": ["luxury", "historic", "pyramid-view", "5-star"],
+        "phone": "+20 2 3377 3222",
+        "website": "https://www.marriott.com/hotels/travel/caimb-marriott-mena-house-cairo/"
+      },
+      {
+        "name": "Steigenberger Pyramids Cairo",
+        "slug": "steigenberger-pyramids",
+        "type": "hotels",
+        "description": "Modern 5-star hotel with rooftop pool and panoramic pyramid views.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Steigenberger_Cairo_Pyramids.jpg/1280px-Steigenberger_Cairo_Pyramids.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.1456, 29.9847]
+        },
+        "address": "Al Ahram Street, Giza",
+        "ticketPrice": 0,
+        "openingHours": "24 hours",
+        "rating": 4.4,
+        "stars": 5,
+        "tags": ["luxury", "pool", "pyramid-view", "5-star", "spa"],
+        "phone": "+20 2 3377 3500"
+      },
+      {
+        "name": "Le Méridien Pyramids Hotel & Spa",
+        "slug": "le-meridien-pyramids",
+        "type": "hotels",
+        "description": "Upscale hotel with spa facilities and direct views of the pyramids.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Le_Meridien_Hotel_Cairo.jpg/1280px-Le_Meridien_Hotel_Cairo.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.1432, 29.9823]
+        },
+        "address": "Al Remaya Square, Pyramids, Giza",
+        "ticketPrice": 0,
+        "openingHours": "24 hours",
+        "rating": 4.3,
+        "stars": 5,
+        "tags": ["luxury", "spa", "pyramid-view", "5-star"],
+        "phone": "+20 2 3377 3730"
+      },
+      {
+        "name": "Hayat Pyramids View Hotel",
+        "slug": "hayat-pyramids-view",
+        "type": "hotels",
+        "description": "Budget-friendly hotel with rooftop pyramid views and traditional Egyptian hospitality.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Cairo_hotel_rooftop.jpg/1280px-Cairo_hotel_rooftop.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.1389, 29.9815]
+        },
+        "address": "Nazlet El Semman, Giza",
+        "ticketPrice": 0,
+        "openingHours": "24 hours",
+        "rating": 4.0,
+        "stars": 3,
+        "tags": ["budget", "rooftop", "pyramid-view", "3-star"],
+        "phone": "+20 2 3383 8222"
+      },
+      {
+        "name": "Four Seasons Hotel Cairo at The First Residence",
+        "slug": "four-seasons-first-residence",
+        "type": "hotels",
+        "description": "Ultra-luxury hotel with Nile views and world-class dining in Giza.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Four_Seasons_Hotel_Cairo.jpg/1280px-Four_Seasons_Hotel_Cairo.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.2245, 30.0594]
+        },
+        "address": "35 Giza Street, Giza",
+        "ticketPrice": 0,
+        "openingHours": "24 hours",
+        "rating": 4.8,
+        "stars": 5,
+        "tags": ["ultra-luxury", "nile-view", "5-star", "fine-dining"],
+        "phone": "+20 2 3567 1212",
+        "website": "https://www.fourseasons.com/firstresidence/"
+      },
+      {
+        "name": "Pyramids Loft Homestay",
+        "slug": "pyramids-loft-homestay",
+        "type": "hotels",
+        "description": "Cozy homestay offering authentic Egyptian experience with pyramid views.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Traditional_Egyptian_house.jpg/1280px-Traditional_Egyptian_house.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.1401, 29.9798]
+        },
+        "address": "Nazlet El Semman, Giza",
+        "ticketPrice": 0,
+        "openingHours": "24 hours",
+        "rating": 4.2,
+        "stars": 2,
+        "tags": ["homestay", "budget", "authentic", "pyramid-view"],
+        "phone": "+20 10 1234 5678"
+      },
+      {
+        "name": "Guardian Guest House",
+        "slug": "guardian-guest-house",
+        "type": "hotels",
+        "description": "Boutique guesthouse with rooftop terrace overlooking the pyramids.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Boutique_hotel_rooftop.jpg/1280px-Boutique_hotel_rooftop.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.1395, 29.9811]
+        },
+        "address": "Nazlet El Semman, Giza",
+        "ticketPrice": 0,
+        "openingHours": "24 hours",
+        "rating": 4.1,
+        "stars": 3,
+        "tags": ["boutique", "rooftop", "pyramid-view", "3-star"],
+        "phone": "+20 2 3383 9300"
+      },
+      {
+        "name": "Hilton Pyramids Golf Resort",
+        "slug": "hilton-pyramids-golf",
+        "type": "hotels",
+        "description": "Luxury resort with championship golf course and pyramid views.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Resort_golf_course.jpg/1280px-Resort_golf_course.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.1189, 29.9956]
+        },
+        "address": "Pyramids Golf & Country Club, Cairo-Alexandria Road, Giza",
+        "ticketPrice": 0,
+        "openingHours": "24 hours",
+        "rating": 4.5,
+        "stars": 5,
+        "tags": ["luxury", "golf", "resort", "5-star", "pyramid-view"],
+        "phone": "+20 2 3839 0000",
+        "website": "https://www.hilton.com/pyramids-golf"
+      },
+      {
+        "name": "Pyramids Inn Hotel",
+        "slug": "pyramids-inn-hotel",
+        "type": "hotels",
+        "description": "Mid-range hotel offering comfort and convenience near the pyramids.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Mid_range_hotel.jpg/1280px-Mid_range_hotel.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.1423, 29.9834]
+        },
+        "address": "Al Ahram Street, Giza",
+        "ticketPrice": 0,
+        "openingHours": "24 hours",
+        "rating": 3.8,
+        "stars": 3,
+        "tags": ["mid-range", "comfortable", "3-star", "convenient"],
+        "phone": "+20 2 3377 4000"
+      }
+    ],
+    "events": [
+      {
+        "name": "Sound and Light Show at the Pyramids",
+        "slug": "sound-light-pyramids",
+        "type": "events",
+        "description": "Nightly multimedia show illuminating the pyramids with narration and music.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Giza_Sound_Light_Show.jpg/1280px-Giza_Sound_Light_Show.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.1365, 29.9756]
+        },
+        "address": "Pyramids Sound and Light Square, Al Haram, Giza",
+        "ticketPrice": 300,
+        "openingHours": "Shows at 6:30 PM, 7:30 PM, and 8:30 PM",
+        "rating": 4.3,
+        "tags": ["show", "night-entertainment", "cultural"],
+        "phone": "+20 2 3385 2880",
+        "eventDate": null
+      },
+      {
+        "name": "Giza Plateau Archaeological Tours",
+        "slug": "giza-plateau-tours",
+        "type": "events",
+        "description": "Expert-led archaeological tours of the Giza Plateau and pyramid complex.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Giza_Pyramid_Complex.jpg/1280px-Giza_Pyramid_Complex.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.1313, 29.9765]
+        },
+        "address": "Giza Plateau, Al Haram, Giza",
+        "ticketPrice": 500,
+        "openingHours": "Daily tours at 9:00 AM and 2:00 PM",
+        "rating": 4.6,
+        "tags": ["tour", "educational", "archaeology", "guided"],
+        "eventDate": null
+      },
+      {
+        "name": "Camel and Horse Riding at the Pyramids",
+        "slug": "camel-horse-riding-pyramids",
+        "type": "events",
+        "description": "Traditional camel and horse rides around the Giza pyramid complex.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Camel_ride_at_Giza.jpg/1280px-Camel_ride_at_Giza.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.1325, 29.9778]
+        },
+        "address": "Giza Plateau, Al Haram, Giza",
+        "ticketPrice": 200,
+        "openingHours": "6:00 AM - 6:00 PM daily",
+        "rating": 4.2,
+        "tags": ["adventure", "camel", "horse", "traditional"],
+        "eventDate": null
+      },
+      {
+        "name": "Quad Biking Desert Safari",
+        "slug": "quad-biking-desert-safari",
+        "type": "events",
+        "description": "Thrilling quad bike adventure through the desert around the pyramids.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Quad_bike_desert_Egypt.jpg/1280px-Quad_bike_desert_Egypt.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.1289, 29.9701]
+        },
+        "address": "Desert Area, Giza Plateau",
+        "ticketPrice": 400,
+        "openingHours": "Sunrise and sunset tours daily",
+        "rating": 4.4,
+        "tags": ["adventure", "desert", "quad-biking", "safari"],
+        "eventDate": null
+      },
+      {
+        "name": "Pyramids Sunset Photography Tour",
+        "slug": "pyramids-sunset-photography",
+        "type": "events",
+        "description": "Guided photography tour capturing the pyramids at golden hour.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Pyramids_sunset_view.jpg/1280px-Pyramids_sunset_view.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.1298, 29.9745]
+        },
+        "address": "Panoramic View Point, Giza",
+        "ticketPrice": 350,
+        "openingHours": "Sunset tours daily (time varies by season)",
+        "rating": 4.7,
+        "tags": ["photography", "sunset", "tour", "scenic"],
+        "eventDate": null
+      },
+      {
+        "name": "Egyptian Folklore Night Show",
+        "slug": "egyptian-folklore-night-show",
+        "type": "events",
+        "description": "Traditional music and dance performance showcasing Egyptian culture.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Egyptian_folk_dance.jpg/1280px-Egyptian_folk_dance.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.2145, 30.0089]
+        },
+        "address": "Nile Corniche, Giza",
+        "ticketPrice": 250,
+        "openingHours": "Shows at 8:00 PM and 10:00 PM",
+        "rating": 4.1,
+        "tags": ["cultural", "music", "dance", "night-show"],
+        "eventDate": null
+      },
+      {
+        "name": "Nile Dinner Cruise from Giza",
+        "slug": "nile-dinner-cruise-giza",
+        "type": "events",
+        "description": "Luxury dinner cruise on the Nile with entertainment and Egyptian cuisine.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Nile_cruise_boat_Cairo.jpg/1280px-Nile_cruise_boat_Cairo.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.2178, 30.0123]
+        },
+        "address": "Giza Corniche, Nile River",
+        "ticketPrice": 600,
+        "openingHours": "Nightly cruises 7:00 PM - 10:00 PM",
+        "rating": 4.3,
+        "tags": ["cruise", "dinner", "nile", "luxury", "entertainment"],
+        "eventDate": null
+      },
+      {
+        "name": "Hot Air Balloon Over Pyramids",
+        "slug": "hot-air-balloon-pyramids",
+        "type": "events",
+        "description": "Sunrise hot air balloon flight over the Giza pyramids and desert.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Hot_air_balloon_Egypt.jpg/1280px-Hot_air_balloon_Egypt.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.1267, 29.9688]
+        },
+        "address": "Launch Site near Giza Plateau",
+        "ticketPrice": 1500,
+        "openingHours": "Sunrise flights (5:00 AM - 7:00 AM)",
+        "rating": 4.9,
+        "tags": ["hot-air-balloon", "adventure", "sunrise", "aerial-view"],
+        "eventDate": null
+      },
+      {
+        "name": "Egyptian Cooking Class",
+        "slug": "egyptian-cooking-class-giza",
+        "type": "events",
+        "description": "Hands-on cooking experience learning traditional Egyptian dishes.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Cooking_class_kitchen.jpg/1280px-Cooking_class_kitchen.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.2134, 30.0156]
+        },
+        "address": "Culinary Center, Dokki, Giza",
+        "ticketPrice": 350,
+        "openingHours": "Classes at 10:00 AM and 3:00 PM",
+        "rating": 4.5,
+        "tags": ["cooking", "cultural", "food", "hands-on"],
+        "eventDate": null
+      },
+      {
+        "name": "Pyramids Stargazing Night",
+        "slug": "pyramids-stargazing-night",
+        "type": "events",
+        "description": "Astronomical observation session in the desert with pyramid backdrop.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Night_sky_desert.jpg/1280px-Night_sky_desert.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.1245, 29.9695]
+        },
+        "address": "Desert Area, Giza Plateau",
+        "ticketPrice": 280,
+        "openingHours": "Sessions at 8:00 PM (varies by season)",
+        "rating": 4.6,
+        "tags": ["astronomy", "stargazing", "night", "educational"],
+        "eventDate": null
+      },
+      {
+        "name": "Papyrus Making Workshop",
+        "slug": "papyrus-making-workshop",
+        "type": "events",
+        "description": "Interactive workshop demonstrating ancient papyrus making techniques.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Papyrus_workshop.jpg/1280px-Papyrus_workshop.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.1412, 29.9826]
+        },
+        "address": "Papyrus Institute, Al Haram, Giza",
+        "ticketPrice": 150,
+        "openingHours": "Daily sessions 10:00 AM - 5:00 PM",
+        "rating": 4.2,
+        "tags": ["workshop", "crafts", "papyrus", "hands-on"],
+        "eventDate": null
+      },
+      {
+        "name": "Bedouin Desert Camp Experience",
+        "slug": "bedouin-desert-camp",
+        "type": "events",
+        "description": "Authentic Bedouin camp with traditional dinner and desert activities.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Bedouin_camp_desert.jpg/1280px-Bedouin_camp_desert.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.1234, 29.9656]
+        },
+        "address": "Sahara Desert Area, Giza",
+        "ticketPrice": 450,
+        "openingHours": "Evening experiences 5:00 PM - 10:00 PM",
+        "rating": 4.4,
+        "tags": ["bedouin", "cultural", "desert", "traditional"],
+        "eventDate": null
+      },
+      {
+        "name": "Pyramids Marathon",
+        "slug": "pyramids-marathon",
+        "type": "events",
+        "description": "Annual marathon race around the historic Giza pyramids complex.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Marathon_runners.jpg/1280px-Marathon_runners.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [31.1305, 29.9772]
+        },
+        "address": "Giza Plateau, Starting Point",
+        "ticketPrice": 500,
+        "openingHours": "Annual event (January)",
+        "rating": 4.5,
+        "tags": ["marathon", "sports", "running", "annual-event"],
+        "eventDate": "2026-01-15"
+      }
+    ]
+  }
+}

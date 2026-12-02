@@ -1,0 +1,230 @@
+[
+  {
+    "name": "Philae Temple",
+    "slug": "philae-temple",
+    "type": "archaeological",
+    "description": "Beautiful island temple complex dedicated to the goddess Isis. Relocated in the 1960s to save it from flooding by the Aswan Dam. The temple features stunning hieroglyphics, pylons, and colonnades in a picturesque island setting.",
+    "shortDescription": "Stunning island temple of Isis, relocated to preserve it from Aswan Dam flooding.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Philae_Temple_Egypt.jpg/1280px-Philae_Temple_Egypt.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.8844, 24.0257]
+    },
+    "address": "Agilkia Island, Aswan",
+    "ticketPrice": 140,
+    "openingHours": "7:00 AM - 5:00 PM daily",
+    "rating": 4.8,
+    "tags": ["temple", "island", "isis", "ancient-egypt", "unesco"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Philae"
+    ]
+  },
+  {
+    "name": "Abu Simbel Temples",
+    "slug": "abu-simbel",
+    "type": "archaeological",
+    "description": "Two massive rock-cut temples built by Ramesses II, featuring colossal 20-meter statues of the pharaoh. The entire complex was relocated in the 1960s to avoid flooding. Twice yearly, sunlight illuminates the inner sanctuary during the Sun Festival.",
+    "shortDescription": "Colossal rock temples of Ramesses II with four 20m statues, relocated in the 1960s.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Abu_Simbel_Temple_May_30_2007.jpg/1280px-Abu_Simbel_Temple_May_30_2007.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.6258, 22.3372]
+    },
+    "address": "Abu Simbel, Aswan Governorate",
+    "ticketPrice": 240,
+    "openingHours": "6:00 AM - 5:00 PM daily",
+    "rating": 4.9,
+    "tags": ["temple", "ramesses", "unesco", "colossal", "rock-cut"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Abu_Simbel_temples"
+    ]
+  },
+  {
+    "name": "Aswan High Dam",
+    "slug": "aswan-high-dam",
+    "type": "archaeological",
+    "description": "Modern engineering marvel completed in 1970, creating Lake Nasser and providing Egypt with hydroelectric power and flood control. The observation deck offers panoramic views of the dam, lake, and desert landscape.",
+    "shortDescription": "Massive 1970 dam creating Lake Nasser, crucial for Egypt's electricity and irrigation.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Aswan_High_Dam.jpg/1280px-Aswan_High_Dam.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.8767, 23.9704]
+    },
+    "address": "Manteqet as Sad Al Aali, Aswan",
+    "ticketPrice": 50,
+    "openingHours": "7:00 AM - 5:00 PM daily",
+    "rating": 4.3,
+    "tags": ["dam", "modern", "engineering", "lake-nasser"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aswan_Dam"
+    ]
+  },
+  {
+    "name": "Nubian Museum",
+    "slug": "nubian-museum",
+    "type": "archaeological",
+    "description": "Award-winning museum showcasing Nubian culture, history, and civilization from prehistoric times to the present. Features artifacts rescued during the UNESCO campaign to save monuments from Lake Nasser flooding.",
+    "shortDescription": "Excellent museum dedicated to Nubian culture and rescued archaeological treasures.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Nubian_Museum_Aswan.jpg/1280px-Nubian_Museum_Aswan.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.8868, 24.0764]
+    },
+    "address": "Sheyakhah Oula, Aswan",
+    "ticketPrice": 140,
+    "openingHours": "9:00 AM - 9:00 PM daily",
+    "rating": 4.7,
+    "tags": ["museum", "nubian", "culture", "artifacts"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nubian_Museum"
+    ]
+  },
+  {
+    "name": "Nile Felucca Sailing",
+    "slug": "felucca-sailing-aswan",
+    "type": "entertainment",
+    "description": "Traditional wooden sailboat rides on the Nile around Elephantine Island and the Aswan islands. Experience sunset cruises, multi-day trips to Kom Ombo, or peaceful afternoon sails. A quintessential Aswan experience.",
+    "shortDescription": "Traditional sailboat cruises on the Nile around Aswan's scenic islands.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Felucca_on_the_Nile_Aswan.jpg/1280px-Felucca_on_the_Nile_Aswan.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.8998, 24.0889]
+    },
+    "address": "Nile Corniche, Aswan",
+    "ticketPrice": 150,
+    "openingHours": "Sunrise to sunset daily",
+    "rating": 4.8,
+    "tags": ["felucca", "sailing", "nile", "sunset", "traditional"],
+    "sources": [
+      "https://www.egypt.travel/en/things-to-do/felucca-ride-aswan"
+    ]
+  },
+  {
+    "name": "Nubian Villages Tour",
+    "slug": "nubian-villages",
+    "type": "entertainment",
+    "description": "Visit colorful Nubian villages across the Nile from Aswan. Experience authentic Nubian culture, hospitality, traditional houses painted in bright colors, and learn about local customs and crafts.",
+    "shortDescription": "Cultural tours of colorful Nubian villages with traditional hospitality and crafts.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Nubian_Village_Aswan.jpg/1280px-Nubian_Village_Aswan.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.8744, 24.0544]
+    },
+    "address": "West Bank, Aswan",
+    "ticketPrice": 200,
+    "openingHours": "9:00 AM - 5:00 PM daily",
+    "rating": 4.6,
+    "tags": ["nubian", "cultural", "village", "traditional"],
+    "sources": [
+      "https://www.egypt.travel/en/things-to-do/visit-nubian-village"
+    ]
+  },
+  {
+    "name": "Old Cataract Hotel",
+    "slug": "old-cataract-hotel-aswan",
+    "type": "hotels",
+    "description": "Legendary 5-star Victorian palace hotel overlooking the Nile, opened in 1899. Famous as the setting for Agatha Christie's 'Death on the Nile'. Features luxurious rooms, terraces, pool, and unparalleled views of Elephantine Island.",
+    "shortDescription": "Historic 1899 palace hotel from 'Death on the Nile', with stunning Nile views.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Old_Cataract_Hotel_Aswan.jpg/1280px-Old_Cataract_Hotel_Aswan.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.8874, 24.0881]
+    },
+    "address": "Abtal El Tahrir St, Aswan",
+    "ticketPrice": 0,
+    "openingHours": "24 hours",
+    "rating": 4.8,
+    "stars": 5,
+    "tags": ["luxury", "historic", "5-star", "palace", "agatha-christie"],
+    "phone": "+20 97 231 6000",
+    "website": "https://www.sofitel-legend-old-cataract-aswan.com/",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Old_Cataract_Hotel"
+    ]
+  },
+  {
+    "name": "Movenpick Resort Aswan",
+    "slug": "movenpick-aswan",
+    "type": "hotels",
+    "description": "Unique 5-star resort located on Elephantine Island in the middle of the Nile. Accessible only by boat, offering tropical gardens, pool, spa, and panoramic river views in a tranquil island setting.",
+    "shortDescription": "5-star island resort on Elephantine Island with boat-only access.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Movenpick_Aswan.jpg/1280px-Movenpick_Aswan.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.8856, 24.0856]
+    },
+    "address": "Elephantine Island, Aswan",
+    "ticketPrice": 0,
+    "openingHours": "24 hours",
+    "rating": 4.6,
+    "stars": 5,
+    "tags": ["resort", "island", "5-star", "nile-view", "spa"],
+    "phone": "+20 97 230 3455",
+    "sources": [
+      "https://www.movenpick.com/en/africa/egypt/aswan/resort-aswan/"
+    ]
+  },
+  {
+    "name": "Abu Simbel Sun Festival",
+    "slug": "abu-simbel-sun-festival",
+    "type": "events",
+    "description": "Twice-yearly phenomenon (February 22 and October 22) when sunlight penetrates the inner sanctuary of Abu Simbel temple, illuminating the statues of Ramesses II and the gods. Thousands gather to witness this ancient astronomical marvel.",
+    "shortDescription": "Biannual solar alignment illuminating the inner sanctuary at Abu Simbel (Feb 22 & Oct 22).",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Abu_Simbel_Sun_Festival.jpg/1280px-Abu_Simbel_Sun_Festival.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.6258, 22.3372]
+    },
+    "address": "Abu Simbel Temple, Aswan Governorate",
+    "ticketPrice": 240,
+    "openingHours": "Dawn on February 22 and October 22 annually",
+    "rating": 4.9,
+    "tags": ["festival", "solar", "ancient", "astronomical", "biannual"],
+    "eventDate": "2026-02-22T06:00:00.000Z",
+    "eventEndDate": "2026-02-22T08:00:00.000Z",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Abu_Simbel#Sun_festival"
+    ]
+  },
+  {
+    "name": "Aswan International Sculpture Symposium",
+    "slug": "aswan-sculpture-symposium",
+    "type": "events",
+    "description": "Biennial gathering of international sculptors creating monumental works from Aswan's famous granite. The symposium has been running since 1996, with sculptures displayed throughout the city.",
+    "shortDescription": "Biennial international sculpture event creating granite artworks from Aswan stone.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Aswan_Sculpture_Symposium.jpg/1280px-Aswan_Sculpture_Symposium.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.8998, 24.0889]
+    },
+    "address": "Aswan Culture Center, Aswan",
+    "ticketPrice": 0,
+    "openingHours": "Varies, held biennially",
+    "rating": 4.4,
+    "tags": ["sculpture", "art", "international", "biennial", "granite"],
+    "eventDate": null,
+    "sources": [
+      "https://www.aswan-sculpture-symposium.org/"
+    ]
+  }
+]

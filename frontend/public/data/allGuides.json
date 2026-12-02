@@ -1,0 +1,1158 @@
+{
+    "success": true,
+    "data": [
+        {
+            "photo": {
+                "url": "https://res.cloudinary.com/dr0vwz9uc/image/upload/v1765887938/localguide/guides/6941367c9fb4e4f999a0d7f1/photos/h7ufaea9ehnb2gakrmey.png",
+                "publicId": "localguide/guides/6941367c9fb4e4f999a0d7f1/photos/h7ufaea9ehnb2gakrmey"
+            },
+            "_id": "69414fc271e9d8c6d08f6905",
+            "user": {
+                "_id": "6941367c9fb4e4f999a0d7f1",
+                "email": "tesct@zudpck.com",
+                "name": "test provinces"
+            },
+            "provinces": [
+                {
+                    "_id": "6935efa247a0b161dbdeee4c",
+                    "slug": "cairo",
+                    "name": "Cairo",
+                    "id": "6935efa247a0b161dbdeee4c"
+                },
+                {
+                    "_id": "6935efa247a0b161dbdeee4d",
+                    "slug": "giza",
+                    "name": "Giza",
+                    "id": "6935efa247a0b161dbdeee4d"
+                },
+                {
+                    "_id": "6935efa247a0b161dbdeee4e",
+                    "slug": "alexandria",
+                    "name": "Alexandria",
+                    "id": "6935efa247a0b161dbdeee4e"
+                }
+            ],
+            "name": "test provinces",
+            "isVerified": false,
+            "isActive": true,
+            "canEnterArchaeologicalSites": false,
+            "isLicensed": false,
+            "languages": [
+                "English"
+            ],
+            "pricePerHour": 100,
+            "bio": "Experienced guide with 10+ years in Egyptian tourism kerolles sobhy",
+            "documents": [
+                {
+                    "url": "https://res.cloudinary.com/dr0vwz9uc/image/upload/v1765887937/localguide/guides/6941367c9fb4e4f999a0d7f1/documents/i9uz7pjo2io4oyp6fxvb.png",
+                    "publicId": "localguide/guides/6941367c9fb4e4f999a0d7f1/documents/i9uz7pjo2io4oyp6fxvb",
+                    "type": "id_document",
+                    "status": "pending",
+                    "_id": "69414fc271e9d8c6d08f6906",
+                    "uploadedAt": "2025-12-16T12:25:38.808Z"
+                }
+            ],
+            "rating": 0,
+            "ratingCount": 0,
+            "totalTrips": 0,
+            "gallery": [],
+            "availability": [],
+            "createdAt": "2025-12-16T12:25:38.821Z",
+            "updatedAt": "2025-12-16T12:25:38.821Z",
+            "__v": 0
+        },
+        {
+            "photo": {
+                "url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d",
+                "publicId": "guides/mahmoud_samir_main"
+            },
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    31.259,
+                    30.0521
+                ]
+            },
+            "_id": "69414ba61b25092cdc554841",
+            "user": {
+                "_id": "69414ba41b25092cdc554803",
+                "email": "seed-guide+mahmoud-samir-1765886884857-21@example.com",
+                "name": "Mahmoud Samir"
+            },
+            "provinces": [
+                {
+                    "_id": "6935efaa47a0b161dbdeee62",
+                    "slug": "beni-suef",
+                    "name": "Beni Suef",
+                    "id": "6935efaa47a0b161dbdeee62"
+                },
+                {
+                    "_id": "6935efa747a0b161dbdeee58",
+                    "slug": "ismailia",
+                    "name": "Ismailia",
+                    "id": "6935efa747a0b161dbdeee58"
+                }
+            ],
+            "name": "Mahmoud Samir",
+            "slug": "mahmoud-samir-1765886884857-21",
+            "isVerified": true,
+            "isActive": true,
+            "canEnterArchaeologicalSites": true,
+            "isLicensed": true,
+            "languages": [
+                "Arabic",
+                "English",
+                "Turkish"
+            ],
+            "pricePerHour": 22,
+            "bio": "Expert in Islamic art and architecture with focus on Cairo's historic mosques and madrasas.",
+            "documents": [
+                {
+                    "url": "https://example.com/seed/id-document.jpg",
+                    "publicId": "seed/mahmoud-samir-1765886884857-21/id-document",
+                    "type": "id_document",
+                    "status": "pending",
+                    "_id": "69414ba61b25092cdc554842",
+                    "uploadedAt": "2025-12-16T12:08:06.047Z"
+                },
+                {
+                    "url": "https://example.com/seed/tourism-card.jpg",
+                    "publicId": "seed/mahmoud-samir-1765886884857-21/tourism-card",
+                    "type": "tourism_card",
+                    "status": "pending",
+                    "_id": "69414ba61b25092cdc554843",
+                    "uploadedAt": "2025-12-16T12:08:06.047Z"
+                }
+            ],
+            "rating": 0,
+            "ratingCount": 0,
+            "totalTrips": 0,
+            "gallery": [],
+            "availability": [],
+            "__v": 0,
+            "createdAt": "2025-12-16T12:08:06.056Z",
+            "updatedAt": "2025-12-16T12:08:06.056Z"
+        },
+        {
+            "photo": {
+                "url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d",
+                "publicId": "guides/amr_hosny_main"
+            },
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    30.9041,
+                    27.6465
+                ]
+            },
+            "_id": "69414ba61b25092cdc55483c",
+            "user": {
+                "_id": "69414ba41b25092cdc5547ff",
+                "email": "seed-guide+amr-hosny-1765886884268-19@example.com",
+                "name": "Amr Hosny"
+            },
+            "provinces": [
+                {
+                    "_id": "6935efa447a0b161dbdeee51",
+                    "slug": "red-sea",
+                    "name": "Red Sea",
+                    "id": "6935efa447a0b161dbdeee51"
+                }
+            ],
+            "name": "Amr Hosny",
+            "slug": "amr-hosny-1765886884268-19",
+            "isVerified": true,
+            "isActive": true,
+            "canEnterArchaeologicalSites": true,
+            "isLicensed": true,
+            "languages": [
+                "Arabic",
+                "English",
+                "French",
+                "Russian"
+            ],
+            "pricePerHour": 25,
+            "bio": "Tel El-Amarna and Middle Egypt specialist focusing on Akhenaten era and ancient capitals.",
+            "documents": [
+                {
+                    "url": "https://example.com/seed/id-document.jpg",
+                    "publicId": "seed/amr-hosny-1765886884268-19/id-document",
+                    "type": "id_document",
+                    "status": "pending",
+                    "_id": "69414ba61b25092cdc55483d",
+                    "uploadedAt": "2025-12-16T12:08:06.046Z"
+                },
+                {
+                    "url": "https://example.com/seed/tourism-card.jpg",
+                    "publicId": "seed/amr-hosny-1765886884268-19/tourism-card",
+                    "type": "tourism_card",
+                    "status": "pending",
+                    "_id": "69414ba61b25092cdc55483e",
+                    "uploadedAt": "2025-12-16T12:08:06.046Z"
+                }
+            ],
+            "rating": 0,
+            "ratingCount": 0,
+            "totalTrips": 0,
+            "gallery": [],
+            "availability": [],
+            "__v": 0,
+            "createdAt": "2025-12-16T12:08:06.056Z",
+            "updatedAt": "2025-12-16T12:08:06.056Z"
+        },
+        {
+            "photo": {
+                "url": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e",
+                "publicId": "guides/walid_farouk_main"
+            },
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    29.9097,
+                    31.2156
+                ]
+            },
+            "_id": "69414ba61b25092cdc554846",
+            "user": {
+                "_id": "69414ba51b25092cdc554807",
+                "email": "seed-guide+walid-farouk-1765886885448-23@example.com",
+                "name": "Walid Farouk"
+            },
+            "provinces": [
+                {
+                    "_id": "6935efa947a0b161dbdeee61",
+                    "slug": "qena",
+                    "name": "Qena",
+                    "id": "6935efa947a0b161dbdeee61"
+                },
+                {
+                    "_id": "6935efa547a0b161dbdeee54",
+                    "slug": "sharqia",
+                    "name": "Sharqia",
+                    "id": "6935efa547a0b161dbdeee54"
+                }
+            ],
+            "name": "Walid Farouk",
+            "slug": "walid-farouk-1765886885448-23",
+            "isVerified": true,
+            "isActive": true,
+            "canEnterArchaeologicalSites": true,
+            "isLicensed": true,
+            "languages": [
+                "Arabic",
+                "English",
+                "Greek",
+                "Italian"
+            ],
+            "pricePerHour": 26,
+            "bio": "Greco-Roman period expert specializing in Alexandria's ancient library and Cleopatra's history.",
+            "documents": [
+                {
+                    "url": "https://example.com/seed/id-document.jpg",
+                    "publicId": "seed/walid-farouk-1765886885448-23/id-document",
+                    "type": "id_document",
+                    "status": "pending",
+                    "_id": "69414ba61b25092cdc554847",
+                    "uploadedAt": "2025-12-16T12:08:06.048Z"
+                },
+                {
+                    "url": "https://example.com/seed/tourism-card.jpg",
+                    "publicId": "seed/walid-farouk-1765886885448-23/tourism-card",
+                    "type": "tourism_card",
+                    "status": "pending",
+                    "_id": "69414ba61b25092cdc554848",
+                    "uploadedAt": "2025-12-16T12:08:06.048Z"
+                }
+            ],
+            "rating": 0,
+            "ratingCount": 0,
+            "totalTrips": 0,
+            "gallery": [],
+            "availability": [],
+            "__v": 0,
+            "createdAt": "2025-12-16T12:08:06.056Z",
+            "updatedAt": "2025-12-16T12:08:06.056Z"
+        },
+        {
+            "photo": {
+                "url": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e",
+                "publicId": "guides/mohamed_abdelrahman_main"
+            },
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    29.9187,
+                    31.2001
+                ]
+            },
+            "_id": "69414ba61b25092cdc554811",
+            "user": {
+                "_id": "69414b9f1b25092cdc5547dd",
+                "email": "seed-guide+mohamed-abdel-rahman-1765886879209-2@example.com",
+                "name": "Mohamed Abdel-Rahman"
+            },
+            "provinces": [
+                {
+                    "_id": "6935efa847a0b161dbdeee5d",
+                    "slug": "damietta",
+                    "name": "Damietta",
+                    "id": "6935efa847a0b161dbdeee5d"
+                },
+                {
+                    "_id": "6935efa347a0b161dbdeee50",
+                    "slug": "aswan",
+                    "name": "Aswan",
+                    "id": "6935efa347a0b161dbdeee50"
+                }
+            ],
+            "name": "Mohamed Abdel-Rahman",
+            "slug": "mohamed-abdel-rahman-1765886879209-2",
+            "isVerified": true,
+            "isActive": true,
+            "canEnterArchaeologicalSites": false,
+            "isLicensed": true,
+            "languages": [
+                "Arabic",
+                "English",
+                "Italian",
+                "French"
+            ],
+            "pricePerHour": 20,
+            "bio": "Alexandria specialist with expertise in Greco-Roman history and Mediterranean culture.",
+            "documents": [
+                {
+                    "url": "https://example.com/seed/id-document.jpg",
+                    "publicId": "seed/mohamed-abdel-rahman-1765886879209-2/id-document",
+                    "type": "id_document",
+                    "status": "pending",
+                    "_id": "69414ba61b25092cdc554812",
+                    "uploadedAt": "2025-12-16T12:08:06.041Z"
+                },
+                {
+                    "url": "https://example.com/seed/tourism-card.jpg",
+                    "publicId": "seed/mohamed-abdel-rahman-1765886879209-2/tourism-card",
+                    "type": "tourism_card",
+                    "status": "pending",
+                    "_id": "69414ba61b25092cdc554813",
+                    "uploadedAt": "2025-12-16T12:08:06.041Z"
+                }
+            ],
+            "rating": 0,
+            "ratingCount": 0,
+            "totalTrips": 0,
+            "gallery": [],
+            "availability": [],
+            "__v": 0,
+            "createdAt": "2025-12-16T12:08:06.055Z",
+            "updatedAt": "2025-12-16T12:08:06.055Z"
+        },
+        {
+            "photo": {
+                "url": "https://images.unsplash.com/photo-1496345875659-11f7dd282d1d",
+                "publicId": "guides/rami_yousri_main"
+            },
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    34.511,
+                    28.5069
+                ]
+            },
+            "_id": "69414ba61b25092cdc554833",
+            "user": {
+                "_id": "69414ba31b25092cdc5547f7",
+                "email": "seed-guide+rami-yousri-1765886883071-15@example.com",
+                "name": "Rami Yousri"
+            },
+            "provinces": [
+                {
+                    "_id": "6935efaa47a0b161dbdeee65",
+                    "slug": "north-sinai",
+                    "name": "North Sinai",
+                    "id": "6935efaa47a0b161dbdeee65"
+                },
+                {
+                    "_id": "6935efa847a0b161dbdeee5a",
+                    "slug": "kafr-el-sheikh",
+                    "name": "Kafr El Sheikh",
+                    "id": "6935efa847a0b161dbdeee5a"
+                },
+                {
+                    "_id": "6935efa247a0b161dbdeee4d",
+                    "slug": "giza",
+                    "name": "Giza",
+                    "id": "6935efa247a0b161dbdeee4d"
+                }
+            ],
+            "name": "Rami Yousri",
+            "slug": "rami-yousri-1765886883071-15",
+            "isVerified": true,
+            "isActive": true,
+            "canEnterArchaeologicalSites": false,
+            "isLicensed": false,
+            "languages": [
+                "Arabic",
+                "English",
+                "German"
+            ],
+            "pricePerHour": 20,
+            "bio": "Dahab and South Sinai diving and adventure guide with marine biology expertise.",
+            "documents": [
+                {
+                    "url": "https://example.com/seed/id-document.jpg",
+                    "publicId": "seed/rami-yousri-1765886883071-15/id-document",
+                    "type": "id_document",
+                    "status": "pending",
+                    "_id": "69414ba61b25092cdc554834",
+                    "uploadedAt": "2025-12-16T12:08:06.045Z"
+                }
+            ],
+            "rating": 0,
+            "ratingCount": 0,
+            "totalTrips": 0,
+            "gallery": [],
+            "availability": [],
+            "__v": 0,
+            "createdAt": "2025-12-16T12:08:06.055Z",
+            "updatedAt": "2025-12-16T12:08:06.055Z"
+        },
+        {
+            "photo": {
+                "url": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e",
+                "publicId": "guides/hussein_abdallah_main"
+            },
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    34.3917,
+                    28.5383
+                ]
+            },
+            "_id": "69414ba61b25092cdc554823",
+            "user": {
+                "_id": "69414ba11b25092cdc5547eb",
+                "email": "seed-guide+hussein-abdallah-1765886881277-9@example.com",
+                "name": "Hussein Abdallah"
+            },
+            "provinces": [
+                {
+                    "_id": "6935efa447a0b161dbdeee51",
+                    "slug": "red-sea",
+                    "name": "Red Sea",
+                    "id": "6935efa447a0b161dbdeee51"
+                },
+                {
+                    "_id": "6935efa247a0b161dbdeee4c",
+                    "slug": "cairo",
+                    "name": "Cairo",
+                    "id": "6935efa247a0b161dbdeee4c"
+                },
+                {
+                    "_id": "6935efa347a0b161dbdeee4f",
+                    "slug": "luxor",
+                    "name": "Luxor",
+                    "id": "6935efa347a0b161dbdeee4f"
+                }
+            ],
+            "name": "Hussein Abdallah",
+            "slug": "hussein-abdallah-1765886881277-9",
+            "isVerified": true,
+            "isActive": true,
+            "canEnterArchaeologicalSites": true,
+            "isLicensed": true,
+            "languages": [
+                "Arabic",
+                "English",
+                "Russian",
+                "German"
+            ],
+            "pricePerHour": 21,
+            "bio": "Sinai Peninsula expert covering St. Catherine Monastery, Mount Sinai, and Bedouin culture.",
+            "documents": [
+                {
+                    "url": "https://example.com/seed/id-document.jpg",
+                    "publicId": "seed/hussein-abdallah-1765886881277-9/id-document",
+                    "type": "id_document",
+                    "status": "pending",
+                    "_id": "69414ba61b25092cdc554824",
+                    "uploadedAt": "2025-12-16T12:08:06.043Z"
+                },
+                {
+                    "url": "https://example.com/seed/tourism-card.jpg",
+                    "publicId": "seed/hussein-abdallah-1765886881277-9/tourism-card",
+                    "type": "tourism_card",
+                    "status": "pending",
+                    "_id": "69414ba61b25092cdc554825",
+                    "uploadedAt": "2025-12-16T12:08:06.043Z"
+                }
+            ],
+            "rating": 0,
+            "ratingCount": 0,
+            "totalTrips": 0,
+            "gallery": [],
+            "availability": [],
+            "__v": 0,
+            "createdAt": "2025-12-16T12:08:06.055Z",
+            "updatedAt": "2025-12-16T12:08:06.055Z"
+        },
+        {
+            "photo": {
+                "url": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1",
+                "publicId": "guides/salma_gamal_main"
+            },
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    31.2304,
+                    30.0059
+                ]
+            },
+            "_id": "69414ba61b25092cdc554835",
+            "user": {
+                "_id": "69414ba31b25092cdc5547f9",
+                "email": "seed-guide+salma-gamal-1765886883376-16@example.com",
+                "name": "Salma Gamal"
+            },
+            "provinces": [
+                {
+                    "_id": "6935efa647a0b161dbdeee55",
+                    "slug": "qalyubia",
+                    "name": "Qalyubia",
+                    "id": "6935efa647a0b161dbdeee55"
+                }
+            ],
+            "name": "Salma Gamal",
+            "slug": "salma-gamal-1765886883376-16",
+            "isVerified": true,
+            "isActive": true,
+            "canEnterArchaeologicalSites": true,
+            "isLicensed": true,
+            "languages": [
+                "Arabic",
+                "English",
+                "French",
+                "Spanish"
+            ],
+            "pricePerHour": 21,
+            "bio": "Coptic Cairo and religious heritage specialist covering churches, monasteries, and history.",
+            "documents": [
+                {
+                    "url": "https://example.com/seed/id-document.jpg",
+                    "publicId": "seed/salma-gamal-1765886883376-16/id-document",
+                    "type": "id_document",
+                    "status": "pending",
+                    "_id": "69414ba61b25092cdc554836",
+                    "uploadedAt": "2025-12-16T12:08:06.046Z"
+                },
+                {
+                    "url": "https://example.com/seed/tourism-card.jpg",
+                    "publicId": "seed/salma-gamal-1765886883376-16/tourism-card",
+                    "type": "tourism_card",
+                    "status": "pending",
+                    "_id": "69414ba61b25092cdc554837",
+                    "uploadedAt": "2025-12-16T12:08:06.046Z"
+                }
+            ],
+            "rating": 0,
+            "ratingCount": 0,
+            "totalTrips": 0,
+            "gallery": [],
+            "availability": [],
+            "__v": 0,
+            "createdAt": "2025-12-16T12:08:06.055Z",
+            "updatedAt": "2025-12-16T12:08:06.055Z"
+        },
+        {
+            "photo": {
+                "url": "https://images.unsplash.com/photo-1494790108377-be9c29b29330",
+                "publicId": "guides/fatima_elsayed_main"
+            },
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    31.2497,
+                    30.0626
+                ]
+            },
+            "_id": "69414ba61b25092cdc55480e",
+            "user": {
+                "_id": "69414b9e1b25092cdc5547db",
+                "email": "seed-guide+fatima-el-sayed-1765886878908-1@example.com",
+                "name": "Fatima El-Sayed"
+            },
+            "provinces": [
+                {
+                    "_id": "6935efa247a0b161dbdeee4d",
+                    "slug": "giza",
+                    "name": "Giza",
+                    "id": "6935efa247a0b161dbdeee4d"
+                },
+                {
+                    "_id": "6935efa947a0b161dbdeee61",
+                    "slug": "qena",
+                    "name": "Qena",
+                    "id": "6935efa947a0b161dbdeee61"
+                },
+                {
+                    "_id": "6935efa447a0b161dbdeee51",
+                    "slug": "red-sea",
+                    "name": "Red Sea",
+                    "id": "6935efa447a0b161dbdeee51"
+                }
+            ],
+            "name": "Fatima El-Sayed",
+            "slug": "fatima-el-sayed-1765886878908-1",
+            "isVerified": true,
+            "isActive": true,
+            "canEnterArchaeologicalSites": true,
+            "isLicensed": true,
+            "languages": [
+                "Arabic",
+                "English",
+                "Spanish"
+            ],
+            "pricePerHour": 22,
+            "bio": "Passionate about Islamic Cairo and medieval architecture with deep knowledge of Coptic heritage.",
+            "documents": [
+                {
+                    "url": "https://example.com/seed/id-document.jpg",
+                    "publicId": "seed/fatima-el-sayed-1765886878908-1/id-document",
+                    "type": "id_document",
+                    "status": "pending",
+                    "_id": "69414ba61b25092cdc55480f",
+                    "uploadedAt": "2025-12-16T12:08:06.040Z"
+                },
+                {
+                    "url": "https://example.com/seed/tourism-card.jpg",
+                    "publicId": "seed/fatima-el-sayed-1765886878908-1/tourism-card",
+                    "type": "tourism_card",
+                    "status": "pending",
+                    "_id": "69414ba61b25092cdc554810",
+                    "uploadedAt": "2025-12-16T12:08:06.040Z"
+                }
+            ],
+            "rating": 0,
+            "ratingCount": 0,
+            "totalTrips": 0,
+            "gallery": [],
+            "availability": [],
+            "__v": 0,
+            "createdAt": "2025-12-16T12:08:06.055Z",
+            "updatedAt": "2025-12-16T12:08:06.055Z"
+        },
+        {
+            "photo": {
+                "url": "https://images.unsplash.com/photo-1544005313-94ddf0286df2",
+                "publicId": "guides/heba_mansour_main"
+            },
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    32.6396,
+                    25.6989
+                ]
+            },
+            "_id": "69414ba61b25092cdc554830",
+            "user": {
+                "_id": "69414ba21b25092cdc5547f5",
+                "email": "seed-guide+heba-mansour-1765886882767-14@example.com",
+                "name": "Heba Mansour"
+            },
+            "provinces": [
+                {
+                    "_id": "6935efa847a0b161dbdeee5a",
+                    "slug": "kafr-el-sheikh",
+                    "name": "Kafr El Sheikh",
+                    "id": "6935efa847a0b161dbdeee5a"
+                },
+                {
+                    "_id": "6935efa247a0b161dbdeee4e",
+                    "slug": "alexandria",
+                    "name": "Alexandria",
+                    "id": "6935efa247a0b161dbdeee4e"
+                },
+                {
+                    "_id": "6935efaa47a0b161dbdeee63",
+                    "slug": "fayoum",
+                    "name": "Fayoum",
+                    "id": "6935efaa47a0b161dbdeee63"
+                }
+            ],
+            "name": "Heba Mansour",
+            "slug": "heba-mansour-1765886882767-14",
+            "isVerified": true,
+            "isActive": true,
+            "canEnterArchaeologicalSites": true,
+            "isLicensed": true,
+            "languages": [
+                "Arabic",
+                "English",
+                "Russian",
+                "Italian"
+            ],
+            "pricePerHour": 23,
+            "bio": "Nile cruise specialist covering Luxor to Aswan route with temple and historical insights.",
+            "documents": [
+                {
+                    "url": "https://example.com/seed/id-document.jpg",
+                    "publicId": "seed/heba-mansour-1765886882767-14/id-document",
+                    "type": "id_document",
+                    "status": "pending",
+                    "_id": "69414ba61b25092cdc554831",
+                    "uploadedAt": "2025-12-16T12:08:06.045Z"
+                },
+                {
+                    "url": "https://example.com/seed/tourism-card.jpg",
+                    "publicId": "seed/heba-mansour-1765886882767-14/tourism-card",
+                    "type": "tourism_card",
+                    "status": "pending",
+                    "_id": "69414ba61b25092cdc554832",
+                    "uploadedAt": "2025-12-16T12:08:06.045Z"
+                }
+            ],
+            "rating": 0,
+            "ratingCount": 0,
+            "totalTrips": 0,
+            "gallery": [],
+            "availability": [],
+            "__v": 0,
+            "createdAt": "2025-12-16T12:08:06.055Z",
+            "updatedAt": "2025-12-16T12:08:06.055Z"
+        },
+        {
+            "photo": {
+                "url": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce",
+                "publicId": "guides/omar_salah_main"
+            },
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    32.8998,
+                    24.0889
+                ]
+            },
+            "_id": "69414ba61b25092cdc55481e",
+            "user": {
+                "_id": "69414ba01b25092cdc5547e7",
+                "email": "seed-guide+omar-salah-1765886880686-7@example.com",
+                "name": "Omar Salah"
+            },
+            "provinces": [
+                {
+                    "_id": "6935efaa47a0b161dbdeee64",
+                    "slug": "matrouh",
+                    "name": "Matrouh",
+                    "id": "6935efaa47a0b161dbdeee64"
+                },
+                {
+                    "_id": "6935efa347a0b161dbdeee50",
+                    "slug": "aswan",
+                    "name": "Aswan",
+                    "id": "6935efa347a0b161dbdeee50"
+                },
+                {
+                    "_id": "6935efa747a0b161dbdeee58",
+                    "slug": "ismailia",
+                    "name": "Ismailia",
+                    "id": "6935efa747a0b161dbdeee58"
+                }
+            ],
+            "name": "Omar Salah",
+            "slug": "omar-salah-1765886880686-7",
+            "isVerified": true,
+            "isActive": true,
+            "canEnterArchaeologicalSites": true,
+            "isLicensed": true,
+            "languages": [
+                "Arabic",
+                "English",
+                "German",
+                "Spanish"
+            ],
+            "pricePerHour": 24,
+            "bio": "Aswan and Nubian heritage specialist with focus on Abu Simbel temples and Philae.",
+            "documents": [
+                {
+                    "url": "https://example.com/seed/id-document.jpg",
+                    "publicId": "seed/omar-salah-1765886880686-7/id-document",
+                    "type": "id_document",
+                    "status": "pending",
+                    "_id": "69414ba61b25092cdc55481f",
+                    "uploadedAt": "2025-12-16T12:08:06.043Z"
+                },
+                {
+                    "url": "https://example.com/seed/tourism-card.jpg",
+                    "publicId": "seed/omar-salah-1765886880686-7/tourism-card",
+                    "type": "tourism_card",
+                    "status": "pending",
+                    "_id": "69414ba61b25092cdc554820",
+                    "uploadedAt": "2025-12-16T12:08:06.043Z"
+                }
+            ],
+            "rating": 0,
+            "ratingCount": 0,
+            "totalTrips": 0,
+            "gallery": [],
+            "availability": [],
+            "__v": 0,
+            "createdAt": "2025-12-16T12:08:06.055Z",
+            "updatedAt": "2025-12-16T12:08:06.055Z"
+        },
+        {
+            "photo": {
+                "url": "https://images.unsplash.com/photo-1488426862026-3ee34a7d66df",
+                "publicId": "guides/mariam_tawfik_main"
+            },
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    31.2336,
+                    30.0478
+                ]
+            },
+            "_id": "69414ba61b25092cdc554826",
+            "user": {
+                "_id": "69414ba11b25092cdc5547ed",
+                "email": "seed-guide+mariam-tawfik-1765886881577-10@example.com",
+                "name": "Mariam Tawfik"
+            },
+            "provinces": [
+                {
+                    "_id": "6935efa247a0b161dbdeee4c",
+                    "slug": "cairo",
+                    "name": "Cairo",
+                    "id": "6935efa247a0b161dbdeee4c"
+                }
+            ],
+            "name": "Mariam Tawfik",
+            "slug": "mariam-tawfik-1765886881577-10",
+            "isVerified": true,
+            "isActive": true,
+            "canEnterArchaeologicalSites": true,
+            "isLicensed": true,
+            "languages": [
+                "Arabic",
+                "English",
+                "French",
+                "Italian"
+            ],
+            "pricePerHour": 26,
+            "bio": "Specialist in Egyptian Museum collections, hieroglyphics, and pharaonic art history.",
+            "documents": [
+                {
+                    "url": "https://example.com/seed/id-document.jpg",
+                    "publicId": "seed/mariam-tawfik-1765886881577-10/id-document",
+                    "type": "id_document",
+                    "status": "pending",
+                    "_id": "69414ba61b25092cdc554827",
+                    "uploadedAt": "2025-12-16T12:08:06.043Z"
+                },
+                {
+                    "url": "https://example.com/seed/tourism-card.jpg",
+                    "publicId": "seed/mariam-tawfik-1765886881577-10/tourism-card",
+                    "type": "tourism_card",
+                    "status": "pending",
+                    "_id": "69414ba61b25092cdc554828",
+                    "uploadedAt": "2025-12-16T12:08:06.043Z"
+                }
+            ],
+            "rating": 0,
+            "ratingCount": 0,
+            "totalTrips": 0,
+            "gallery": [],
+            "availability": [],
+            "__v": 0,
+            "createdAt": "2025-12-16T12:08:06.055Z",
+            "updatedAt": "2025-12-16T12:08:06.055Z"
+        },
+        {
+            "photo": {
+                "url": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6",
+                "publicId": "guides/youssef_nabil_main"
+            },
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    31.2167,
+                    29.8711
+                ]
+            },
+            "_id": "69414ba61b25092cdc55482d",
+            "user": {
+                "_id": "69414ba21b25092cdc5547f3",
+                "email": "seed-guide+youssef-nabil-1765886882468-13@example.com",
+                "name": "Youssef Nabil"
+            },
+            "provinces": [
+                {
+                    "_id": "6935efaa47a0b161dbdeee64",
+                    "slug": "matrouh",
+                    "name": "Matrouh",
+                    "id": "6935efaa47a0b161dbdeee64"
+                }
+            ],
+            "name": "Youssef Nabil",
+            "slug": "youssef-nabil-1765886882468-13",
+            "isVerified": true,
+            "isActive": true,
+            "canEnterArchaeologicalSites": true,
+            "isLicensed": true,
+            "languages": [
+                "Arabic",
+                "English",
+                "German",
+                "Chinese"
+            ],
+            "pricePerHour": 27,
+            "bio": "Saqqara and Memphis expert focusing on Old Kingdom pyramids and early dynastic history.",
+            "documents": [
+                {
+                    "url": "https://example.com/seed/id-document.jpg",
+                    "publicId": "seed/youssef-nabil-1765886882468-13/id-document",
+                    "type": "id_document",
+                    "status": "pending",
+                    "_id": "69414ba61b25092cdc55482e",
+                    "uploadedAt": "2025-12-16T12:08:06.045Z"
+                },
+                {
+                    "url": "https://example.com/seed/tourism-card.jpg",
+                    "publicId": "seed/youssef-nabil-1765886882468-13/tourism-card",
+                    "type": "tourism_card",
+                    "status": "pending",
+                    "_id": "69414ba61b25092cdc55482f",
+                    "uploadedAt": "2025-12-16T12:08:06.045Z"
+                }
+            ],
+            "rating": 0,
+            "ratingCount": 0,
+            "totalTrips": 0,
+            "gallery": [],
+            "availability": [],
+            "__v": 0,
+            "createdAt": "2025-12-16T12:08:06.055Z",
+            "updatedAt": "2025-12-16T12:08:06.055Z"
+        },
+        {
+            "photo": {
+                "url": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7",
+                "publicId": "guides/nour_eldin_main"
+            },
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    32.6421,
+                    25.6872
+                ]
+            },
+            "_id": "69414ba61b25092cdc554814",
+            "user": {
+                "_id": "69414b9f1b25092cdc5547df",
+                "email": "seed-guide+nour-el-din-1765886879504-3@example.com",
+                "name": "Nour El-Din"
+            },
+            "provinces": [
+                {
+                    "_id": "6935efaa47a0b161dbdeee64",
+                    "slug": "matrouh",
+                    "name": "Matrouh",
+                    "id": "6935efaa47a0b161dbdeee64"
+                },
+                {
+                    "_id": "6935efa247a0b161dbdeee4d",
+                    "slug": "giza",
+                    "name": "Giza",
+                    "id": "6935efa247a0b161dbdeee4d"
+                }
+            ],
+            "name": "Nour El-Din",
+            "slug": "nour-el-din-1765886879504-3",
+            "isVerified": true,
+            "isActive": true,
+            "canEnterArchaeologicalSites": true,
+            "isLicensed": true,
+            "languages": [
+                "Arabic",
+                "English",
+                "German",
+                "Russian"
+            ],
+            "pricePerHour": 28,
+            "bio": "Luxor expert focusing on Valley of the Kings and Karnak Temple with 15 years experience.",
+            "documents": [
+                {
+                    "url": "https://example.com/seed/id-document.jpg",
+                    "publicId": "seed/nour-el-din-1765886879504-3/id-document",
+                    "type": "id_document",
+                    "status": "pending",
+                    "_id": "69414ba61b25092cdc554815",
+                    "uploadedAt": "2025-12-16T12:08:06.041Z"
+                },
+                {
+                    "url": "https://example.com/seed/tourism-card.jpg",
+                    "publicId": "seed/nour-el-din-1765886879504-3/tourism-card",
+                    "type": "tourism_card",
+                    "status": "pending",
+                    "_id": "69414ba61b25092cdc554816",
+                    "uploadedAt": "2025-12-16T12:08:06.041Z"
+                }
+            ],
+            "rating": 0,
+            "ratingCount": 0,
+            "totalTrips": 0,
+            "gallery": [],
+            "availability": [],
+            "__v": 0,
+            "createdAt": "2025-12-16T12:08:06.055Z",
+            "updatedAt": "2025-12-16T12:08:06.055Z"
+        },
+        {
+            "photo": {
+                "url": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d",
+                "publicId": "guides/khaled_mostafa_main"
+            },
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    31.1342,
+                    29.9792
+                ]
+            },
+            "_id": "69414ba61b25092cdc554819",
+            "user": {
+                "_id": "69414ba01b25092cdc5547e3",
+                "email": "seed-guide+khaled-mostafa-1765886880094-5@example.com",
+                "name": "Khaled Mostafa"
+            },
+            "provinces": [
+                {
+                    "_id": "6935efa747a0b161dbdeee59",
+                    "slug": "beheira",
+                    "name": "Beheira",
+                    "id": "6935efa747a0b161dbdeee59"
+                },
+                {
+                    "_id": "6935efa847a0b161dbdeee5b",
+                    "slug": "gharbia",
+                    "name": "Gharbia",
+                    "id": "6935efa847a0b161dbdeee5b"
+                },
+                {
+                    "_id": "6935efa747a0b161dbdeee57",
+                    "slug": "suez",
+                    "name": "Suez",
+                    "id": "6935efa747a0b161dbdeee57"
+                }
+            ],
+            "name": "Khaled Mostafa",
+            "slug": "khaled-mostafa-1765886880094-5",
+            "isVerified": true,
+            "isActive": true,
+            "canEnterArchaeologicalSites": true,
+            "isLicensed": true,
+            "languages": [
+                "Arabic",
+                "English",
+                "Chinese"
+            ],
+            "pricePerHour": 30,
+            "bio": "Giza Pyramids specialist with deep knowledge of pyramid construction and ancient engineering.",
+            "documents": [
+                {
+                    "url": "https://example.com/seed/id-document.jpg",
+                    "publicId": "seed/khaled-mostafa-1765886880094-5/id-document",
+                    "type": "id_document",
+                    "status": "pending",
+                    "_id": "69414ba61b25092cdc55481a",
+                    "uploadedAt": "2025-12-16T12:08:06.042Z"
+                },
+                {
+                    "url": "https://example.com/seed/tourism-card.jpg",
+                    "publicId": "seed/khaled-mostafa-1765886880094-5/tourism-card",
+                    "type": "tourism_card",
+                    "status": "pending",
+                    "_id": "69414ba61b25092cdc55481b",
+                    "uploadedAt": "2025-12-16T12:08:06.042Z"
+                }
+            ],
+            "rating": 0,
+            "ratingCount": 0,
+            "totalTrips": 0,
+            "gallery": [],
+            "availability": [],
+            "__v": 0,
+            "createdAt": "2025-12-16T12:08:06.055Z",
+            "updatedAt": "2025-12-16T12:08:06.055Z"
+        },
+        {
+            "photo": {
+                "url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d",
+                "publicId": "guides/ahmed_hassan_main"
+            },
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    31.2357,
+                    30.0444
+                ]
+            },
+            "_id": "69414ba61b25092cdc55480b",
+            "user": {
+                "_id": "69414b9e1b25092cdc5547d8",
+                "email": "seed-guide+ahmed-hassan-1765886878590-0@example.com",
+                "name": "Ahmed Hassan"
+            },
+            "provinces": [
+                {
+                    "_id": "6935efa747a0b161dbdeee59",
+                    "slug": "beheira",
+                    "name": "Beheira",
+                    "id": "6935efa747a0b161dbdeee59"
+                }
+            ],
+            "name": "Ahmed Hassan",
+            "slug": "ahmed-hassan-1765886878590-0",
+            "isVerified": true,
+            "isActive": true,
+            "canEnterArchaeologicalSites": true,
+            "isLicensed": true,
+            "languages": [
+                "Arabic",
+                "English",
+                "French",
+                "German"
+            ],
+            "pricePerHour": 25,
+            "bio": "Expert Egyptologist specializing in Pharaonic history and ancient temples across Upper Egypt.",
+            "documents": [
+                {
+                    "url": "https://example.com/seed/id-document.jpg",
+                    "publicId": "seed/ahmed-hassan-1765886878590-0/id-document",
+                    "type": "id_document",
+                    "status": "pending",
+                    "_id": "69414ba61b25092cdc55480c",
+                    "uploadedAt": "2025-12-16T12:08:06.039Z"
+                },
+                {
+                    "url": "https://example.com/seed/tourism-card.jpg",
+                    "publicId": "seed/ahmed-hassan-1765886878590-0/tourism-card",
+                    "type": "tourism_card",
+                    "status": "pending",
+                    "_id": "69414ba61b25092cdc55480d",
+                    "uploadedAt": "2025-12-16T12:08:06.039Z"
+                }
+            ],
+            "rating": 0,
+            "ratingCount": 0,
+            "totalTrips": 0,
+            "gallery": [],
+            "availability": [],
+            "__v": 0,
+            "createdAt": "2025-12-16T12:08:06.054Z",
+            "updatedAt": "2025-12-16T12:08:06.054Z"
+        }
+    ],
+    "pagination": {
+        "page": 1,
+        "limit": 20
+    }
+}

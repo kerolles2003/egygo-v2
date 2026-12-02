@@ -1,0 +1,204 @@
+[
+  {
+    "name": "Fayoum Waterwheels",
+    "slug": "fayoum-waterwheels",
+    "type": "archaeological",
+    "description": "Over 200 ancient wooden waterwheels (saqiya) still in use, some over 200 years old. These iconic structures irrigate the fertile oasis farmland and create a picturesque landscape unique to Fayoum.",
+    "shortDescription": "Historic wooden waterwheels, over 200 still operating throughout the oasis.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Fayoum_Waterwheel.jpg/1280px-Fayoum_Waterwheel.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.8428, 29.3084]
+    },
+    "address": "Various locations, Fayoum City",
+    "ticketPrice": 0,
+    "openingHours": "Always visible from public areas",
+    "rating": 4.5,
+    "tags": ["historic", "irrigation", "traditional", "landmark"],
+    "sources": ["https://en.wikipedia.org/wiki/Fayoum"]
+  },
+  {
+    "name": "Wadi El Rayan Protected Area",
+    "slug": "wadi-el-rayan",
+    "type": "entertainment",
+    "description": "Natural reserve featuring two man-made lakes connected by Egypt's only waterfalls. Popular for sandboarding down huge desert dunes, wildlife watching, and swimming in the lakes.",
+    "shortDescription": "Desert oasis with waterfalls, lakes, and massive sand dunes for sandboarding.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Wadi_El_Rayan_Waterfalls.jpg/1280px-Wadi_El_Rayan_Waterfalls.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [29.2631, 29.2103]
+    },
+    "address": "42km SW of Fayoum City",
+    "ticketPrice": 20,
+    "openingHours": "6:00 AM - 5:00 PM daily",
+    "rating": 4.7,
+    "tags": ["nature", "waterfalls", "sandboarding", "desert", "lakes"],
+    "sources": ["https://en.wikipedia.org/wiki/Wadi_El_Rayan"]
+  },
+  {
+    "name": "Wadi El Hitan (Whale Valley)",
+    "slug": "wadi-el-hitan",
+    "type": "archaeological",
+    "description": "UNESCO World Heritage Site containing fossils of now-extinct whales and other marine animals, demonstrating evolution from land to sea mammals 40 million years ago. Desert museum and fossil trails.",
+    "shortDescription": "UNESCO site with 40-million-year-old whale fossils in the desert.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Wadi_Al-Hitan.jpg/1280px-Wadi_Al-Hitan.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [29.2675, 29.2594]
+    },
+    "address": "Wadi El Hitan, Fayoum",
+    "ticketPrice": 80,
+    "openingHours": "8:00 AM - 4:00 PM daily",
+    "rating": 4.6,
+    "tags": ["unesco", "fossils", "whales", "paleontology", "museum"],
+    "sources": ["https://en.wikipedia.org/wiki/Wadi_Al-Hitan"]
+  },
+  {
+    "name": "Lake Qarun",
+    "slug": "lake-qarun",
+    "type": "entertainment",
+    "description": "Ancient saltwater lake, remnant of the much larger ancient Lake Moeris. Popular for bird watching (winter migrations), fishing, and lakeside picnics. Several resorts line the northern shore.",
+    "shortDescription": "Historic saltwater lake popular for birdwatching and waterfront dining.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Lake_Qarun.jpg/1280px-Lake_Qarun.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.6511, 29.4286]
+    },
+    "address": "North of Fayoum City",
+    "ticketPrice": 0,
+    "openingHours": "24 hours (lakeside access)",
+    "rating": 4.3,
+    "tags": ["lake", "birdwatching", "nature", "fishing"],
+    "sources": ["https://en.wikipedia.org/wiki/Lake_Moeris"]
+  },
+  {
+    "name": "Tunis Village",
+    "slug": "tunis-village-fayoum",
+    "type": "entertainment",
+    "description": "Artist community and pottery village with stunning views over Lake Qarun. Features pottery workshops, art galleries, eco-lodges, and organic farms. Known for its creative atmosphere and sunset views.",
+    "shortDescription": "Artistic pottery village with galleries, workshops, and lake views.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Tunis_Village_Fayoum.jpg/1280px-Tunis_Village_Fayoum.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.6333, 29.4667]
+    },
+    "address": "Tunis Village, Fayoum",
+    "ticketPrice": 0,
+    "openingHours": "9:00 AM - 6:00 PM (most workshops)",
+    "rating": 4.5,
+    "tags": ["art", "pottery", "village", "crafts", "cultural"],
+    "sources": ["https://www.egypt.travel/en/things-to-do/tunis-village"]
+  },
+  {
+    "name": "Zad El Mosafer Eco-Lodge",
+    "slug": "zad-el-mosafer",
+    "type": "hotels",
+    "description": "Eco-friendly boutique hotel in Tunis Village with stunning Lake Qarun views. Features traditional architecture, organic restaurant, and peaceful atmosphere. Perfect for nature lovers and artists.",
+    "shortDescription": "Eco-lodge with lake views and organic dining in Tunis art village.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Zad_El_Mosafer.jpg/1280px-Zad_El_Mosafer.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.6350, 29.4680]
+    },
+    "address": "Tunis Village, Fayoum",
+    "ticketPrice": 0,
+    "openingHours": "24 hours",
+    "rating": 4.6,
+    "stars": 3,
+    "tags": ["eco-lodge", "boutique", "organic", "lake-view"],
+    "sources": ["https://www.zadelmosafer.com/"]
+  },
+  {
+    "name": "Pyramid of Amenemhat III (Hawara)",
+    "slug": "hawara-pyramid",
+    "type": "archaeological",
+    "description": "Middle Kingdom mud-brick pyramid and the ruins of the legendary Labyrinth complex described by Herodotus. While weathered, the site offers insight into Middle Kingdom burial practices.",
+    "shortDescription": "Middle Kingdom mud-brick pyramid with ruins of the legendary Labyrinth.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Hawara_Pyramid.jpg/1280px-Hawara_Pyramid.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.8969, 29.2750]
+    },
+    "address": "Hawara, Fayoum",
+    "ticketPrice": 40,
+    "openingHours": "8:00 AM - 5:00 PM daily",
+    "rating": 3.9,
+    "tags": ["pyramid", "ancient-egypt", "middle-kingdom", "labyrinth"],
+    "sources": ["https://en.wikipedia.org/wiki/Hawara"]
+  },
+  {
+    "name": "Qasr Qarun Temple",
+    "slug": "qasr-qarun",
+    "type": "archaeological",
+    "description": "Well-preserved Greco-Roman temple dedicated to the crocodile god Sobek, located on the western edge of Lake Qarun. Offers panoramic views of the lake and desert.",
+    "shortDescription": "Greco-Roman temple to Sobek with panoramic lake and desert views.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Qasr_Qarun_Temple.jpg/1280px-Qasr_Qarun_Temple.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.0431, 29.4433]
+    },
+    "address": "West end of Lake Qarun, Fayoum",
+    "ticketPrice": 40,
+    "openingHours": "8:00 AM - 5:00 PM daily",
+    "rating": 4.2,
+    "tags": ["temple", "greco-roman", "sobek", "lake-view"],
+    "sources": ["https://en.wikipedia.org/wiki/Qasr_Qarun"]
+  },
+  {
+    "name": "Fayoum Art Center",
+    "slug": "fayoum-art-center",
+    "type": "events",
+    "description": "Cultural hub hosting exhibitions, workshops, and events celebrating local art and pottery. Regular pottery classes and art exhibitions showcase both traditional and contemporary Fayoum artists.",
+    "shortDescription": "Cultural center with pottery workshops and art exhibitions.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Fayoum_Art.jpg/1280px-Fayoum_Art.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.8428, 29.3084]
+    },
+    "address": "Fayoum City Center",
+    "ticketPrice": 20,
+    "openingHours": "10:00 AM - 6:00 PM (closed Fridays)",
+    "rating": 4.1,
+    "tags": ["art", "pottery", "cultural", "workshops", "exhibitions"],
+    "sources": ["https://www.egypt.travel/en/destinations/fayoum"]
+  },
+  {
+    "name": "Fayoum Pottery Festival",
+    "slug": "fayoum-pottery-festival",
+    "type": "events",
+    "description": "Annual festival celebrating Fayoum's pottery heritage with demonstrations, competitions, and exhibitions. Local artisans showcase traditional and modern pottery techniques.",
+    "shortDescription": "Annual pottery festival with demonstrations and artisan competitions.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Fayoum_Pottery.jpg/1280px-Fayoum_Pottery.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.6333, 29.4667]
+    },
+    "address": "Tunis Village, Fayoum",
+    "ticketPrice": 30,
+    "openingHours": "Varies, typically March annually",
+    "rating": 4.3,
+    "tags": ["festival", "pottery", "crafts", "annual", "traditional"],
+    "eventDate": null,
+    "sources": ["https://www.fayoumpotteryfestival.org/"]
+  }
+]

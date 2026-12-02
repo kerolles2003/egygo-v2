@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Port Said National Museum",
+    "slug": "port-said-national-museum",
+    "type": "archaeological",
+    "description": "The Port Said National Museum, housed in a beautiful colonial-era building overlooking the Suez Canal, chronicles the city's unique history from its founding in 1859. The museum's collections span ancient artifacts from the region, Islamic art, and extensive displays about the Suez Canal's construction and nationalization. Special sections commemorate Port Said's resistance during the 1956 Tripartite Aggression, featuring photographs, documents, and personal items from this pivotal moment in Egyptian history.",
+    "shortDescription": "Historic museum showcasing Port Said's history, Suez Canal heritage, and the 1956 resistance in a colonial building.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Port_Said_Museum.jpg/1280px-Port_Said_Museum.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.3019, 31.2653]
+    },
+    "address": "Palestine Street, Port Said, Port Said Governorate",
+    "ticketPrice": 30,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "rating": 4.4,
+    "tags": ["museum", "history", "Suez Canal", "colonial architecture", "culture"],
+    "sources": ["https://en.wikipedia.org/wiki/Port_Said"]
+  },
+  {
+    "name": "Port Said Military Museum",
+    "slug": "port-said-military-museum",
+    "type": "archaeological",
+    "description": "This specialized museum commemorates Port Said's military history, particularly the heroic popular resistance during the 1956 Anglo-French-Israeli invasion. Exhibits include weapons, military equipment, photographs, and multimedia presentations documenting the city's battles and the brave civilians who fought alongside Egyptian forces. The museum serves as a powerful reminder of Port Said's sacrifice and the Egyptian people's determination to defend their sovereignty and the nationalized Suez Canal.",
+    "shortDescription": "Military museum honoring Port Said's resistance during 1956, featuring weapons, photographs, and historical exhibits.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Military_museum_display.jpg/1280px-Military_museum_display.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.2987, 31.2589]
+    },
+    "address": "23rd of July Street, Port Said, Port Said Governorate",
+    "ticketPrice": 25,
+    "openingHours": "9:00 AM - 4:00 PM",
+    "rating": 4.5,
+    "tags": ["military", "museum", "history", "1956", "resistance", "patriotic"],
+    "sources": ["https://en.wikipedia.org/wiki/Port_Said"]
+  },
+  {
+    "name": "Port Said Lighthouse and Waterfront",
+    "slug": "port-said-lighthouse",
+    "type": "entertainment",
+    "description": "The iconic Port Said Lighthouse, standing at the entrance of the Suez Canal, is one of the city's most recognizable landmarks. The waterfront promenade surrounding the lighthouse area offers spectacular views of ships entering and leaving the canal. Visitors can stroll along the Mediterranean coastline, enjoy sea breezes, watch massive cargo vessels pass by, and visit cafes and restaurants with panoramic water views. The area is especially beautiful at sunset when the lighthouse is illuminated.",
+    "shortDescription": "Historic lighthouse at the Suez Canal entrance with waterfront promenade offering ship-watching and Mediterranean views.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Port_Said_Lighthouse.jpg/1280px-Port_Said_Lighthouse.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.3156, 31.2734]
+    },
+    "address": "Mediterranean Corniche, Port Said, Port Said Governorate",
+    "ticketPrice": 0,
+    "openingHours": "Open 24 hours",
+    "rating": 4.7,
+    "tags": ["lighthouse", "waterfront", "Suez Canal", "Mediterranean", "scenic", "landmark"],
+    "sources": ["https://en.wikipedia.org/wiki/Port_Said"]
+  },
+  {
+    "name": "Port Said Beach and Corniche",
+    "slug": "port-said-beach-corniche",
+    "type": "entertainment",
+    "description": "Port Said's Mediterranean corniche stretches for several kilometers along pristine beaches, offering a perfect blend of natural beauty and urban amenities. The beach areas feature clean sand, designated swimming zones, and beach clubs with chairs and umbrellas. The adjacent corniche is lined with cafes, restaurants, and ice cream shops, creating a vibrant atmosphere. During summer evenings, the promenade fills with families enjoying the sea breeze, street food, and entertainment.",
+    "shortDescription": "Long Mediterranean beach and promenade with cafes, restaurants, and family-friendly swimming areas.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Mediterranean_beach_Egypt.jpg/1280px-Mediterranean_beach_Egypt.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.2912, 31.2812]
+    },
+    "address": "Mediterranean Corniche, Port Said, Port Said Governorate",
+    "ticketPrice": 0,
+    "openingHours": "Open 24 hours",
+    "rating": 4.4,
+    "tags": ["beach", "Mediterranean", "corniche", "swimming", "family", "restaurants"],
+    "sources": ["https://en.wikipedia.org/wiki/Port_Said"]
+  },
+  {
+    "name": "Helnan Port Said Hotel",
+    "slug": "helnan-port-said-hotel",
+    "type": "hotels",
+    "description": "The Helnan Port Said Hotel is a prestigious four-star property offering panoramic views of the Suez Canal and Mediterranean Sea. This landmark hotel features spacious rooms with balconies, multiple dining venues including a seafood restaurant, a rooftop pool, and comprehensive conference facilities. Its unique position allows guests to watch ships traverse the canal while enjoying modern amenities and excellent service. The hotel's central location provides easy access to the city's attractions and duty-free shopping zones.",
+    "shortDescription": "Four-star hotel with Suez Canal and Mediterranean views, rooftop pool, and multiple dining options.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Waterfront_hotel_building.jpg/1280px-Waterfront_hotel_building.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.3045, 31.2698]
+    },
+    "address": "Sultan Hussein Street, Port Said, Port Said Governorate",
+    "ticketPrice": 1100,
+    "openingHours": "24/7 Check-in",
+    "rating": 4.3,
+    "tags": ["hotel", "four-star", "Suez Canal view", "Mediterranean", "pool", "seafood"],
+    "sources": ["https://en.wikipedia.org/wiki/Port_Said"]
+  },
+  {
+    "name": "Holiday Inn Port Said",
+    "slug": "holiday-inn-port-said",
+    "type": "hotels",
+    "description": "Holiday Inn Port Said combines international hospitality standards with local charm, offering comfortable accommodations in the heart of the city. The hotel features modern rooms with contemporary amenities, an international restaurant, fitness facilities, and business services. Its proximity to the Suez Canal and shopping districts makes it convenient for both business travelers and tourists. The professional staff and reliable service make it a popular choice for international visitors to Port Said.",
+    "shortDescription": "International-standard hotel with modern amenities, central location, and business facilities in Port Said.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Modern_business_hotel.jpg/1280px-Modern_business_hotel.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.2978, 31.2634]
+    },
+    "address": "Corniche Street, Port Said, Port Said Governorate",
+    "ticketPrice": 850,
+    "openingHours": "24/7 Check-in",
+    "rating": 4.1,
+    "tags": ["hotel", "international", "business", "modern", "central"],
+    "sources": ["https://en.wikipedia.org/wiki/Port_Said"]
+  },
+  {
+    "name": "Port Said National Day Celebration",
+    "slug": "port-said-national-day",
+    "type": "events",
+    "description": "Celebrated on December 23rd, Port Said National Day commemorates the city's evacuation of British forces in 1956 following the Tripartite Aggression. The day features patriotic celebrations including military parades, naval displays in the canal, wreath-laying ceremonies at martyrs' monuments, and cultural performances. The entire city participates with flags decorating buildings, concerts in public squares, and special exhibitions highlighting Port Said's history of resistance. It's a profound expression of local pride and national significance.",
+    "shortDescription": "Annual December 23 celebration with parades, naval displays, and cultural events commemorating Port Said's 1956 liberation.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Military_parade_Egypt.jpg/1280px-Military_parade_Egypt.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.3001, 31.2667]
+    },
+    "address": "23rd of July Street, Port Said, Port Said Governorate",
+    "ticketPrice": 0,
+    "openingHours": "December 23 annually, all day",
+    "rating": 4.8,
+    "tags": ["national day", "celebration", "parade", "patriotic", "historical", "annual"],
+    "sources": ["https://en.wikipedia.org/wiki/Port_Said"]
+  },
+  {
+    "name": "Port Said International Folklore Festival",
+    "slug": "port-said-folklore-festival",
+    "type": "events",
+    "description": "This renowned international festival brings together folklore troupes from around the world to celebrate traditional music, dance, and cultural heritage. Over several days, performers from various countries present their national dances in colorful costumes, accompanied by traditional music. The streets of Port Said transform into a global stage with parades, street performances, and cultural exchanges. The festival promotes international understanding and showcases Egypt's commitment to preserving and celebrating diverse cultural traditions.",
+    "shortDescription": "International festival featuring folklore troupes from worldwide presenting traditional dances, music, and cultural performances.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Folklore_dance_performance.jpg/1280px-Folklore_dance_performance.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.2989, 31.2701]
+    },
+    "address": "Port Said Cultural Center, Port Said Governorate",
+    "ticketPrice": 50,
+    "openingHours": "August annually, 6:00 PM - 11:00 PM",
+    "rating": 4.6,
+    "tags": ["festival", "international", "folklore", "dance", "music", "cultural", "annual"],
+    "sources": ["https://en.wikipedia.org/wiki/Port_Said"]
+  }
+]

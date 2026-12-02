@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Damietta National Museum",
+    "slug": "damietta-national-museum",
+    "type": "archaeological",
+    "description": "The Damietta National Museum preserves the rich heritage of this historic port city at the mouth of the eastern Nile branch. Collections include Pharaonic artifacts from nearby Delta sites, Greco-Roman objects reflecting the city's ancient trading connections, Islamic-era ceramics and textiles, and exhibits documenting Damietta's resistance to Crusader invasions. Special sections showcase the city's famous furniture industry and traditional crafts. The museum occupies a beautiful early 20th-century building that once served as a school, adding architectural interest to the historical displays.",
+    "shortDescription": "Museum in historic building featuring Delta archaeology, Islamic heritage, and Damietta's furniture craft traditions.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Damietta_Museum.jpg/1280px-Damietta_Museum.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.8133, 31.4175]
+    },
+    "address": "El Thawra Street, Damietta, Damietta Governorate",
+    "ticketPrice": 25,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "rating": 4.2,
+    "tags": ["museum", "archaeology", "Islamic heritage", "crafts", "port history"],
+    "sources": ["https://en.wikipedia.org/wiki/Damietta"]
+  },
+  {
+    "name": "Amr Ibn Al-Aas Mosque",
+    "slug": "amr-ibn-al-aas-mosque-damietta",
+    "type": "archaeological",
+    "description": "This historic mosque in Damietta dates back to the early Islamic period and represents one of the city's oldest Islamic monuments. The mosque has been rebuilt and renovated several times throughout its history, with the current structure showcasing beautiful Ottoman and Mamluk architectural influences. Features include ornate minbar (pulpit), mihrab (prayer niche) with intricate tile work, decorated columns, and traditional Islamic geometric patterns. The mosque serves as both an active place of worship and a testament to Damietta's Islamic architectural heritage.",
+    "shortDescription": "Historic early Islamic mosque with Ottoman and Mamluk architectural features and beautiful decorative elements.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Historic_Egyptian_mosque.jpg/1280px-Historic_Egyptian_mosque.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.8167, 31.4156]
+    },
+    "address": "El Maamel Street, Damietta, Damietta Governorate",
+    "ticketPrice": 0,
+    "openingHours": "Open daily, prayer times vary",
+    "rating": 4.5,
+    "tags": ["mosque", "Islamic architecture", "historic", "Ottoman", "religious"],
+    "sources": ["https://en.wikipedia.org/wiki/Damietta"]
+  },
+  {
+    "name": "Damietta Corniche and Beach",
+    "slug": "damietta-corniche-beach",
+    "type": "entertainment",
+    "description": "Damietta's Mediterranean corniche offers a vibrant waterfront experience combining beach activities with urban amenities. The long promenade features walking and cycling paths, landscaped gardens, and numerous cafes and restaurants serving fresh seafood and local specialties. The beach areas include public swimming zones and private beach clubs with facilities. Visitors enjoy watching fishing boats and cargo ships entering the Nile mouth while strolling the corniche. Evening hours bring a festive atmosphere with families enjoying sea breezes, street food vendors, and entertainment. It's the city's premier recreational destination.",
+    "shortDescription": "Mediterranean waterfront promenade with beaches, cafes, gardens, and views of ships entering the Nile.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Mediterranean_corniche_Egypt.jpg/1280px-Mediterranean_corniche_Egypt.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.8234, 31.4312]
+    },
+    "address": "Mediterranean Corniche, Damietta, Damietta Governorate",
+    "ticketPrice": 0,
+    "openingHours": "Open 24 hours",
+    "rating": 4.6,
+    "tags": ["corniche", "beach", "Mediterranean", "waterfront", "restaurants", "recreation"],
+    "sources": ["https://en.wikipedia.org/wiki/Damietta"]
+  },
+  {
+    "name": "Ras El Bar Resort Area",
+    "slug": "ras-el-bar-resort",
+    "type": "entertainment",
+    "description": "Ras El Bar is a unique resort town located on a narrow peninsula between the Nile and Mediterranean Sea, offering visitors the rare experience of both river and sea in one location. The town features beaches on both sides, charming walkable streets without cars (accessible only by tuk-tuks and horse carriages), numerous hotels and vacation rentals, and abundant seafood restaurants. The distinctive geography creates beautiful sunrises over the Mediterranean and sunsets over the Nile. Summer brings thousands of Egyptian tourists seeking this special seaside retreat with old-fashioned charm.",
+    "shortDescription": "Unique peninsula resort between Nile and Mediterranean offering dual waterfront, car-free streets, and beach activities.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Ras_El_Bar.jpg/1280px-Ras_El_Bar.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.8014, 31.5103]
+    },
+    "address": "Ras El Bar, Damietta Governorate",
+    "ticketPrice": 0,
+    "openingHours": "Open 24 hours",
+    "rating": 4.7,
+    "tags": ["resort", "beach", "Nile", "Mediterranean", "summer destination", "unique"],
+    "sources": ["https://en.wikipedia.org/wiki/Ras_El_Bar"]
+  },
+  {
+    "name": "Damietta Furniture Market and Showrooms",
+    "slug": "damietta-furniture-market",
+    "type": "entertainment",
+    "description": "Damietta is Egypt's furniture manufacturing capital, and its extensive furniture markets and showrooms offer a fascinating shopping and browsing experience. Hundreds of workshops and showrooms display handcrafted and factory-produced furniture ranging from traditional Egyptian styles to modern contemporary designs. Visitors can watch artisans at work, commission custom pieces, or purchase ready-made items at competitive prices. The furniture district showcases Damietta's reputation for quality woodworking, intricate inlay work, and upholstery. Even non-buyers enjoy exploring the diverse designs and observing the craftsmanship that has made Damietta furniture famous throughout Egypt and abroad.",
+    "shortDescription": "Egypt's furniture capital featuring extensive showrooms, workshops, and markets with traditional and modern designs.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Furniture_workshop_showroom.jpg/1280px-Furniture_workshop_showroom.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.8178, 31.4089]
+    },
+    "address": "Furniture District, Damietta, Damietta Governorate",
+    "ticketPrice": 0,
+    "openingHours": "9:00 AM - 9:00 PM (varies by shop)",
+    "rating": 4.4,
+    "tags": ["furniture", "shopping", "crafts", "woodworking", "market", "manufacturing"],
+    "sources": ["https://en.wikipedia.org/wiki/Damietta"]
+  },
+  {
+    "name": "Lamar Resort Ras El Bar",
+    "slug": "lamar-resort-ras-el-bar",
+    "type": "hotels",
+    "description": "Lamar Resort is a popular beachfront hotel in Ras El Bar offering comfortable accommodations with direct Mediterranean access. The three-star property features rooms with sea views, a private beach section, swimming pool, and restaurants specializing in fresh seafood and Egyptian cuisine. The resort's location in the car-free zone of Ras El Bar provides a peaceful atmosphere, while proximity to the town center ensures easy access to shops and entertainment. Family-friendly amenities include children's activities and beach games. It's ideal for summer vacations and weekend getaways.",
+    "shortDescription": "Beachfront resort in Ras El Bar with sea-view rooms, private beach, pool, and seafood restaurants.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Beachfront_resort_hotel.jpg/1280px-Beachfront_resort_hotel.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.7989, 31.5089]
+    },
+    "address": "Beach Road, Ras El Bar, Damietta Governorate",
+    "ticketPrice": 700,
+    "openingHours": "24/7 Check-in",
+    "rating": 4.1,
+    "tags": ["resort", "beach", "Mediterranean", "seafood", "family", "summer"],
+    "sources": ["https://en.wikipedia.org/wiki/Ras_El_Bar"]
+  },
+  {
+    "name": "Damietta Palace Hotel",
+    "slug": "damietta-palace-hotel",
+    "type": "hotels",
+    "description": "Damietta Palace Hotel is a well-established three-star property in the heart of Damietta city, serving business travelers and tourists with reliable accommodations. The hotel offers clean, comfortable rooms with modern amenities including air conditioning, Wi-Fi, and satellite TV. A restaurant serves Egyptian and international cuisine, while a lobby cafe provides space for informal meetings. The hotel's central location near the furniture markets, commercial district, and corniche makes it convenient for various purposes. Professional service and competitive rates have made it a dependable choice for visitors to Egypt's furniture capital.",
+    "shortDescription": "Central three-star hotel in Damietta with comfortable rooms near furniture markets and waterfront.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/City_center_business_hotel.jpg/1280px-City_center_business_hotel.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.8145, 31.4189]
+    },
+    "address": "Sa'ad Zaghloul Street, Damietta, Damietta Governorate",
+    "ticketPrice": 420,
+    "openingHours": "24/7 Check-in",
+    "rating": 3.7,
+    "tags": ["hotel", "three-star", "business", "central", "furniture district"],
+    "sources": ["https://en.wikipedia.org/wiki/Damietta"]
+  },
+  {
+    "name": "Damietta International Furniture Fair",
+    "slug": "damietta-furniture-fair",
+    "type": "events",
+    "description": "The Damietta International Furniture Fair is the premier event showcasing Egypt's furniture industry, attracting manufacturers, designers, buyers, and industry professionals from across the Middle East and beyond. The week-long exhibition features hundreds of exhibitors displaying furniture ranging from classic Egyptian styles to cutting-edge contemporary designs. New collections debut, trends are set, and business deals worth millions are negotiated. The fair includes seminars on design innovation, manufacturing technologies, and market developments. It reinforces Damietta's position as Egypt's furniture capital and promotes Egyptian furniture exports internationally.",
+    "shortDescription": "Major international furniture exhibition featuring hundreds of manufacturers, new designs, and industry networking.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Furniture_trade_fair.jpg/1280px-Furniture_trade_fair.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.8201, 31.4123]
+    },
+    "address": "Damietta Exhibition Center, Damietta Governorate",
+    "ticketPrice": 50,
+    "openingHours": "January annually, 10:00 AM - 8:00 PM",
+    "rating": 4.5,
+    "tags": ["fair", "furniture", "international", "trade show", "industry", "annual"],
+    "sources": ["https://en.wikipedia.org/wiki/Damietta"]
+  },
+  {
+    "name": "Ras El Bar Summer Festival",
+    "slug": "ras-el-bar-summer-festival",
+    "type": "events",
+    "description": "The Ras El Bar Summer Festival celebrates the resort town's peak season with cultural performances, beach activities, and family entertainment throughout July and August. Events include sand sculpture competitions, beach volleyball tournaments, traditional music concerts, and nightly entertainment programs. Local restaurants participate in seafood cooking competitions, while craft vendors display their wares along the waterfront. Children's programs include puppet shows, magic performances, and sandcastle building contests. The festival enhances the summer holiday atmosphere and provides additional entertainment for the thousands of vacationers visiting this unique Nile-Mediterranean peninsula.",
+    "shortDescription": "Summer-long festival with beach activities, cultural performances, competitions, and family entertainment programs.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Beach_festival_activities.jpg/1280px-Beach_festival_activities.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.8001, 31.5095]
+    },
+    "address": "Ras El Bar Beach, Damietta Governorate",
+    "ticketPrice": 20,
+    "openingHours": "July-August annually, 4:00 PM - 11:00 PM",
+    "rating": 4.4,
+    "tags": ["festival", "summer", "beach", "family", "entertainment", "seasonal"],
+    "sources": ["https://en.wikipedia.org/wiki/Ras_El_Bar"]
+  }
+]

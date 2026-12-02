@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Tanta Museum",
+    "slug": "tanta-museum",
+    "type": "archaeological",
+    "description": "The Tanta Museum, housed in a beautifully restored historic building, presents the archaeological and cultural heritage of the Gharbia Governorate. The collection includes Pharaonic artifacts from nearby Delta sites, Greco-Roman statuary and pottery, Coptic textiles and religious objects, and Islamic-era manuscripts and ceramics. Special exhibits document Tanta's development as a major Delta city and its religious significance as home to the Ahmed El-Badawi Mosque. The museum also features displays on traditional Delta industries including cotton production and textile weaving.",
+    "shortDescription": "Regional museum showcasing Delta archaeology, Islamic heritage, and traditional industries in a historic building.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Historic_museum_building.jpg/1280px-Historic_museum_building.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.9856, 31.0028]
+    },
+    "address": "El Bahr Street, Tanta, Gharbia Governorate",
+    "ticketPrice": 20,
+    "openingHours": "9:00 AM - 4:00 PM",
+    "rating": 4.1,
+    "tags": ["museum", "archaeology", "Islamic heritage", "Delta culture", "textiles"],
+    "sources": ["https://en.wikipedia.org/wiki/Tanta"]
+  },
+  {
+    "name": "Ahmed El-Badawi Mosque",
+    "slug": "ahmed-el-badawi-mosque",
+    "type": "archaeological",
+    "description": "The Ahmed El-Badawi Mosque is one of Egypt's most important Islamic shrines, built around the tomb of Sufi saint Ahmed El-Badawi who died in 1276 CE. The magnificent mosque features beautiful Islamic architecture with ornate minarets, carved domes, and intricate interior decoration including marble, woodwork, and chandeliers. Millions of Muslims visit annually, especially during the moulid (birth celebration) festival. The mosque complex includes prayer halls, courtyards, and a religious school. It stands as a masterpiece of Islamic architecture and a center of Sufi spirituality in Egypt.",
+    "shortDescription": "Major Islamic shrine and architectural masterpiece housing the tomb of Sufi saint Ahmed El-Badawi.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Ahmed_El_Badawi_Mosque.jpg/1280px-Ahmed_El_Badawi_Mosque.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.9889, 31.0012]
+    },
+    "address": "El Badawy Square, Tanta, Gharbia Governorate",
+    "ticketPrice": 0,
+    "openingHours": "Open daily, prayer times vary",
+    "rating": 4.8,
+    "tags": ["mosque", "Islamic architecture", "Sufi shrine", "pilgrimage", "historic"],
+    "sources": ["https://en.wikipedia.org/wiki/Sayyid_Ahmad_al-Badawi"]
+  },
+  {
+    "name": "Tanta University Botanical Gardens",
+    "slug": "tanta-university-botanical-gardens",
+    "type": "entertainment",
+    "description": "The Tanta University Botanical Gardens serve both educational and recreational purposes, featuring diverse plant collections from Egyptian and Mediterranean ecosystems. Walking paths wind through sections dedicated to medicinal plants, desert flora, ornamental species, and agricultural crops. The gardens include a small arboretum, greenhouse displays, and labeled specimens used for botanical research and teaching. Students and visitors enjoy the peaceful environment for study, photography, or relaxation. The gardens host occasional workshops on gardening, plant identification, and environmental conservation.",
+    "shortDescription": "University botanical gardens with diverse plant collections, walking paths, and educational displays for study and recreation.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Botanical_garden_paths.jpg/1280px-Botanical_garden_paths.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.9923, 31.0145]
+    },
+    "address": "Tanta University Campus, Tanta, Gharbia Governorate",
+    "ticketPrice": 10,
+    "openingHours": "8:00 AM - 5:00 PM",
+    "rating": 4.2,
+    "tags": ["botanical garden", "university", "education", "plants", "nature", "recreation"],
+    "sources": ["https://en.wikipedia.org/wiki/Tanta_University"]
+  },
+  {
+    "name": "Sanabel Mall Tanta",
+    "slug": "sanabel-mall-tanta",
+    "type": "entertainment",
+    "description": "Sanabel Mall is Tanta's premier shopping and entertainment destination, offering a modern retail experience with local and international brands, a multiplex cinema, and extensive dining options. The mall's food court features Egyptian, American, and Asian cuisine, while standalone restaurants provide sit-down dining experiences. Entertainment facilities include a gaming arcade, children's play area, and occasional live events in the central atrium. The comfortable, air-conditioned environment and ample parking make it popular for shopping, dining, and socializing, especially during hot summer months and holiday seasons.",
+    "shortDescription": "Modern shopping mall with retail stores, cinema, diverse dining, gaming arcade, and family entertainment.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Modern_shopping_mall.jpg/1280px-Modern_shopping_mall.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.9912, 30.9989]
+    },
+    "address": "El Mahalla Road, Tanta, Gharbia Governorate",
+    "ticketPrice": 0,
+    "openingHours": "10:00 AM - 12:00 AM",
+    "rating": 4.3,
+    "tags": ["mall", "shopping", "cinema", "dining", "entertainment", "family"],
+    "sources": ["https://en.wikipedia.org/wiki/Tanta"]
+  },
+  {
+    "name": "Arafa Hotel Tanta",
+    "slug": "arafa-hotel-tanta",
+    "type": "hotels",
+    "description": "Arafa Hotel is a well-established four-star property in central Tanta, offering upscale accommodations with traditional Egyptian hospitality. The hotel features spacious rooms with modern amenities, multiple dining venues including an Egyptian restaurant and international buffet, a rooftop terrace with city views, and comprehensive conference facilities. Its location near the Ahmed El-Badawi Mosque makes it convenient for religious visitors, while business facilities cater to corporate travelers. The professional service and central location have made it a landmark establishment in Gharbia's capital.",
+    "shortDescription": "Four-star hotel near Ahmed El-Badawi Mosque with upscale rooms, multiple restaurants, and conference facilities.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Four_star_city_hotel.jpg/1280px-Four_star_city_hotel.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.9901, 31.0034]
+    },
+    "address": "El Bahr Street, Tanta, Gharbia Governorate",
+    "ticketPrice": 750,
+    "openingHours": "24/7 Check-in",
+    "rating": 4.2,
+    "tags": ["hotel", "four-star", "central", "business", "conference"],
+    "sources": ["https://en.wikipedia.org/wiki/Tanta"]
+  },
+  {
+    "name": "Green House Hotel Tanta",
+    "slug": "green-house-hotel-tanta",
+    "type": "hotels",
+    "description": "Green House Hotel offers budget-friendly three-star accommodations suitable for short stays and value-conscious travelers. The hotel provides clean, comfortable rooms with essential amenities including air conditioning, private bathrooms, and satellite TV. A small restaurant serves Egyptian breakfast and simple meals throughout the day. The friendly staff can assist with local transportation and sightseeing arrangements. Its location in a residential area provides a quieter environment while remaining accessible to Tanta's main attractions and commercial districts.",
+    "shortDescription": "Budget-friendly three-star hotel with comfortable rooms, restaurant, and convenient location for value travelers.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Budget_hotel_building.jpg/1280px-Budget_hotel_building.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.9834, 31.0089]
+    },
+    "address": "Hassan Radwan Street, Tanta, Gharbia Governorate",
+    "ticketPrice": 350,
+    "openingHours": "24/7 Check-in",
+    "rating": 3.6,
+    "tags": ["hotel", "three-star", "budget", "clean", "residential"],
+    "sources": ["https://en.wikipedia.org/wiki/Tanta"]
+  },
+  {
+    "name": "Moulid of Ahmed El-Badawi",
+    "slug": "moulid-ahmed-el-badawi",
+    "type": "events",
+    "description": "The Moulid of Ahmed El-Badawi is Egypt's largest religious festival, attracting millions of participants annually to Tanta. The week-long celebration honors the Sufi saint with nightly Sufi dhikr ceremonies, Quranic recitations, religious lectures, and spiritual gatherings. The streets transform into a massive fair with food vendors, carnival rides, traditional sweets, and market stalls. Sufi orders from across Egypt perform their distinctive spiritual practices. The grand finale features a massive procession through Tanta's streets. It's a profound expression of Egyptian Islamic culture and popular piety.",
+    "shortDescription": "Egypt's largest religious festival celebrating Sufi saint with spiritual ceremonies, processions, and week-long festivities.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Sufi_festival_gathering.jpg/1280px-Sufi_festival_gathering.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.9889, 31.0015]
+    },
+    "address": "El Badawy Square, Tanta, Gharbia Governorate",
+    "ticketPrice": 0,
+    "openingHours": "October annually (dates vary by Islamic calendar), all day",
+    "rating": 4.9,
+    "tags": ["religious festival", "Sufi", "moulid", "pilgrimage", "cultural", "annual"],
+    "sources": ["https://en.wikipedia.org/wiki/Mawlid"]
+  },
+  {
+    "name": "Gharbia Cotton Festival",
+    "slug": "gharbia-cotton-festival",
+    "type": "events",
+    "description": "The Gharbia Cotton Festival celebrates the governorate's historical importance as a major cotton-producing region and the Egyptian textile industry. The annual event showcases high-quality Egyptian cotton products, from raw cotton to finished textiles and garments. Manufacturers and designers display their wares, while demonstrations show traditional and modern textile production techniques. Fashion shows feature clothing made from Egyptian cotton, and lectures discuss cotton farming innovations and market trends. The festival promotes Egyptian cotton's reputation globally while supporting local textile industries and workers.",
+    "shortDescription": "Annual festival celebrating Egyptian cotton industry with product displays, fashion shows, and textile demonstrations.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Cotton_textile_display.jpg/1280px-Cotton_textile_display.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.9867, 31.0067]
+    },
+    "address": "Tanta Exhibition Center, Gharbia Governorate",
+    "ticketPrice": 20,
+    "openingHours": "November annually, 10:00 AM - 8:00 PM",
+    "rating": 4.2,
+    "tags": ["festival", "cotton", "textiles", "fashion", "agriculture", "annual"],
+    "sources": ["https://en.wikipedia.org/wiki/Gharbia_Governorate"]
+  }
+]

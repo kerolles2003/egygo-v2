@@ -1,0 +1,142 @@
+[
+  {
+    "name": "Mansoura National Museum",
+    "slug": "mansoura-national-museum",
+    "type": "archaeological",
+    "description": "The Mansoura National Museum showcases the rich history of the Dakahlia Governorate and the Nile Delta region. Housed in a beautifully restored Ottoman-era palace, the museum features artifacts from Pharaonic, Greco-Roman, Coptic, and Islamic periods. Visitors can explore collections of ancient pottery, jewelry, statues, and manuscripts that tell the story of this fertile agricultural region's contribution to Egyptian civilization.",
+    "shortDescription": "Historic museum in an Ottoman palace displaying artifacts from the Nile Delta's rich cultural heritage across multiple eras.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Mansoura_Museum.jpg/1280px-Mansoura_Museum.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.3786, 31.0364]
+    },
+    "address": "Port Said Street, Mansoura, Dakahlia Governorate",
+    "ticketPrice": 30,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "rating": 4.3,
+    "tags": ["museum", "history", "archaeology", "culture", "Ottoman architecture"],
+    "sources": ["https://en.wikipedia.org/wiki/Mansoura,_Egypt"]
+  },
+  {
+    "name": "Shinnawi Mosque",
+    "slug": "shinnawi-mosque",
+    "type": "archaeological",
+    "description": "The Shinnawi Mosque is one of Mansoura's most prominent Islamic landmarks, featuring stunning Ottoman architecture with intricate woodwork and beautiful calligraphy. Built in the 19th century, the mosque serves as both a place of worship and a testament to the city's Islamic heritage. Its distinctive minarets and spacious courtyard make it a peaceful retreat in the heart of the bustling city.",
+    "shortDescription": "Beautiful 19th-century Ottoman mosque known for its intricate woodwork and architectural elegance in central Mansoura.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Mosque_in_Egypt.jpg/1280px-Mosque_in_Egypt.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.3801, 31.0421]
+    },
+    "address": "El Galaa Street, Mansoura, Dakahlia Governorate",
+    "ticketPrice": 0,
+    "openingHours": "Open daily, prayer times vary",
+    "rating": 4.6,
+    "tags": ["mosque", "Islamic architecture", "Ottoman", "religious site", "heritage"],
+    "sources": ["https://en.wikipedia.org/wiki/Mansoura,_Egypt"]
+  },
+  {
+    "name": "Mansoura Green Park",
+    "slug": "mansoura-green-park",
+    "type": "entertainment",
+    "description": "Mansoura Green Park is the city's premier recreational destination, offering lush gardens, walking paths, and family-friendly attractions along the Nile. The park features playgrounds for children, sports facilities, and scenic picnic areas with views of the river. Evening hours are particularly popular when the park comes alive with food vendors, cultural performances, and locals enjoying the cooler temperatures.",
+    "shortDescription": "Large riverside park with gardens, playgrounds, and entertainment facilities popular with families and visitors.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Public_park_by_the_Nile.jpg/1280px-Public_park_by_the_Nile.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.3722, 31.0515]
+    },
+    "address": "Corniche El Nile, Mansoura, Dakahlia Governorate",
+    "ticketPrice": 10,
+    "openingHours": "7:00 AM - 11:00 PM",
+    "rating": 4.4,
+    "tags": ["park", "recreation", "family", "Nile", "outdoor"],
+    "sources": ["https://en.wikipedia.org/wiki/Mansoura,_Egypt"]
+  },
+  {
+    "name": "Nile Corniche Promenade",
+    "slug": "nile-corniche-promenade",
+    "type": "entertainment",
+    "description": "The Nile Corniche in Mansoura is a vibrant waterfront promenade stretching along the eastern branch of the Nile River. This popular gathering spot offers stunning river views, cafes, restaurants, and boat rides. The corniche is especially beautiful at sunset when residents and tourists stroll along the pedestrian walkways, enjoying the breeze and watching traditional feluccas sail by.",
+    "shortDescription": "Scenic waterfront promenade along the Nile featuring cafes, restaurants, and beautiful river views.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Nile_Corniche.jpg/1280px-Nile_Corniche.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.3695, 31.0489]
+    },
+    "address": "Nile Corniche, Mansoura, Dakahlia Governorate",
+    "ticketPrice": 0,
+    "openingHours": "Open 24 hours",
+    "rating": 4.5,
+    "tags": ["waterfront", "promenade", "Nile", "cafes", "scenic views"],
+    "sources": ["https://en.wikipedia.org/wiki/Mansoura,_Egypt"]
+  },
+  {
+    "name": "Cleopatra Hotel Mansoura",
+    "slug": "cleopatra-hotel-mansoura",
+    "type": "hotels",
+    "description": "The Cleopatra Hotel is a modern four-star establishment in the heart of Mansoura, offering comfortable accommodations and excellent service. The hotel features well-appointed rooms with modern amenities, an on-site restaurant serving Egyptian and international cuisine, and conference facilities for business travelers. Its central location makes it an ideal base for exploring the city's attractions and the surrounding Dakahlia region.",
+    "shortDescription": "Modern four-star hotel in central Mansoura with comfortable rooms and excellent dining facilities.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Modern_hotel_building.jpg/1280px-Modern_hotel_building.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.3825, 31.0391]
+    },
+    "address": "El Gomhoreya Street, Mansoura, Dakahlia Governorate",
+    "ticketPrice": 800,
+    "openingHours": "24/7 Check-in",
+    "rating": 4.2,
+    "tags": ["hotel", "accommodation", "business", "restaurant", "four-star"],
+    "sources": ["https://en.wikipedia.org/wiki/Mansoura,_Egypt"]
+  },
+  {
+    "name": "Mansoura University Cultural Festival",
+    "slug": "mansoura-university-cultural-festival",
+    "type": "events",
+    "description": "The annual Mansoura University Cultural Festival is one of the largest student-organized events in the Delta region, celebrating arts, culture, and academic excellence. The week-long festival features theatrical performances, art exhibitions, musical concerts, poetry readings, and cultural competitions. Students from across Egypt participate in this vibrant celebration that showcases the creativity and talent of Egyptian youth while promoting cultural exchange.",
+    "shortDescription": "Annual week-long university festival featuring arts, music, theater, and cultural competitions from students across Egypt.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/University_cultural_event.jpg/1280px-University_cultural_event.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.3541, 31.0420]
+    },
+    "address": "Mansoura University, Gomhoria Street, Mansoura, Dakahlia Governorate",
+    "ticketPrice": 20,
+    "openingHours": "March annually, 10:00 AM - 10:00 PM",
+    "rating": 4.7,
+    "tags": ["festival", "culture", "university", "arts", "music", "annual event"],
+    "sources": ["https://en.wikipedia.org/wiki/Mansoura_University"]
+  },
+  {
+    "name": "Dakahlia Agricultural Exhibition",
+    "slug": "dakahlia-agricultural-exhibition",
+    "type": "events",
+    "description": "The Dakahlia Agricultural Exhibition is an annual showcase of the governorate's agricultural prowess and innovation in farming techniques. As one of Egypt's most fertile regions, Dakahlia's farmers and agricultural companies display their products, modern farming equipment, and sustainable agriculture practices. The event includes demonstrations, workshops on organic farming, and a marketplace where visitors can purchase fresh local produce and traditional agricultural products.",
+    "shortDescription": "Annual agricultural fair showcasing the Delta region's farming innovations, products, and sustainable practices.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Agricultural_exhibition.jpg/1280px-Agricultural_exhibition.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.3912, 31.0278]
+    },
+    "address": "Mansoura Exhibition Grounds, Mansoura, Dakahlia Governorate",
+    "ticketPrice": 15,
+    "openingHours": "October annually, 9:00 AM - 7:00 PM",
+    "rating": 4.3,
+    "tags": ["exhibition", "agriculture", "farming", "marketplace", "annual event"],
+    "sources": ["https://en.wikipedia.org/wiki/Dakahlia_Governorate"]
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Rashid National Museum",
+    "slug": "rashid-national-museum",
+    "type": "archaeological",
+    "description": "The Rashid (Rosetta) National Museum, located in the historic Ottoman house of Amasyali, showcases the rich history of this coastal city famous for the Rosetta Stone discovery. The museum displays Islamic art, Ottoman-era artifacts, traditional costumes, and exhibits about daily life in historic Rashid. The building itself is an architectural treasure with beautiful mashrabiya woodwork, decorated ceilings, and traditional courtyards. Special sections document the city's role in resisting British invasion in 1807 and its importance as a Mediterranean trade port.",
+    "shortDescription": "Museum in an Ottoman mansion featuring Islamic art, local history, and exhibits about the famous Rosetta Stone.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Rosetta_Ottoman_house.jpg/1280px-Rosetta_Ottoman_house.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.4167, 31.4000]
+    },
+    "address": "Port Said Street, Rashid, Beheira Governorate",
+    "ticketPrice": 30,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "rating": 4.4,
+    "tags": ["museum", "Ottoman", "Islamic art", "Rosetta Stone", "historic house"],
+    "sources": ["https://en.wikipedia.org/wiki/Rosetta,_Egypt"]
+  },
+  {
+    "name": "Wadi El-Natrun Monasteries",
+    "slug": "wadi-el-natrun-monasteries",
+    "type": "archaeological",
+    "description": "Wadi El-Natrun is a depression in the desert housing four ancient Coptic Christian monasteries that have been centers of spiritual life since the 4th century AD. These monasteries - Deir Anba Bishoy, Deir Al-Suryan, Deir Anba Baramos, and Deir Abu Maqar - feature remarkable architecture, ancient churches with beautiful frescoes and icons, libraries containing priceless manuscripts, and peaceful gardens. Monks continue their traditional lifestyle of prayer, contemplation, and handicraft production. Visitors can tour the monasteries, learn about Coptic traditions, and purchase monk-made products.",
+    "shortDescription": "Four ancient Coptic monasteries from the 4th century featuring historic churches, frescoes, and active monastic communities.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Wadi_Natrun_monastery.jpg/1280px-Wadi_Natrun_monastery.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.3167, 30.3833]
+    },
+    "address": "Wadi El-Natrun, Beheira Governorate",
+    "ticketPrice": 0,
+    "openingHours": "9:00 AM - 5:00 PM (varies by monastery)",
+    "rating": 4.8,
+    "tags": ["monastery", "Coptic", "Christian heritage", "ancient", "religious site", "desert"],
+    "sources": ["https://en.wikipedia.org/wiki/Wadi_El_Natrun"]
+  },
+  {
+    "name": "Lake Edku Nature Reserve",
+    "slug": "lake-edku-nature-reserve",
+    "type": "entertainment",
+    "description": "Lake Edku is a beautiful coastal lagoon and protected nature reserve known for its rich biodiversity and importance as a bird migration stopover. The wetland ecosystem supports numerous fish species, making it important for local fishing communities, while its reed beds and marshes provide habitat for migratory birds traveling between Europe and Africa. Visitors can take boat tours through the lake's channels, observe birdlife, learn about traditional fishing methods, and enjoy the peaceful natural scenery. The reserve plays a crucial role in environmental education and wetland conservation.",
+    "shortDescription": "Protected coastal lagoon and wetland with diverse birdlife, boat tours, and traditional fishing communities.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Wetland_lake_Egypt.jpg/1280px-Wetland_lake_Egypt.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.2833, 31.3000]
+    },
+    "address": "Lake Edku, Beheira Governorate",
+    "ticketPrice": 15,
+    "openingHours": "8:00 AM - 5:00 PM",
+    "rating": 4.2,
+    "tags": ["nature reserve", "lake", "birdwatching", "wetland", "eco-tourism", "fishing"],
+    "sources": ["https://en.wikipedia.org/wiki/Lake_Edku"]
+  },
+  {
+    "name": "Damanhour City Park",
+    "slug": "damanhour-city-park",
+    "type": "entertainment",
+    "description": "Damanhour City Park is the governorate capital's largest green space, offering residents and visitors a pleasant escape with landscaped gardens, playgrounds, and recreational facilities. The park features walking paths lined with trees and flowers, sports courts for basketball and football, children's play equipment, and designated picnic areas. Small kiosks sell snacks and refreshments, while the park's central location makes it easily accessible. Evening hours are particularly popular when families gather to enjoy the cooler temperatures and social atmosphere.",
+    "shortDescription": "Large urban park in Damanhour with gardens, playgrounds, sports facilities, and family picnic areas.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Urban_park_gardens.jpg/1280px-Urban_park_gardens.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.4667, 30.4667]
+    },
+    "address": "El Guish Street, Damanhour, Beheira Governorate",
+    "ticketPrice": 5,
+    "openingHours": "7:00 AM - 10:00 PM",
+    "rating": 4.0,
+    "tags": ["park", "gardens", "recreation", "family", "playground", "sports"],
+    "sources": ["https://en.wikipedia.org/wiki/Damanhur"]
+  },
+  {
+    "name": "Movenpick Resort Soma Bay",
+    "slug": "movenpick-soma-bay-beheira",
+    "type": "hotels",
+    "description": "While primarily associated with Red Sea resorts, this Beheira coastal property offers four-star comfort with Mediterranean access. The hotel features well-appointed rooms with sea or garden views, a private beach area, outdoor pools, tennis courts, and water sports facilities. Multiple restaurants serve international cuisine, Egyptian specialties, and fresh seafood. The spa offers relaxation treatments, while the kids' club ensures family-friendly entertainment. Its location provides a peaceful Mediterranean retreat with modern amenities and professional service.",
+    "shortDescription": "Four-star Mediterranean resort with private beach, pools, water sports, spa, and family facilities.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Mediterranean_resort_hotel.jpg/1280px-Mediterranean_resort_hotel.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.3889, 31.3456]
+    },
+    "address": "Mediterranean Coast, Beheira Governorate",
+    "ticketPrice": 1400,
+    "openingHours": "24/7 Check-in",
+    "rating": 4.4,
+    "tags": ["resort", "four-star", "beach", "Mediterranean", "spa", "family"],
+    "sources": ["https://en.wikipedia.org/wiki/Beheira_Governorate"]
+  },
+  {
+    "name": "Damanhour Grand Hotel",
+    "slug": "damanhour-grand-hotel",
+    "type": "hotels",
+    "description": "Damanhour Grand Hotel is a centrally located three-star property serving the governorate's capital with comfortable accommodations for business and leisure travelers. The hotel offers clean rooms with modern amenities, air conditioning, and satellite TV. Its restaurant serves Egyptian and international dishes, while a coffee shop provides a relaxed setting for meetings or casual refreshments. The hotel's proximity to government offices, commercial districts, and the train station makes it convenient for various purposes, and its competitive pricing offers good value.",
+    "shortDescription": "Central three-star hotel in Damanhour offering comfortable rooms and convenient access to business and commercial areas.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Mid_range_city_hotel.jpg/1280px-Mid_range_city_hotel.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.4623, 30.4701]
+    },
+    "address": "Mahatet El Masr Street, Damanhour, Beheira Governorate",
+    "ticketPrice": 400,
+    "openingHours": "24/7 Check-in",
+    "rating": 3.6,
+    "tags": ["hotel", "three-star", "business", "central", "budget-friendly"],
+    "sources": ["https://en.wikipedia.org/wiki/Damanhur"]
+  },
+  {
+    "name": "Rashid International Festival",
+    "slug": "rashid-international-festival",
+    "type": "events",
+    "description": "The Rashid International Festival celebrates the historic city's cultural heritage and its connection to the famous Rosetta Stone. This annual event features historical reenactments, exhibitions about Ottoman-era Rashid, traditional craft demonstrations including textile weaving and pottery, and performances of folk music and dance. International scholars present lectures on the Rosetta Stone's significance to deciphering hieroglyphics. The festival attracts tourists and researchers interested in Egyptology, Islamic architecture, and Mediterranean history, while promoting Rashid as a cultural destination.",
+    "shortDescription": "Annual festival celebrating Rosetta Stone heritage with historical exhibits, crafts, performances, and scholarly lectures.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Cultural_heritage_festival.jpg/1280px-Cultural_heritage_festival.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.4178, 31.4012]
+    },
+    "address": "Rashid Cultural Center, Beheira Governorate",
+    "ticketPrice": 35,
+    "openingHours": "May annually, 3:00 PM - 10:00 PM",
+    "rating": 4.5,
+    "tags": ["festival", "culture", "Rosetta Stone", "heritage", "crafts", "annual"],
+    "sources": ["https://en.wikipedia.org/wiki/Rosetta,_Egypt"]
+  },
+  {
+    "name": "Beheira Agricultural Fair",
+    "slug": "beheira-agricultural-fair",
+    "type": "events",
+    "description": "Beheira's annual Agricultural Fair showcases the governorate's position as one of Egypt's most productive farming regions. The multi-day event features exhibitions of agricultural products including cotton, rice, vegetables, and fruits, demonstrations of modern farming equipment and irrigation techniques, and competitions for best produce. Agricultural cooperatives, seed companies, and farming technology firms display their innovations. Visitors can attend workshops on sustainable agriculture, organic farming, and water conservation. A marketplace allows direct purchase of fresh produce and traditional agricultural products from local farmers.",
+    "shortDescription": "Annual agricultural exhibition featuring farm products, modern equipment, sustainability workshops, and local marketplace.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Agricultural_fair_display.jpg/1280px-Agricultural_fair_display.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.4689, 30.4712]
+    },
+    "address": "Damanhour Exhibition Grounds, Beheira Governorate",
+    "ticketPrice": 10,
+    "openingHours": "September annually, 9:00 AM - 6:00 PM",
+    "rating": 4.1,
+    "tags": ["fair", "agriculture", "exhibition", "farming", "marketplace", "annual"],
+    "sources": ["https://en.wikipedia.org/wiki/Beheira_Governorate"]
+  }
+]

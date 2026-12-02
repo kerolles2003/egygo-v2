@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Beni Suef Museum",
+    "slug": "beni-suef-museum",
+    "type": "archaeological",
+    "description": "The Beni Suef Museum displays archaeological finds from the governorate's ancient sites, documenting the region's role in Egyptian civilization. Collections include Pharaonic artifacts from nearby Middle Kingdom sites, particularly objects related to the Faiyum region's connections. The museum features statuary, pottery, jewelry, and everyday objects that illuminate life in Middle Egypt. Greco-Roman exhibits reflect the area's importance during that period, while Islamic-era displays showcase local crafts and religious art. The museum serves as an important educational resource for understanding this transitional region between Upper and Lower Egypt.",
+    "shortDescription": "Regional museum featuring Pharaonic and Greco-Roman artifacts from Middle Egypt archaeological sites.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Middle_Egypt_museum.jpg/1280px-Middle_Egypt_museum.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.0978, 29.0661]
+    },
+    "address": "El Haram Street, Beni Suef, Beni Suef Governorate",
+    "ticketPrice": 25,
+    "openingHours": "9:00 AM - 4:00 PM",
+    "rating": 3.9,
+    "tags": ["museum", "archaeology", "Pharaonic", "Greco-Roman", "Middle Egypt"],
+    "sources": ["https://en.wikipedia.org/wiki/Beni_Suef"]
+  },
+  {
+    "name": "Maidum Pyramid",
+    "slug": "maidum-pyramid",
+    "type": "archaeological",
+    "description": "The Maidum Pyramid, attributed to Pharaoh Sneferu, represents a fascinating transitional design between step pyramids and true smooth-sided pyramids. The unusual appearance - a tower rising from a mound of debris - results from the outer casing collapse, revealing the internal structure. Visitors can enter the pyramid through a descending passage to reach the burial chamber. The adjacent mortuary temple and surrounding mastaba tombs of nobles provide additional archaeological context. Maidum's isolated desert location and unique appearance create an atmospheric experience different from the crowded Giza pyramids.",
+    "shortDescription": "Unusual 4th Dynasty pyramid with exposed tower structure, accessible interior, and desert location.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Meidum_pyramid.jpg/1280px-Meidum_pyramid.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.1639, 29.3883]
+    },
+    "address": "Maidum, Beni Suef Governorate",
+    "ticketPrice": 60,
+    "openingHours": "8:00 AM - 4:00 PM",
+    "rating": 4.5,
+    "tags": ["pyramid", "Old Kingdom", "Sneferu", "archaeology", "ancient Egypt"],
+    "sources": ["https://en.wikipedia.org/wiki/Meidum"]
+  },
+  {
+    "name": "Beni Suef Nile Corniche",
+    "slug": "beni-suef-corniche",
+    "type": "entertainment",
+    "description": "Beni Suef's Nile corniche offers a pleasant waterfront environment for recreation and social activities. The promenade features landscaped gardens with walking paths, seating areas overlooking the river, children's playgrounds, and small cafes serving refreshments. Traditional felucca boats provide relaxing river cruises offering different perspectives of the city and surrounding countryside. Evening hours attract families and couples enjoying cooler temperatures and river breezes. The corniche serves as an important public space where residents gather for exercise, relaxation, and socializing in a scenic riverside setting.",
+    "shortDescription": "Riverside promenade with gardens, cafes, playgrounds, and felucca rides along the Nile.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Nile_riverside_promenade.jpg/1280px-Nile_riverside_promenade.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.0889, 29.0623]
+    },
+    "address": "Corniche El Nile, Beni Suef, Beni Suef Governorate",
+    "ticketPrice": 0,
+    "openingHours": "Open 24 hours",
+    "rating": 4.1,
+    "tags": ["corniche", "Nile", "waterfront", "recreation", "felucca", "family"],
+    "sources": ["https://en.wikipedia.org/wiki/Beni_Suef"]
+  },
+  {
+    "name": "Beni Suef Public Garden",
+    "slug": "beni-suef-public-garden",
+    "type": "entertainment",
+    "description": "This central public garden provides green space for recreation and relaxation in Beni Suef. The park features mature trees offering shade, flower beds adding color, walking paths for exercise, and benches for resting. Children's playground equipment provides entertainment for younger visitors, while open lawns accommodate picnics and informal sports. The garden serves as a community gathering place where residents escape urban bustle, families enjoy outdoor time together, and friends meet in pleasant surroundings. Its central location makes it easily accessible for residents throughout the city.",
+    "shortDescription": "Central public garden with mature trees, flower beds, playgrounds, and walking paths for community recreation.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Public_city_garden.jpg/1280px-Public_city_garden.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.0934, 29.0645]
+    },
+    "address": "El Gomhoreya Street, Beni Suef, Beni Suef Governorate",
+    "ticketPrice": 2,
+    "openingHours": "7:00 AM - 9:00 PM",
+    "rating": 3.8,
+    "tags": ["park", "garden", "recreation", "playground", "family", "public space"],
+    "sources": ["https://en.wikipedia.org/wiki/Beni_Suef"]
+  },
+  {
+    "name": "Semouha Hotel Beni Suef",
+    "slug": "semouha-hotel-beni-suef",
+    "type": "hotels",
+    "description": "Semouha Hotel is a dependable three-star property offering comfortable accommodations in central Beni Suef. The hotel features clean rooms with modern amenities including air conditioning, satellite TV, and Wi-Fi, a restaurant serving Egyptian and international dishes, and a coffee shop for informal gatherings. Meeting facilities accommodate small business events. The hotel's location near the train station and commercial district provides convenience for both business travelers and tourists visiting the Maidum Pyramid. Professional service and reasonable rates make it a practical choice for visitors to Middle Egypt.",
+    "shortDescription": "Three-star hotel with comfortable rooms, restaurant, and convenient central location near transportation.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Provincial_city_hotel.jpg/1280px-Provincial_city_hotel.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.0912, 29.0634]
+    },
+    "address": "Station Street, Beni Suef, Beni Suef Governorate",
+    "ticketPrice": 380,
+    "openingHours": "24/7 Check-in",
+    "rating": 3.7,
+    "tags": ["hotel", "three-star", "business", "central", "comfortable"],
+    "sources": ["https://en.wikipedia.org/wiki/Beni_Suef"]
+  },
+  {
+    "name": "Nile Valley Hotel",
+    "slug": "nile-valley-hotel-beni-suef",
+    "type": "hotels",
+    "description": "Nile Valley Hotel provides budget-friendly accommodations for travelers passing through Beni Suef or visiting the Maidum Pyramid. The two-star hotel offers basic but clean rooms with essential amenities, air conditioning, and private bathrooms. A small restaurant serves Egyptian breakfast and simple meals. While facilities are modest, the hotel's affordable rates, helpful staff who can arrange transportation to archaeological sites, and decent cleanliness make it suitable for budget-conscious travelers. The location allows easy access to the train station for onward travel to other Egyptian destinations.",
+    "shortDescription": "Budget hotel offering basic clean rooms and affordable rates for travelers and archaeological tourists.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Budget_travelers_hotel.jpg/1280px-Budget_travelers_hotel.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.0945, 29.0652]
+    },
+    "address": "El Mahatta Street, Beni Suef, Beni Suef Governorate",
+    "ticketPrice": 210,
+    "openingHours": "24/7 Check-in",
+    "rating": 3.2,
+    "tags": ["hotel", "budget", "affordable", "basic", "traveler"],
+    "sources": ["https://en.wikipedia.org/wiki/Beni_Suef"]
+  },
+  {
+    "name": "Beni Suef Heritage Festival",
+    "slug": "beni-suef-heritage-festival",
+    "type": "events",
+    "description": "The annual Beni Suef Heritage Festival celebrates the governorate's cultural traditions and historical significance as a Middle Egyptian crossroads. The multi-day event features exhibitions about local history and archaeology, traditional craft demonstrations including pottery and weaving, folk music and dance performances representing Upper and Lower Egyptian styles, and culinary displays of regional specialties. The festival includes lectures about the Maidum Pyramid and other local archaeological sites, poetry readings, and storytelling sessions preserving oral traditions. It strengthens community identity while attracting visitors interested in authentic Egyptian culture.",
+    "shortDescription": "Annual festival celebrating Middle Egyptian heritage with crafts, performances, archaeology, and traditional culture.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Heritage_festival_celebration.jpg/1280px-Heritage_festival_celebration.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.0967, 29.0667]
+    },
+    "address": "Beni Suef Cultural Center, Beni Suef Governorate",
+    "ticketPrice": 15,
+    "openingHours": "November annually, 4:00 PM - 10:00 PM",
+    "rating": 4.0,
+    "tags": ["festival", "heritage", "culture", "crafts", "traditional", "annual"],
+    "sources": ["https://en.wikipedia.org/wiki/Beni_Suef_Governorate"]
+  },
+  {
+    "name": "Beni Suef University Science Fair",
+    "slug": "beni-suef-university-science-fair",
+    "type": "events",
+    "description": "Beni Suef University's annual Science Fair showcases student and faculty research across scientific disciplines including engineering, agriculture, pharmacy, and sciences. The event features project exhibitions, poster presentations, live demonstrations, and competitions in various categories. Students present innovative research addressing practical problems in fields like renewable energy, sustainable agriculture, and medical technology. Industry representatives attend to scout talent and explore collaboration opportunities. The fair promotes scientific education, encourages research, and highlights the university's contributions to knowledge and technological development in Middle Egypt.",
+    "shortDescription": "Annual university science fair featuring research projects, demonstrations, competitions, and industry networking.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/University_research_fair.jpg/1280px-University_research_fair.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.0734, 29.0789]
+    },
+    "address": "Beni Suef University Campus, Beni Suef Governorate",
+    "ticketPrice": 10,
+    "openingHours": "May annually, 9:00 AM - 5:00 PM",
+    "rating": 4.2,
+    "tags": ["science fair", "university", "research", "education", "innovation", "annual"],
+    "sources": ["https://en.wikipedia.org/wiki/Beni-Suef_University"]
+  }
+]

@@ -1,0 +1,60 @@
+.floatingBtn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  background-color: #053147; 
+  color: white; 
+  border: none;
+  border-radius: 50px;
+  padding: 0;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 15px #d19f6a;
+  overflow: hidden;
+  width: 50px;
+  height: 50px;
+}
+
+.floatingBtn:hover {
+  width: 200px;
+  padding-right: 20px;
+  box-shadow: 0 8px 25px #d19f6a;
+  transform: translateY(-2px);
+} 
+
+.iconContainer {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #d19f6a; /* Optional: if the image has transparency and needs bg */
+}
+
+.icon {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+.text {
+  color: white;
+  font-weight: 700;
+  font-size: 16px;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translateX(10px);
+  transition: all 0.3s ease 0.1s;
+  margin-left: 10px;
+}
+
+.floatingBtn:hover .text {
+  opacity: 1;
+  transform: translateX(0);
+}

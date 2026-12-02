@@ -1,0 +1,202 @@
+{
+  "Luxor": {
+    "archaeological": [
+      {
+        "name": "Valley of the Kings",
+        "slug": "valley-of-the-kings-luxor",
+        "type": "archaeological",
+        "description": "The Valley of the Kings, also known as the Valley of the Gates of the Kings, is a valley in Egypt where, for a period of nearly 500 years from the 16th to 11th century BC, rock-cut tombs were excavated for the pharaohs and powerful nobles of the New Kingdom.",
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Valley_of_the_Kings_06.jpg/800px-Valley_of_the_Kings_06.jpg"],
+        "ticketPrice": 15,
+        "currency": "USD",
+        "address": "Luxor, Luxor Governorate",
+        "coordinates": [32.6014, 25.7402],
+        "tags": ["tombs", "pharaohs", "ancient", "history"]
+      },
+      {
+        "name": "Karnak Temple Complex",
+        "slug": "karnak-temple-luxor",
+        "type": "archaeological",
+        "description": "The Karnak Temple Complex, commonly known as Karnak, comprises a vast mix of decayed temples, chapels, pylons, and other buildings near Luxor, Egypt.",
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Karnak_Temple_Complex.jpg/800px-Karnak_Temple_Complex.jpg"],
+        "ticketPrice": 12,
+        "currency": "USD",
+        "address": "Karnak, Luxor",
+        "coordinates": [32.6556, 25.7196],
+        "tags": ["temple", "columns", "massive", "ancient"]
+      },
+      {
+        "name": "Luxor Temple",
+        "slug": "luxor-temple-luxor",
+        "type": "archaeological",
+        "description": "Luxor Temple is a large Ancient Egyptian temple complex located on the east bank of the Nile River in the city today known as Luxor and was constructed approximately 1400 BCE.",
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Luxor_Temple_at_night.jpg/800px-Luxor_Temple_at_night.jpg"],
+        "ticketPrice": 10,
+        "currency": "USD",
+        "address": "Luxor City, Luxor",
+        "coordinates": [32.6396, 25.6996],
+        "tags": ["temple", "city", "night", "ancient"]
+      },
+       {
+        "name": "Temple of Hatshepsut",
+        "slug": "hatshepsut-temple-luxor",
+        "type": "archaeological",
+        "description": "The Mortuary Temple of Hatshepsut, also known as the Djeser-Djeseru, is a mortuary temple of Ancient Egypt located in Upper Egypt.",
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Temple_of_Hatshepsut.jpg/800px-Temple_of_Hatshepsut.jpg"],
+        "ticketPrice": 9,
+        "currency": "USD",
+        "address": "Deir el-Bahari, Luxor",
+        "coordinates": [32.6066, 25.7382],
+        "tags": ["temple", "cliffs", "hatshepsut", "architecture"]
+      },
+      {
+        "name": "Medinet Habu",
+        "slug": "medinet-habu-luxor",
+        "type": "archaeological",
+        "description": "The Mortuary Temple of Ramesses III at Medinet Habu is an important New Kingdom structure in the West Bank of Luxor in Egypt.",
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Medinet_Habu_Ramses_III.jpg/800px-Medinet_Habu_Ramses_III.jpg"],
+        "ticketPrice": 6,
+        "currency": "USD",
+        "address": "Al Bairat, Luxor",
+        "coordinates": [32.6004, 25.7185],
+        "tags": ["temple", "ramesses", "well-preserved", "ancient"]
+      }
+    ],
+    "entertainment": [
+      {
+        "name": "Luxor Souk",
+        "slug": "luxor-souk-market",
+        "type": "entertainment",
+        "description": "A vibrant traditional market offering spices, textiles, souvenirs, and a glimpse into local life. Perfect for shopping and experiencing the local culture.",
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Luxor_Souq.jpg/800px-Luxor_Souq.jpg"],
+        "ticketPrice": 0,
+        "currency": "USD",
+        "address": "Near Luxor Temple, East Bank, Luxor",
+        "coordinates": [32.6410, 25.6980],
+        "tags": ["shopping", "market", "culture", "spices"]
+      },
+      {
+        "name": "Luxor Museum",
+        "slug": "luxor-museum",
+        "type": "entertainment",
+        "description": "Located on the Corniche, this museum houses a high-quality collection of ancient Egyptian artifacts, including items from Tutankhamun's tomb and royal mummies.",
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Luxor_Museum.jpg/800px-Luxor_Museum.jpg"],
+        "ticketPrice": 5,
+        "currency": "USD",
+        "address": "Corniche el-Nile, Luxor",
+        "coordinates": [32.6446, 25.7077],
+        "tags": ["museum", "history", "artifacts", "indoors"]
+      },
+      {
+        "name": "Hot Air Balloon Ride",
+        "slug": "hot-air-balloon-luxor",
+        "type": "entertainment",
+        "description": "Experience breathtaking sunrise views over the Valley of the Kings and the Nile River from a hot air balloon. A must-do adventure in Luxor.",
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Hot_Air_Balloon_Luxor.jpg/800px-Hot_Air_Balloon_Luxor.jpg"],
+        "ticketPrice": 80,
+        "currency": "USD",
+        "address": "West Bank, Luxor",
+        "coordinates": [32.6060, 25.7380],
+        "tags": ["adventure", "views", "sunrise", "sky"]
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Sofitel Winter Palace Luxor",
+        "slug": "sofitel-winter-palace-luxor",
+        "type": "hotels",
+        "description": "A historic 5-star hotel built in 1886, offering French luxury, tropical gardens, and stunning Nile views. A blend of history and romance.",
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Winter_Palace_Luxor.jpg/800px-Winter_Palace_Luxor.jpg"],
+        "stars": 5,
+        "ticketPrice": 220,
+        "currency": "USD",
+        "address": "Cornish El Nile Street, Luxor",
+        "coordinates": [32.6373, 25.6967],
+        "tags": ["hotel", "luxury", "historic", "nile-view", "5-star"],
+        "amenities": ["Pool", "Restaurants", "Gardens", "Bar", "WiFi"]
+      },
+      {
+        "name": "Hilton Luxor Resort & Spa",
+        "slug": "hilton-luxor-resort-spa",
+        "type": "hotels",
+        "description": "A luxurious resort located near Karnak, featuring infinity pools overlooking the Nile, a world-class spa, and stylish modern rooms.",
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Hilton_Luxor.jpg/800px-Hilton_Luxor.jpg"],
+        "stars": 5,
+        "ticketPrice": 180,
+        "currency": "USD",
+        "address": "El-Karnak, Luxor",
+        "coordinates": [32.6617, 25.7289],
+        "tags": ["hotel", "resort", "spa", "pool", "Relaxation", "5-star"],
+        "amenities": ["Infinity Pool", "Spa", "Gym", "Dining", "WiFi"]
+      },
+      {
+        "name": "Steigenberger Nile Palace",
+        "slug": "steigenberger-nile-palace-luxor",
+        "type": "hotels",
+        "description": "Situated in the heart of Luxor, this hotel offers modern accommodations with its own boat dock, multiple restaurants, and extensive conference facilities.",
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Steigenberger_Nile_Palace.jpg/800px-Steigenberger_Nile_Palace.jpg"],
+        "stars": 5,
+        "ticketPrice": 100,
+        "currency": "USD",
+        "address": "Khaled Ibn El Walid Street, Luxor",
+        "coordinates": [32.6289, 25.6896],
+        "tags": ["hotel", "modern", "business", "nile-view", "5-star"],
+        "amenities": ["Pool", "Health Club", "Tennis Court", "Meeting Rooms"]
+      }
+    ],
+    "events": [
+      {
+        "name": "Luxor African Film Festival",
+        "slug": "luxor-african-film-festival",
+        "type": "events",
+        "description": "An annual film festival held in Luxor, celebrating African cinema with screenings, workshops, and competitions.",
+        "images": ["https://upload.wikimedia.org/wikipedia/en/7/7d/Luxor_African_Film_Festival_Logo.jpg"],
+        "eventDate": "2026-01-09",
+        "ticketPrice": 0,
+        "currency": "USD",
+        "address": "Luxor Temple and various venues",
+        "coordinates": [32.6396, 25.6996],
+        "tags": ["cinema", "festival", "culture", "arts"]
+      },
+      {
+        "name": "Luxor Spring Arts Festival",
+        "slug": "luxor-spring-arts-festival",
+        "type": "events",
+        "description": "A celebration of music, dance, and visual arts, featuring local and international artists performing in historic settings like Karnak.",
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Folk_dance_troupe_Luxor.jpg/800px-Folk_dance_troupe_Luxor.jpg"],
+        "eventDate": "2025-10-28",
+        "ticketPrice": 20,
+        "currency": "USD",
+        "address": "Karnak Temple and Luxor Cultural Center",
+        "coordinates": [32.6556, 25.7196],
+        "tags": ["arts", "music", "dance", "culture"]
+      },
+      {
+        "name": "Opera Aida at Luxor Temple",
+        "slug": "opera-aida-luxor",
+        "type": "events",
+        "description": "A spectacular performance of Verdi's Opera Aida held against the backdrop of the illuminated Luxor Temple. A once-in-a-lifetime experience.",
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Aida_Luxor.jpg/800px-Aida_Luxor.jpg"],
+        "eventDate": "2025-10-15",
+        "ticketPrice": 150,
+        "currency": "USD",
+        "address": "Luxor Temple",
+        "coordinates": [32.6396, 25.6996],
+        "tags": ["opera", "music", "luxury", "performance"]
+      },
+      {
+        "name": "Moulid of Abu al-Haggag",
+        "slug": "moulid-abu-al-haggag",
+        "type": "events",
+        "description": "A massive traditional street festival honoring the Sufi saint Abu al-Haggag, featuring processions, music, and horse races.",
+        "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Moulid_Luxor.jpg/800px-Moulid_Luxor.jpg"],
+        "eventDate": "2025-02-15",
+        "ticketPrice": 0,
+        "currency": "USD",
+        "address": "Abu Haggag Mosque, Luxor Temple",
+        "coordinates": [32.6397, 25.7000],
+        "tags": ["religious", "festival", "tradition", "parade"]
+      }
+    ]
+  }
+}

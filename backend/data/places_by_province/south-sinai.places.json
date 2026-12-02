@@ -1,0 +1,228 @@
+[
+  {
+    "name": "Saint Catherine's Monastery",
+    "slug": "saint-catherines-monastery",
+    "type": "archaeological",
+    "description": "UNESCO World Heritage Site and one of the oldest working Christian monasteries in the world, built in the 6th century at the foot of Mount Sinai. Houses priceless icons, manuscripts, and the legendary Burning Bush.",
+    "shortDescription": "6th-century monastery at Mount Sinai, one of Christianity's oldest, housing the Burning Bush.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/StCatherinesMonastery.jpg/1280px-StCatherinesMonastery.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.9753, 28.5558]
+    },
+    "address": "Saint Catherine, South Sinai",
+    "ticketPrice": 80,
+    "openingHours": "9:00 AM - 12:00 PM (closed Fridays, Sundays, Christian holidays)",
+    "rating": 4.8,
+    "tags": ["monastery", "unesco", "christian", "historic", "religious"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery"
+    ]
+  },
+  {
+    "name": "Mount Sinai (Jebel Musa)",
+    "slug": "mount-sinai",
+    "type": "archaeological",
+    "description": "Sacred mountain where Moses is said to have received the Ten Commandments. Popular overnight hike to watch sunrise from the summit at 2,285m. The climb can be made via 3,750 Steps of Repentance or camel trail.",
+    "shortDescription": "Sacred biblical mountain, hiked at night to watch spectacular sunrise from 2,285m summit.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Mount_Sinai.jpg/1280px-Mount_Sinai.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.9745, 28.5392]
+    },
+    "address": "Saint Catherine, South Sinai",
+    "ticketPrice": 100,
+    "openingHours": "Open 24/7 for hiking (popular to start at 2 AM for sunrise)",
+    "rating": 4.9,
+    "tags": ["mountain", "hiking", "biblical", "sunrise", "sacred"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mount_Sinai"
+    ]
+  },
+  {
+    "name": "Ras Mohammed National Park",
+    "slug": "ras-mohammed",
+    "type": "archaeological",
+    "description": "Egypt's first national park, renowned for spectacular diving and snorkeling. Features pristine coral reefs, diverse marine life, mangrove forests, and the famous underwater shark observatory and earthquake crack.",
+    "shortDescription": "Premier national park with world-class diving, coral reefs, and unique geological features.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Ras_Mohammed_National_Park.jpg/1280px-Ras_Mohammed_National_Park.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [34.2303, 27.7414]
+    },
+    "address": "Ras Mohammed, South Sinai",
+    "ticketPrice": 100,
+    "openingHours": "8:00 AM - 5:00 PM daily",
+    "rating": 4.8,
+    "tags": ["national-park", "diving", "snorkeling", "coral-reef", "marine"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ras_Mohammed"
+    ]
+  },
+  {
+    "name": "Na'ama Bay",
+    "slug": "naama-bay",
+    "type": "entertainment",
+    "description": "Sharm El Sheikh's main entertainment hub with beachfront promenade, restaurants, bars, shops, and nightlife. Popular for dining, shopping, and evening entertainment with beautiful Red Sea views.",
+    "shortDescription": "Sharm's vibrant entertainment district with dining, shopping, and nightlife.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Naama_Bay_Sharm_el_Sheikh.jpg/1280px-Naama_Bay_Sharm_el_Sheikh.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [34.3271, 27.9089]
+    },
+    "address": "Na'ama Bay, Sharm El Sheikh",
+    "ticketPrice": 0,
+    "openingHours": "10:00 AM - 2:00 AM daily",
+    "rating": 4.4,
+    "tags": ["entertainment", "dining", "nightlife", "beach", "shopping"],
+    "sources": [
+      "https://www.egypt.travel/en/destinations/sharm-el-sheikh/naama-bay"
+    ]
+  },
+  {
+    "name": "Blue Hole Dahab",
+    "slug": "blue-hole-dahab",
+    "type": "entertainment",
+    "description": "Famous diving site - a submarine vertical cave 130m deep just off Dahab shore. Popular with technical divers and freedivers. Excellent snorkeling around the rim with beautiful coral formations.",
+    "shortDescription": "Legendary 130m deep diving and freediving site with stunning coral formations.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Blue_Hole_Dahab.jpg/1280px-Blue_Hole_Dahab.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [34.5897, 28.5744]
+    },
+    "address": "Dahab, South Sinai",
+    "ticketPrice": 50,
+    "openingHours": "Sunrise to sunset",
+    "rating": 4.7,
+    "tags": ["diving", "snorkeling", "freediving", "coral", "adventure"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blue_Hole_(Red_Sea)"
+    ]
+  },
+  {
+    "name": "Colored Canyon",
+    "slug": "colored-canyon-sinai",
+    "type": "entertainment",
+    "description": "Spectacular narrow canyon near Nuweiba with multicolored rock formations in yellows, reds, purples, and whites. Popular for hiking and photography. The narrow passages and towering walls create a surreal landscape.",
+    "shortDescription": "Stunning multicolored rock canyon perfect for hiking and photography.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Colored_Canyon_Sinai.jpg/1280px-Colored_Canyon_Sinai.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [34.7833, 29.1167]
+    },
+    "address": "Near Nuweiba, South Sinai",
+    "ticketPrice": 200,
+    "openingHours": "Sunrise to sunset (guided tours recommended)",
+    "rating": 4.6,
+    "tags": ["canyon", "hiking", "desert", "photography", "adventure"],
+    "sources": [
+      "https://www.egypt.travel/en/things-to-do/colored-canyon"
+    ]
+  },
+  {
+    "name": "Four Seasons Resort Sharm El Sheikh",
+    "slug": "four-seasons-sharm",
+    "type": "hotels",
+    "description": "Ultra-luxury 5-star resort on the Red Sea with private beach, world-class diving center, multiple pools, spa, and fine dining. Set in landscaped gardens with stunning sea views.",
+    "shortDescription": "Ultra-luxury resort with private beach, diving center, and multiple pools.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Four_Seasons_Sharm.jpg/1280px-Four_Seasons_Sharm.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [34.3497, 27.8589]
+    },
+    "address": "1 Four Seasons Boulevard, Sharm El Sheikh",
+    "ticketPrice": 0,
+    "openingHours": "24 hours",
+    "rating": 4.8,
+    "stars": 5,
+    "tags": ["luxury", "resort", "5-star", "beach", "diving"],
+    "phone": "+20 69 360 3555",
+    "sources": [
+      "https://www.fourseasons.com/sharmelsheikh/"
+    ]
+  },
+  {
+    "name": "Rixos Premium Seagate",
+    "slug": "rixos-seagate-sharm",
+    "type": "hotels",
+    "description": "All-inclusive 5-star resort in Sharm El Sheikh with private beach, multiple restaurants, spa, and entertainment. Features ultra-all-inclusive concept with premium beverages and dining.",
+    "shortDescription": "5-star ultra-all-inclusive resort with private beach and premium dining.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Rixos_Seagate.jpg/1280px-Rixos_Seagate.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [34.3289, 27.8978]
+    },
+    "address": "Nabq Bay, Sharm El Sheikh",
+    "ticketPrice": 0,
+    "openingHours": "24 hours",
+    "rating": 4.7,
+    "stars": 5,
+    "tags": ["resort", "5-star", "all-inclusive", "beach"],
+    "phone": "+20 69 360 0100",
+    "sources": [
+      "https://www.rixos.com/en/hotels/premium-seagate"
+    ]
+  },
+  {
+    "name": "Sharm El Sheikh International Film Festival",
+    "slug": "sharm-film-festival",
+    "type": "events",
+    "description": "Emerging international film festival showcasing cinema from the Middle East and beyond. Features screenings, workshops, and industry events in the resort setting of Sharm El Sheikh.",
+    "shortDescription": "International film festival featuring Middle Eastern and world cinema.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Sharm_Film_Festival.jpg/1280px-Sharm_Film_Festival.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [34.3271, 27.9089]
+    },
+    "address": "Sharm El Sheikh Cultural Center, South Sinai",
+    "ticketPrice": 100,
+    "openingHours": "Varies, typically November annually",
+    "rating": 4.2,
+    "tags": ["film", "festival", "cultural", "international"],
+    "eventDate": null,
+    "sources": [
+      "https://www.sharmfilmfestival.org/"
+    ]
+  },
+  {
+    "name": "Camel Festival South Sinai",
+    "slug": "sinai-camel-festival",
+    "type": "events",
+    "description": "Annual celebration of Bedouin culture featuring camel races, traditional music, crafts, and Bedouin hospitality. Showcases the heritage and traditions of South Sinai's Bedouin communities.",
+    "shortDescription": "Annual Bedouin cultural festival with camel races and traditional celebrations.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Sinai_Camel_Festival.jpg/1280px-Sinai_Camel_Festival.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [34.2547, 28.9684]
+    },
+    "address": "Various locations, South Sinai",
+    "ticketPrice": 50,
+    "openingHours": "Varies, typically spring annually",
+    "rating": 4.4,
+    "tags": ["festival", "bedouin", "cultural", "camels", "traditional"],
+    "eventDate": null,
+    "sources": [
+      "https://www.sinaicamelfestival.org/"
+    ]
+  }
+]

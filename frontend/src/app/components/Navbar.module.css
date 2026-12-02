@@ -1,0 +1,372 @@
+/* Navbar.module.css */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  
+  /* Initial State (Transparent on Hero) */
+  background: transparent;
+  backdrop-filter: none;
+  border-bottom: 1px solid transparent;
+  box-shadow: none;
+  
+  z-index: 1000;
+  
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* Scrolled State - Apple Glass Effect */
+.navbarScrolled {
+  /* Premium Glass Effect */
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+}
+
+/* Float visual tweak - slight padding adjustment on scroll */
+.navbarScrolled .navContainer {
+  height: 70px; /* Slightly compact on scroll */
+}
+
+/* Hidden state */
+.navbarHidden {
+  transform: translateY(-100%);
+  opacity: 0;
+}
+
+.navContainer {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 90px; /* Taller initially */
+  transition: height 0.4s ease;
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  transition: transform 0.3s ease;
+}
+
+.logo:hover {
+  transform: translateY(-2px);
+}
+
+.logoText {
+  font-size: 1.75rem;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  transition: color 0.3s ease;
+}
+
+/* Initial Logo Color (White on Dark Hero) */
+.navbar:not(.navbarScrolled) .logoText {
+  background: none;
+  -webkit-text-fill-color: initial;
+  color: #ffffff;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+/* Scrolled Logo Color (Gold Gradient) */
+.navbarScrolled .logoText {
+  background: #d19f6a;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-shadow: none;
+}
+
+/* Desktop Navigation Links */
+.navLinks {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.navLink {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+/* Initial Text Color (White) */
+.navbar:not(.navbarScrolled) .navLink {
+  color: rgba(255, 255, 255, 0.9);
+  text-shadow: 0 1px 2px rgba(0,0,0,0.2);
+}
+
+.navbar:not(.navbarScrolled) .navLink:hover {
+  color: #ffffff;
+  transform: scale(1.05);
+}
+
+/* Scrolled Text Color (Dark) */
+.navbarScrolled .navLink {
+  color: #1a1a1a;
+}
+
+.navbarScrolled .navLink:hover {
+  color: #F59E0B;
+}
+
+/* Active Link Styles */
+.activeLink {
+  font-weight: 600;
+}
+
+.navbar:not(.navbarScrolled) .activeLink {
+  color: #ffffff;
+  border-bottom: 2px solid #ffffff;
+}
+
+.navbarScrolled .activeLink {
+  color: #F59E0B;
+}
+
+/* Auth Buttons */
+.authButtons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Login Button */
+.loginBtn {
+  font-weight: 600;
+  padding: 8px 24px;
+  border-radius: 50px; /* Pill shape */
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.navbar:not(.navbarScrolled) .loginBtn {
+  color: white;
+  border: 1px solid rgba(255,255,255,0.5);
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(5px);
+}
+
+.navbar:not(.navbarScrolled) .loginBtn:hover {
+  background: white;
+  color: black;
+  border-color: white;
+}
+
+.navbarScrolled .loginBtn {
+  color: var(--color-primary, #F59E0B);
+  border: 1px solid var(--color-primary, #F59E0B);
+}
+
+.navbarScrolled .loginBtn:hover {
+  background: var(--color-primary, #F59E0B);
+  color: white;
+}
+
+/* Register Button */
+.registerBtn {
+  font-weight: 600;
+  padding: 8px 24px;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.navbar:not(.navbarScrolled) .registerBtn {
+  background: white;
+  color: black;
+}
+
+.navbar:not(.navbarScrolled) .registerBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.navbarScrolled .registerBtn {
+  background: #d19f6a;
+  color: white;
+}
+
+.navbarScrolled .registerBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(245, 158, 11, 0.4);
+}
+
+/* Profile Button (Icon) */
+.profileBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.navbar:not(.navbarScrolled) .profileBtn {
+  color: white;
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.3);
+  backdrop-filter: blur(5px);
+}
+
+.navbar:not(.navbarScrolled) .profileBtn:hover {
+  background: white;
+  color: #1a1a1a;
+  transform: translateY(-2px);
+}
+
+.navbarScrolled .profileBtn {
+  color: #1a1a1a;
+  border: 1px solid rgba(0,0,0,0.1);
+}
+
+.navbarScrolled .profileBtn:hover {
+  color: #F59E0B;
+  border-color: #F59E0B;
+  background: rgba(245, 158, 11, 0.1);
+}
+
+/* Mobile Menu Toggle */
+.menuToggle {
+  display: none;
+  flex-direction: column;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+  gap: 6px;
+}
+
+.hamburgerLine {
+  width: 24px;
+  height: 2px;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+  transform-origin: center;
+}
+
+.navbar:not(.navbarScrolled) .hamburgerLine {
+  background: white;
+}
+
+.navbarScrolled .hamburgerLine {
+  background: #1a1a1a;
+}
+
+/* Hamburger Animation */
+.menuOpen .hamburgerLine:nth-child(1) {
+  transform: translateY(8px) rotate(45deg);
+}
+
+.menuOpen .hamburgerLine:nth-child(2) {
+  opacity: 0;
+}
+
+.menuOpen .hamburgerLine:nth-child(3) {
+  transform: translateY(-8px) rotate(-45deg);
+}
+
+/* Change color when open on mobile menu (which has white background) */
+.menuOpen .hamburgerLine {
+  background: #1a1a1a !important;
+}
+
+/* Mobile Menu Glass */
+.mobileMenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+  transform: translateY(-20px);
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+  padding: 20px;
+}
+
+.mobileMenuOpen {
+  transform: translateY(0);
+  opacity: 1;
+  visibility: visible;
+}
+
+.mobileNavLinks {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.mobileNavLink {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #333;
+  text-decoration: none;
+}
+
+.mobileNavLink:hover {
+  color: #F59E0B;
+  padding-left: 10px; /* subtle layout shift on hover */
+}
+
+/* Mobile Auth Buttons */
+.mobileAuthButtons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(0,0,0,0.1);
+}
+
+.mobileGetStartedBtn {
+  width: 100%;
+  padding: 14px 24px;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 1rem;
+  background: linear-gradient(135deg, #F59E0B 0%, #d97706 100%);
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 15px rgba(245, 158, 11, 0.3);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.mobileGetStartedBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(245, 158, 11, 0.4);
+  filter: brightness(1.1);
+}
+
+/* Responsive */
+@media (max-width: 968px) {
+  .navLinks, .authButtons {
+    display: none;
+  }
+  .menuToggle {
+    display: flex;
+  }
+}

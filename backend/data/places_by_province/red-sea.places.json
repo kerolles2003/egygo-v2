@@ -1,0 +1,229 @@
+[
+  {
+    "name": "Hurghada Grand Aquarium",
+    "slug": "hurghada-aquarium",
+    "type": "entertainment",
+    "description": "Modern aquarium showcasing Red Sea marine life and ecosystems. Features underwater tunnels, touch pools, and exhibitions on marine conservation. Great family attraction.",
+    "shortDescription": "Modern aquarium featuring Red Sea marine life with underwater tunnels.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Hurghada_Grand_Aquarium.jpg/1280px-Hurghada_Grand_Aquarium.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.8129, 27.1883]
+    },
+    "address": "Villages Road, Hurghada",
+    "ticketPrice": 400,
+    "openingHours": "9:00 AM - 5:00 PM daily",
+    "rating": 4.4,
+    "tags": ["aquarium", "family", "marine-life", "educational"],
+    "sources": [
+      "https://www.hurghadagrandaquarium.com/"
+    ]
+  },
+  {
+    "name": "Giftun Islands",
+    "slug": "giftun-islands",
+    "type": "entertainment",
+    "description": "Protected island national park famous for pristine beaches, crystal-clear waters, and spectacular snorkeling and diving. Day trips include beach time, snorkeling, and dolphin watching.",
+    "shortDescription": "Protected islands with pristine beaches and world-class snorkeling.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Giftun_Island.jpg/1280px-Giftun_Island.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.9522, 27.1983]
+    },
+    "address": "Giftun Island National Park, Hurghada",
+    "ticketPrice": 600,
+    "openingHours": "Day trips 9:00 AM - 4:00 PM",
+    "rating": 4.8,
+    "tags": ["island", "snorkeling", "diving", "beach", "marine-park"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Giftun_Island"
+    ]
+  },
+  {
+    "name": "Mons Claudianus Roman Quarry",
+    "slug": "mons-claudianus",
+    "type": "archaeological",
+    "description": "Ancient Roman granite quarry in the Eastern Desert, operational from 1st to 3rd centuries CE. Supplied granite columns for Rome's Pantheon and Trajan's Forum. Well-preserved ruins include workers' barracks and bathhouses.",
+    "shortDescription": "Ancient Roman quarry that supplied granite to Rome's greatest monuments.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Mons_Claudianus.jpg/1280px-Mons_Claudianus.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.0167, 26.8333]
+    },
+    "address": "Eastern Desert, Red Sea Governorate",
+    "ticketPrice": 100,
+    "openingHours": "Sunrise to sunset",
+    "rating": 4.2,
+    "tags": ["roman", "quarry", "archaeological", "desert", "ancient"],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mons_Claudianus"
+    ]
+  },
+  {
+    "name": "Diving and Snorkeling Sites",
+    "slug": "red-sea-diving",
+    "type": "entertainment",
+    "description": "The Red Sea offers world-renowned diving with pristine coral reefs, diverse marine life, and excellent visibility. Popular sites include Sha'ab El Erg (Dolphin House), wreck dives, and colorful reef walls.",
+    "shortDescription": "World-class diving and snorkeling with coral reefs and diverse marine life.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Red_Sea_diving.jpg/1280px-Red_Sea_diving.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.8116, 27.2579]
+    },
+    "address": "Various sites, Hurghada and surrounding waters",
+    "ticketPrice": 800,
+    "openingHours": "Daily diving trips 8:00 AM - 5:00 PM",
+    "rating": 4.9,
+    "tags": ["diving", "snorkeling", "coral-reef", "marine-life", "adventure"],
+    "sources": [
+      "https://www.egypt.travel/en/things-to-do/diving-red-sea"
+    ]
+  },
+  {
+    "name": "Steigenberger Al Dau Beach Hotel",
+    "slug": "steigenberger-al-dau",
+    "type": "hotels",
+    "description": "5-star resort in Hurghada with private beach, multiple pools, spa, and all-inclusive packages. Features water sports, diving center, and family-friendly amenities.",
+    "shortDescription": "5-star all-inclusive beach resort with diving center and water sports.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Steigenberger_Al_Dau_Beach.jpg/1280px-Steigenberger_Al_Dau_Beach.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.7944, 27.2203]
+    },
+    "address": "El Corniche Road, Hurghada",
+    "ticketPrice": 0,
+    "openingHours": "24 hours",
+    "rating": 4.5,
+    "stars": 5,
+    "tags": ["resort", "5-star", "beach", "all-inclusive", "diving"],
+    "phone": "+20 65 346 5170",
+    "sources": [
+      "https://www.steigenberger.com/hotels/all-hotels/egypt/hurghada/steigenberger-al-dau-beach-hotel"
+    ]
+  },
+  {
+    "name": "Kempinski Hotel Soma Bay",
+    "slug": "kempinski-soma-bay",
+    "type": "hotels",
+    "description": "Luxury 5-star resort on a private peninsula in Soma Bay. Features pristine beaches, championship golf course, Thalasso spa, and world-class diving. All-inclusive and half-board options available.",
+    "shortDescription": "Luxury resort on private peninsula with golf, spa, and diving.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Kempinski_Soma_Bay.jpg/1280px-Kempinski_Soma_Bay.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.8854, 26.8283]
+    },
+    "address": "Soma Bay, Safaga Road, Hurghada",
+    "ticketPrice": 0,
+    "openingHours": "24 hours",
+    "rating": 4.7,
+    "stars": 5,
+    "tags": ["luxury", "resort", "5-star", "golf", "spa", "diving"],
+    "phone": "+20 65 356 0777",
+    "sources": [
+      "https://www.kempinski.com/en/soma-bay/hotel-soma-bay"
+    ]
+  },
+  {
+    "name": "Makadi Bay Resort Hotels",
+    "slug": "makadi-bay-resorts",
+    "type": "hotels",
+    "description": "Collection of luxury resorts in Makadi Bay, 30km south of Hurghada. Known for beautiful beaches, excellent snorkeling, and family-friendly all-inclusive resorts with private bays.",
+    "shortDescription": "Luxury resort area with private beaches and excellent snorkeling.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Makadi_Bay.jpg/1280px-Makadi_Bay.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.8767, 26.9917]
+    },
+    "address": "Makadi Bay, Red Sea Governorate",
+    "ticketPrice": 0,
+    "openingHours": "24 hours",
+    "rating": 4.6,
+    "stars": 5,
+    "tags": ["resort", "beach", "5-star", "all-inclusive", "family"],
+    "sources": [
+      "https://www.egypt.travel/en/accommodation/makadi-bay-resorts"
+    ]
+  },
+  {
+    "name": "Red Sea Kitesurfing Championship",
+    "slug": "red-sea-kitesurfing",
+    "type": "events",
+    "description": "Annual kitesurfing and windsurfing competitions held in Hurghada and El Gouna. The Red Sea's consistent winds make it a world-class destination for wind sports enthusiasts.",
+    "shortDescription": "Annual kitesurfing championship taking advantage of Red Sea's perfect wind conditions.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Kitesurfing_Red_Sea.jpg/1280px-Kitesurfing_Red_Sea.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.6581, 27.3689]
+    },
+    "address": "El Gouna, Red Sea Governorate",
+    "ticketPrice": 0,
+    "openingHours": "Varies, typically October-November",
+    "rating": 4.5,
+    "tags": ["kitesurfing", "sports", "competition", "wind-sports"],
+    "eventDate": null,
+    "sources": [
+      "https://www.redsea-kitesurfing.com/"
+    ]
+  },
+  {
+    "name": "El Gouna Film Festival",
+    "slug": "el-gouna-film-festival",
+    "type": "events",
+    "description": "Annual international film festival held in the Red Sea resort town of El Gouna. Features screenings, red carpet events, and industry forums, attracting filmmakers and celebrities from around the world.",
+    "shortDescription": "Annual international film festival in the Red Sea resort of El Gouna.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/El_Gouna_Film_Festival.jpg/1280px-El_Gouna_Film_Festival.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.6581, 27.3689]
+    },
+    "address": "El Gouna, Red Sea Governorate",
+    "ticketPrice": 150,
+    "openingHours": "Varies, typically October annually",
+    "rating": 4.6,
+    "tags": ["film", "festival", "international", "celebrity", "annual"],
+    "eventDate": null,
+    "sources": [
+      "https://elgounafilmfestival.com/"
+    ]
+  },
+  {
+    "name": "Hurghada Marina Boulevard",
+    "slug": "hurghada-marina",
+    "type": "entertainment",
+    "description": "Modern waterfront promenade with restaurants, cafes, shops, and yacht marina. Popular for evening strolls, dining, and entertainment. Features international cuisine and vibrant nightlife.",
+    "shortDescription": "Waterfront promenade with dining, shopping, and marina views.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Hurghada_Marina.jpg/1280px-Hurghada_Marina.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.8453, 27.2283]
+    },
+    "address": "Hurghada Marina, Red Sea",
+    "ticketPrice": 0,
+    "openingHours": "10:00 AM - 2:00 AM daily",
+    "rating": 4.3,
+    "tags": ["marina", "dining", "nightlife", "waterfront", "shopping"],
+    "sources": [
+      "https://www.egypt.travel/en/things-to-do/hurghada-marina"
+    ]
+  }
+]

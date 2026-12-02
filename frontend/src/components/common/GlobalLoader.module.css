@@ -1,0 +1,137 @@
+/* GlobalLoader.module.css - Miniastic Loader */
+
+/* Main Overlay */
+.loaderOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 9999;
+
+  /* Egyptian Theme Gradient (Light Beige/Cream) */
+  background: linear-gradient(135deg, #FAF7F0 0%, #F4E4BC 100%);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+/* Container for all loader elements */
+.loaderContainer {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  width: 100%;
+  max-width: 600px;
+}
+
+/* Logo Container */
+.logoContainer {
+  margin-bottom: 24px;
+  position: relative;
+}
+
+.logo {
+  border-radius: 20px !important; /* Rounded corners like a square app icon */
+  box-shadow: 0 15px 35px rgba(245, 158, 11, 0.2); /* Soft orange shadow */
+  border: 4px solid rgba(255, 255, 255, 0.6); /* Subtle white border */
+}
+
+/* Text Container */
+.textContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 60px;
+}
+
+.title {
+  font-size: 3rem;
+  font-weight: 800;
+  margin: 0;
+  margin-bottom: 8px;
+  letter-spacing: -1px;
+  
+  /* Gold/Orange Gradient Text */
+  background: #d19f6a;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #F59E0B; /* Fallback */
+  
+  text-shadow: 0 10px 20px rgba(245, 158, 11, 0.15);
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #4a5568; /* Dark grey */
+  margin: 0;
+  letter-spacing: 0.5px;
+}
+
+/* Spinner */
+.spinnerWrapper {
+  margin-bottom: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.spinner {
+  width: 45px;
+  height: 45px;
+  border: 3px solid rgba(245, 158, 11, 0.2);
+  border-top: 3px solid #F59E0B; /* Primary Orange */
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+/* Footer Text */
+.footerText {
+  font-size: 0.9rem;
+  color: #718096; /* Muted grey */
+  letter-spacing: 0.3px;
+  animation: pulse 2s ease-in-out infinite;
+  font-weight: 500;
+}
+
+/* Animations */
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 0.6;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .logo {
+    width: 80px !important;
+    height: 80px !important;
+  }
+
+  .title {
+    font-size: 2.2rem;
+  }
+
+  .subtitle {
+    font-size: 1rem;
+  }
+}

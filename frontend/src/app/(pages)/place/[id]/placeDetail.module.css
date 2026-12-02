@@ -1,0 +1,645 @@
+/* Global Vars moved to scope to avoid 'pure selector' errors in CSS Modules */
+.pageContainer {
+  --primary-color: #d4a373;
+  --secondary-color: #2c3e50;
+  --text-color: #333;
+  --bg-color: #f9f9f9;
+  --card-bg: #ffffff;
+  --glass-bg: rgba(255, 255, 255, 0.9);
+  --glass-border: rgba(255, 255, 255, 0.2);
+  --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+
+  min-height: 100vh;
+  background-color: #fafafa;
+  font-family: "DM Sans", sans-serif;
+  color: var(--text-color);
+}
+
+.loadingContainer,
+.errorContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  flex-direction: column;
+}
+
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 4px solid rgba(0, 0, 0, 0.1);
+  border-left-color: var(--primary-color);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.errorTitle {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: var(--secondary-color);
+}
+
+.errorLink {
+  padding: 10px 20px;
+  background: var(--primary-color);
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: opacity 0.3s;
+}
+
+/* Breadcrumb */
+.breadcrumbContainer {
+  position: absolute;
+  top: 100px; /* Below navbar */
+  left: 0;
+  width: 100%;
+  z-index: 10;
+  padding: 0 5%;
+  pointer-events: none; /* Let clicks pass through to carousel */
+}
+
+.breadcrumb {
+  display: inline-flex;
+  gap: 10px;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(10px);
+  padding: 8px 16px;
+  border-radius: 20px;
+  pointer-events: auto;
+}
+
+.breadcrumbLink {
+  color: #ddd;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.breadcrumbCurrent {
+  color: #fff;
+  font-weight: 700;
+}
+
+.separator {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+/* Hero Section */
+.heroSection {
+  position: relative;
+  width: 100vw;
+  height: 85vh; /* Large impactful hero */
+  margin-left: calc(-50vw + 50%); /* Break out of container */
+}
+
+.swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.slideContent {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.heroImage {
+  object-fit: cover;
+  filter: brightness(0.8);
+}
+
+.heroOverlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+  height: 60%;
+  /* Removed flex properties as content is moved */
+}
+
+.heroOverlayContent {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 60%;
+  display: flex;
+  align-items: flex-end;
+  padding-bottom: 60px;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.heroText {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  width: 100%;
+  color: white;
+  animation: fadeInUp 0.8s ease-out;
+  pointer-events: auto;
+}
+
+.title {
+  font-size: 4rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+  line-height: 1.1;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.metadata {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+.newBadge {
+  background: #27ae60;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 0.9em;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.rating {
+  color: #ffd700;
+  font-weight: 700;
+}
+
+.typeBadge {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(5px);
+  padding: 5px 15px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+}
+
+/* Main Layout */
+.container {
+  max-width: 1200px;
+  margin: 0px auto 50px; /* Overlap hero */
+  padding: 0 20px;
+  position: relative;
+  z-index: 2;
+}
+
+.contentGrid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+}
+
+/* Tabs */
+.tabNav {
+  display: flex;
+  gap: 20px;
+  border-bottom: 2px solid #eee;
+  margin-bottom: 30px;
+}
+
+.tabButton {
+  background: none;
+  border: none;
+  padding: 15px 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #888;
+  cursor: pointer;
+  position: relative;
+  transition: color 0.3s;
+}
+
+.tabButton::after {
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--primary-color);
+  transition: width 0.3s;
+}
+
+.tabActive {
+  color: var(--secondary-color);
+}
+
+.tabActive::after {
+  width: 100%;
+}
+
+/* Content Sections */
+.tabContent {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: var(--shadow-sm);
+}
+
+.section {
+  margin-bottom: 40px;
+}
+
+.sectionTitle {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: var(--secondary-color);
+  position: relative;
+  display: inline-block;
+}
+
+.description {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #555;
+}
+
+/* Quick Facts */
+.factsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.fact {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.fact:hover {
+  transform: translateY(-5px);
+  background: white;
+  box-shadow: var(--shadow-sm);
+}
+
+.factLabel {
+  display: block;
+  font-size: 0.9rem;
+  color: #888;
+  margin-bottom: 5px;
+}
+
+.factValue {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--secondary-color);
+}
+
+/* Details Tab */
+.details {
+  animation: fadeInUp 0.5s ease-out;
+}
+
+.detailsTable {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.detailRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.detailRow:hover {
+  background: white;
+  box-shadow: var(--shadow-sm);
+  border-bottom-color: var(--primary-color);
+  transform: translateX(5px);
+}
+
+.detailLabel {
+  font-weight: 600;
+  color: #888;
+  font-size: 0.95rem;
+}
+
+.detailValue {
+  font-weight: 700;
+  color: var(--secondary-color);
+  font-size: 1.05rem;
+  text-align: right;
+}
+
+.detailLink {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-weight: 700;
+  border-bottom: 1px dashed var(--primary-color);
+  transition: all 0.3s;
+}
+
+.detailLink:hover {
+  background: var(--primary-color);
+  color: white;
+  border-bottom-style: solid;
+  padding: 2px 5px;
+  border-radius: 4px;
+}
+
+/* Sidebar */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  position: sticky;
+  top: 120px;
+  align-self: start;
+  height: fit-content;
+  will-change: transform; /* Hint for smoother rendering */
+}
+
+/* Plan Card */
+.planCard {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: var(--shadow-lg);
+  /* Removed sticky from here to prevent stacking issues/vibration */
+}
+
+.planTitle {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 15px;
+}
+
+.mapContainer {
+  position: relative;
+  border-radius: 15px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.mapImage {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.mapContainer:hover .mapImage {
+  transform: scale(1.05);
+}
+
+.contactInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.contactItem {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: #555;
+  text-decoration: none;
+  font-size: 0.95rem;
+  padding: 10px;
+  border-radius: 10px;
+  background: #f8f9fa;
+  transition: background 0.3s;
+}
+
+.contactItem:hover {
+  background: #eee;
+  color: var(--primary-color);
+}
+
+/* Buttons */
+.bookButton {
+  width: 100%;
+  background: var(--secondary-color);
+  color: white;
+  border: none;
+  padding: 18px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border-radius: 12px;
+  cursor: pointer;
+  margin-bottom: 15px;
+  transition: all 0.3s;
+  box-shadow: 0 4px 15px rgba(44, 62, 80, 0.3);
+}
+
+.bookButton:hover {
+  background: #1a252f;
+  transform: translateY(-2px);
+}
+
+.saveButton {
+  width: 100%;
+  background: white;
+  color: var(--secondary-color);
+  border: 2px solid #eee;
+  padding: 15px;
+  font-weight: 600;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.saveButton:hover {
+  border-color: var(--secondary-color);
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Gallery Tab */
+.galleryGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.galleryItem {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  aspect-ratio: 1; /* Square aspect ratio for grid uniformity */
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.galleryItem:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  z-index: 2;
+}
+
+.galleryImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.galleryItem:hover .galleryImage {
+  transform: scale(1.1);
+}
+
+.galleryOverlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.galleryItem:hover .galleryOverlay {
+  opacity: 1;
+}
+
+.zoomIcon {
+  color: white;
+  font-size: 2rem;
+  transform: scale(0.8);
+  transition: transform 0.3s ease;
+}
+
+.galleryItem:hover .zoomIcon {
+  transform: scale(1);
+}
+
+/* Modal/Lightbox for Gallery */
+.lightboxOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.95);
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  backdrop-filter: blur(5px);
+  animation: fadeIn 0.3s ease;
+}
+
+.lightboxContent {
+  position: relative;
+  max-width: 90vw;
+  max-height: 90vh;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.lightboxImage {
+  max-width: 100%;
+  max-height: 90vh;
+  object-fit: contain;
+  display: block;
+}
+
+.closeLightbox {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  border: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  font-size: 24px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.closeLightbox:hover {
+  background: rgba(255, 255, 255, 0.25);
+  transform: rotate(90deg);
+}
+
+@media (min-width: 768px) {
+  .galleryGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  /* Make the first item span 2 rows and 2 columns for a feature effect if convenient, 
+     but standard grid is safer for dynamic images */
+}
+
+@media (max-width: 1024px) {
+  .contentGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .container {
+    margin-top: -50px;
+  }
+
+  .title {
+    font-size: 3rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 2.5rem;
+  }
+
+  .heroSection {
+    height: 60vh;
+  }
+
+  .tabNav {
+    overflow-x: auto;
+    white-space: nowrap;
+    padding-bottom: 5px;
+  }
+
+  .galleryGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

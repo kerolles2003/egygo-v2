@@ -1,0 +1,2114 @@
+{
+  "generated": "2025-11-29T10:55:22.764Z",
+  "description": "Data sources and citations for all places in the EGYGO tourism database",
+  "totalPlaces": 234,
+  "sources": [
+    {
+      "place": "Bibliotheca Alexandrina",
+      "slug": "bibliotheca-alexandrina",
+      "province": "Alexandria",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bibliotheca_Alexandrina"
+      ]
+    },
+    {
+      "place": "Qaitbay Citadel",
+      "slug": "qaitbay-citadel",
+      "province": "Alexandria",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Citadel_of_Qaitbay"
+      ]
+    },
+    {
+      "place": "Catacombs of Kom el Shoqafa",
+      "slug": "catacombs-kom-el-shoqafa",
+      "province": "Alexandria",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Catacombs_of_Kom_El_Shoqafa"
+      ]
+    },
+    {
+      "place": "Montaza Palace Gardens",
+      "slug": "montaza-palace",
+      "province": "Alexandria",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Montaza_Palace"
+      ]
+    },
+    {
+      "place": "Alexandria Corniche",
+      "slug": "alexandria-corniche",
+      "province": "Alexandria",
+      "type": "entertainment",
+      "sources": [
+        "https://www.egypt.travel/en/things-to-do/alexandria-corniche"
+      ]
+    },
+    {
+      "place": "Four Seasons Hotel Alexandria",
+      "slug": "four-seasons-alexandria",
+      "province": "Alexandria",
+      "type": "hotels",
+      "sources": [
+        "https://www.fourseasons.com/alexandria/"
+      ]
+    },
+    {
+      "place": "Hilton Alexandria Corniche",
+      "slug": "hilton-alexandria-corniche",
+      "province": "Alexandria",
+      "type": "hotels",
+      "sources": [
+        "https://www.hilton.com/en/hotels/hbeachi-hilton-alexandria-corniche/"
+      ]
+    },
+    {
+      "place": "Steigenberger Cecil Hotel",
+      "slug": "steigenberger-cecil-alexandria",
+      "province": "Alexandria",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cecil_Hotel_(Alexandria)"
+      ]
+    },
+    {
+      "place": "Alexandria Mediterranean Biennale",
+      "slug": "alexandria-biennale",
+      "province": "Alexandria",
+      "type": "events",
+      "sources": [
+        "https://www.alexbiennale.gov.eg/"
+      ]
+    },
+    {
+      "place": "Alexandria International Film Festival",
+      "slug": "alexandria-film-festival",
+      "province": "Alexandria",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alexandria_International_Film_Festival"
+      ]
+    },
+    {
+      "place": "Philae Temple",
+      "slug": "philae-temple",
+      "province": "Aswan",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Philae"
+      ]
+    },
+    {
+      "place": "Abu Simbel Temples",
+      "slug": "abu-simbel",
+      "province": "Aswan",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Abu_Simbel_temples"
+      ]
+    },
+    {
+      "place": "Aswan High Dam",
+      "slug": "aswan-high-dam",
+      "province": "Aswan",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Aswan_Dam"
+      ]
+    },
+    {
+      "place": "Nubian Museum",
+      "slug": "nubian-museum",
+      "province": "Aswan",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nubian_Museum"
+      ]
+    },
+    {
+      "place": "Nile Felucca Sailing",
+      "slug": "felucca-sailing-aswan",
+      "province": "Aswan",
+      "type": "entertainment",
+      "sources": [
+        "https://www.egypt.travel/en/things-to-do/felucca-ride-aswan"
+      ]
+    },
+    {
+      "place": "Nubian Villages Tour",
+      "slug": "nubian-villages",
+      "province": "Aswan",
+      "type": "entertainment",
+      "sources": [
+        "https://www.egypt.travel/en/things-to-do/visit-nubian-village"
+      ]
+    },
+    {
+      "place": "Old Cataract Hotel",
+      "slug": "old-cataract-hotel-aswan",
+      "province": "Aswan",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Old_Cataract_Hotel"
+      ]
+    },
+    {
+      "place": "Movenpick Resort Aswan",
+      "slug": "movenpick-aswan",
+      "province": "Aswan",
+      "type": "hotels",
+      "sources": [
+        "https://www.movenpick.com/en/africa/egypt/aswan/resort-aswan/"
+      ]
+    },
+    {
+      "place": "Abu Simbel Sun Festival",
+      "slug": "abu-simbel-sun-festival",
+      "province": "Aswan",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Abu_Simbel#Sun_festival"
+      ]
+    },
+    {
+      "place": "Aswan International Sculpture Symposium",
+      "slug": "aswan-sculpture-symposium",
+      "province": "Aswan",
+      "type": "events",
+      "sources": [
+        "https://www.aswan-sculpture-symposium.org/"
+      ]
+    },
+    {
+      "place": "Asyut Museum",
+      "slug": "asyut-museum",
+      "province": "Asyut",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Asyut"
+      ]
+    },
+    {
+      "place": "Asyut Rock Tombs",
+      "slug": "asyut-rock-tombs",
+      "province": "Asyut",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Asyut"
+      ]
+    },
+    {
+      "place": "Asyut Nile Corniche",
+      "slug": "asyut-nile-corniche",
+      "province": "Asyut",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Asyut"
+      ]
+    },
+    {
+      "place": "Asyut Barrage and Gardens",
+      "slug": "asyut-barrage",
+      "province": "Asyut",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Assiut_Barrage"
+      ]
+    },
+    {
+      "place": "Badawi Hotel Asyut",
+      "slug": "badawi-hotel-asyut",
+      "province": "Asyut",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Asyut"
+      ]
+    },
+    {
+      "place": "Asyut Hotel",
+      "slug": "asyut-hotel",
+      "province": "Asyut",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Asyut"
+      ]
+    },
+    {
+      "place": "Asyut University Science Festival",
+      "slug": "asyut-university-science-festival",
+      "province": "Asyut",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Assiut_University"
+      ]
+    },
+    {
+      "place": "Asyut Cultural Week",
+      "slug": "asyut-cultural-week",
+      "province": "Asyut",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Asyut_Governorate"
+      ]
+    },
+    {
+      "place": "Rashid National Museum",
+      "slug": "rashid-national-museum",
+      "province": "Beheira",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rosetta,_Egypt"
+      ]
+    },
+    {
+      "place": "Wadi El-Natrun Monasteries",
+      "slug": "wadi-el-natrun-monasteries",
+      "province": "Beheira",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wadi_El_Natrun"
+      ]
+    },
+    {
+      "place": "Lake Edku Nature Reserve",
+      "slug": "lake-edku-nature-reserve",
+      "province": "Beheira",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lake_Edku"
+      ]
+    },
+    {
+      "place": "Damanhour City Park",
+      "slug": "damanhour-city-park",
+      "province": "Beheira",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Damanhur"
+      ]
+    },
+    {
+      "place": "Movenpick Resort Soma Bay",
+      "slug": "movenpick-soma-bay-beheira",
+      "province": "Beheira",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Beheira_Governorate"
+      ]
+    },
+    {
+      "place": "Damanhour Grand Hotel",
+      "slug": "damanhour-grand-hotel",
+      "province": "Beheira",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Damanhur"
+      ]
+    },
+    {
+      "place": "Rashid International Festival",
+      "slug": "rashid-international-festival",
+      "province": "Beheira",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rosetta,_Egypt"
+      ]
+    },
+    {
+      "place": "Beheira Agricultural Fair",
+      "slug": "beheira-agricultural-fair",
+      "province": "Beheira",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Beheira_Governorate"
+      ]
+    },
+    {
+      "place": "Beni Suef Museum",
+      "slug": "beni-suef-museum",
+      "province": "Beni Suef",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Beni_Suef"
+      ]
+    },
+    {
+      "place": "Maidum Pyramid",
+      "slug": "maidum-pyramid",
+      "province": "Beni Suef",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Meidum"
+      ]
+    },
+    {
+      "place": "Beni Suef Nile Corniche",
+      "slug": "beni-suef-corniche",
+      "province": "Beni Suef",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Beni_Suef"
+      ]
+    },
+    {
+      "place": "Beni Suef Public Garden",
+      "slug": "beni-suef-public-garden",
+      "province": "Beni Suef",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Beni_Suef"
+      ]
+    },
+    {
+      "place": "Semouha Hotel Beni Suef",
+      "slug": "semouha-hotel-beni-suef",
+      "province": "Beni Suef",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Beni_Suef"
+      ]
+    },
+    {
+      "place": "Nile Valley Hotel",
+      "slug": "nile-valley-hotel-beni-suef",
+      "province": "Beni Suef",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Beni_Suef"
+      ]
+    },
+    {
+      "place": "Beni Suef Heritage Festival",
+      "slug": "beni-suef-heritage-festival",
+      "province": "Beni Suef",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Beni_Suef_Governorate"
+      ]
+    },
+    {
+      "place": "Beni Suef University Science Fair",
+      "slug": "beni-suef-university-science-fair",
+      "province": "Beni Suef",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Beni-Suef_University"
+      ]
+    },
+    {
+      "place": "Egyptian Museum",
+      "slug": "egyptian-museum-cairo",
+      "province": "Cairo",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Egyptian_Museum"
+      ]
+    },
+    {
+      "place": "Khan el-Khalili Bazaar",
+      "slug": "khan-el-khalili",
+      "province": "Cairo",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Khan_el-Khalili"
+      ]
+    },
+    {
+      "place": "Citadel of Saladin",
+      "slug": "citadel-saladin",
+      "province": "Cairo",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cairo_Citadel"
+      ]
+    },
+    {
+      "place": "Al-Azhar Mosque",
+      "slug": "al-azhar-mosque",
+      "province": "Cairo",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Azhar_Mosque"
+      ]
+    },
+    {
+      "place": "Cairo Tower",
+      "slug": "cairo-tower",
+      "province": "Cairo",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cairo_Tower"
+      ]
+    },
+    {
+      "place": "Al-Azhar Park",
+      "slug": "al-azhar-park",
+      "province": "Cairo",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Azhar_Park"
+      ]
+    },
+    {
+      "place": "Four Seasons Hotel Cairo at Nile Plaza",
+      "slug": "four-seasons-nile-plaza",
+      "province": "Cairo",
+      "type": "hotels",
+      "sources": [
+        "https://www.fourseasons.com/cairogp/"
+      ]
+    },
+    {
+      "place": "Kempinski Nile Hotel",
+      "slug": "kempinski-nile-hotel",
+      "province": "Cairo",
+      "type": "hotels",
+      "sources": [
+        "https://www.kempinski.com/en/cairo/nile-hotel"
+      ]
+    },
+    {
+      "place": "Cairo International Film Festival",
+      "slug": "cairo-film-festival",
+      "province": "Cairo",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cairo_International_Film_Festival"
+      ]
+    },
+    {
+      "place": "Cairo Jazz Festival",
+      "slug": "cairo-jazz-festival",
+      "province": "Cairo",
+      "type": "events",
+      "sources": [
+        "https://cairojazzfestival.com/"
+      ]
+    },
+    {
+      "place": "Mansoura National Museum",
+      "slug": "mansoura-national-museum",
+      "province": "Dakahlia",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mansoura,_Egypt"
+      ]
+    },
+    {
+      "place": "Shinnawi Mosque",
+      "slug": "shinnawi-mosque",
+      "province": "Dakahlia",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mansoura,_Egypt"
+      ]
+    },
+    {
+      "place": "Mansoura Green Park",
+      "slug": "mansoura-green-park",
+      "province": "Dakahlia",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mansoura,_Egypt"
+      ]
+    },
+    {
+      "place": "Nile Corniche Promenade",
+      "slug": "nile-corniche-promenade",
+      "province": "Dakahlia",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mansoura,_Egypt"
+      ]
+    },
+    {
+      "place": "Cleopatra Hotel Mansoura",
+      "slug": "cleopatra-hotel-mansoura",
+      "province": "Dakahlia",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mansoura,_Egypt"
+      ]
+    },
+    {
+      "place": "Mansoura University Cultural Festival",
+      "slug": "mansoura-university-cultural-festival",
+      "province": "Dakahlia",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mansoura_University"
+      ]
+    },
+    {
+      "place": "Dakahlia Agricultural Exhibition",
+      "slug": "dakahlia-agricultural-exhibition",
+      "province": "Dakahlia",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dakahlia_Governorate"
+      ]
+    },
+    {
+      "place": "Damietta National Museum",
+      "slug": "damietta-national-museum",
+      "province": "Damietta",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Damietta"
+      ]
+    },
+    {
+      "place": "Amr Ibn Al-Aas Mosque",
+      "slug": "amr-ibn-al-aas-mosque-damietta",
+      "province": "Damietta",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Damietta"
+      ]
+    },
+    {
+      "place": "Damietta Corniche and Beach",
+      "slug": "damietta-corniche-beach",
+      "province": "Damietta",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Damietta"
+      ]
+    },
+    {
+      "place": "Ras El Bar Resort Area",
+      "slug": "ras-el-bar-resort",
+      "province": "Damietta",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ras_El_Bar"
+      ]
+    },
+    {
+      "place": "Damietta Furniture Market and Showrooms",
+      "slug": "damietta-furniture-market",
+      "province": "Damietta",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Damietta"
+      ]
+    },
+    {
+      "place": "Lamar Resort Ras El Bar",
+      "slug": "lamar-resort-ras-el-bar",
+      "province": "Damietta",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ras_El_Bar"
+      ]
+    },
+    {
+      "place": "Damietta Palace Hotel",
+      "slug": "damietta-palace-hotel",
+      "province": "Damietta",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Damietta"
+      ]
+    },
+    {
+      "place": "Damietta International Furniture Fair",
+      "slug": "damietta-furniture-fair",
+      "province": "Damietta",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Damietta"
+      ]
+    },
+    {
+      "place": "Ras El Bar Summer Festival",
+      "slug": "ras-el-bar-summer-festival",
+      "province": "Damietta",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ras_El_Bar"
+      ]
+    },
+    {
+      "place": "Fayoum Waterwheels",
+      "slug": "fayoum-waterwheels",
+      "province": "Fayoum",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fayoum"
+      ]
+    },
+    {
+      "place": "Wadi El Rayan Protected Area",
+      "slug": "wadi-el-rayan",
+      "province": "Fayoum",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wadi_El_Rayan"
+      ]
+    },
+    {
+      "place": "Wadi El Hitan (Whale Valley)",
+      "slug": "wadi-el-hitan",
+      "province": "Fayoum",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wadi_Al-Hitan"
+      ]
+    },
+    {
+      "place": "Lake Qarun",
+      "slug": "lake-qarun",
+      "province": "Fayoum",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lake_Moeris"
+      ]
+    },
+    {
+      "place": "Tunis Village",
+      "slug": "tunis-village-fayoum",
+      "province": "Fayoum",
+      "type": "entertainment",
+      "sources": [
+        "https://www.egypt.travel/en/things-to-do/tunis-village"
+      ]
+    },
+    {
+      "place": "Zad El Mosafer Eco-Lodge",
+      "slug": "zad-el-mosafer",
+      "province": "Fayoum",
+      "type": "hotels",
+      "sources": [
+        "https://www.zadelmosafer.com/"
+      ]
+    },
+    {
+      "place": "Pyramid of Amenemhat III (Hawara)",
+      "slug": "hawara-pyramid",
+      "province": "Fayoum",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hawara"
+      ]
+    },
+    {
+      "place": "Qasr Qarun Temple",
+      "slug": "qasr-qarun",
+      "province": "Fayoum",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Qasr_Qarun"
+      ]
+    },
+    {
+      "place": "Fayoum Art Center",
+      "slug": "fayoum-art-center",
+      "province": "Fayoum",
+      "type": "events",
+      "sources": [
+        "https://www.egypt.travel/en/destinations/fayoum"
+      ]
+    },
+    {
+      "place": "Fayoum Pottery Festival",
+      "slug": "fayoum-pottery-festival",
+      "province": "Fayoum",
+      "type": "events",
+      "sources": [
+        "https://www.fayoumpotteryfestival.org/"
+      ]
+    },
+    {
+      "place": "Tanta Museum",
+      "slug": "tanta-museum",
+      "province": "Gharbia",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tanta"
+      ]
+    },
+    {
+      "place": "Ahmed El-Badawi Mosque",
+      "slug": "ahmed-el-badawi-mosque",
+      "province": "Gharbia",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sayyid_Ahmad_al-Badawi"
+      ]
+    },
+    {
+      "place": "Tanta University Botanical Gardens",
+      "slug": "tanta-university-botanical-gardens",
+      "province": "Gharbia",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tanta_University"
+      ]
+    },
+    {
+      "place": "Sanabel Mall Tanta",
+      "slug": "sanabel-mall-tanta",
+      "province": "Gharbia",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tanta"
+      ]
+    },
+    {
+      "place": "Arafa Hotel Tanta",
+      "slug": "arafa-hotel-tanta",
+      "province": "Gharbia",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tanta"
+      ]
+    },
+    {
+      "place": "Green House Hotel Tanta",
+      "slug": "green-house-hotel-tanta",
+      "province": "Gharbia",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tanta"
+      ]
+    },
+    {
+      "place": "Moulid of Ahmed El-Badawi",
+      "slug": "moulid-ahmed-el-badawi",
+      "province": "Gharbia",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mawlid"
+      ]
+    },
+    {
+      "place": "Gharbia Cotton Festival",
+      "slug": "gharbia-cotton-festival",
+      "province": "Gharbia",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gharbia_Governorate"
+      ]
+    },
+    {
+      "place": "Great Pyramid of Giza (Khufu)",
+      "slug": "great-pyramid-giza",
+      "province": "Giza",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+        "https://commons.wikimedia.org/wiki/Category:Great_Pyramid_of_Giza"
+      ]
+    },
+    {
+      "place": "Great Sphinx of Giza",
+      "slug": "great-sphinx-giza",
+      "province": "Giza",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza"
+      ]
+    },
+    {
+      "place": "Pyramid of Khafre",
+      "slug": "pyramid-khafre",
+      "province": "Giza",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pyramid_of_Khafre"
+      ]
+    },
+    {
+      "place": "Pyramid of Menkaure",
+      "slug": "pyramid-menkaure",
+      "province": "Giza",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pyramid_of_Menkaure"
+      ]
+    },
+    {
+      "place": "Pharaonic Village",
+      "slug": "pharaonic-village",
+      "province": "Giza",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pharaonic_Village"
+      ]
+    },
+    {
+      "place": "Dream Park",
+      "slug": "dream-park-giza",
+      "province": "Giza",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dream_Park"
+      ]
+    },
+    {
+      "place": "Mena House Hotel",
+      "slug": "mena-house-hotel",
+      "province": "Giza",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mena_House"
+      ]
+    },
+    {
+      "place": "Steigenberger Pyramids Cairo",
+      "slug": "steigenberger-pyramids",
+      "province": "Giza",
+      "type": "hotels",
+      "sources": [
+        "https://www.steigenberger.com/hotels/all-hotels/egypt/cairo/steigenberger-hotel-and-nelson-village-cairo"
+      ]
+    },
+    {
+      "place": "Sound and Light Show at the Pyramids",
+      "slug": "sound-light-pyramids",
+      "province": "Giza",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sound_and_light_show"
+      ]
+    },
+    {
+      "place": "Giza Plateau Archaeological Tours",
+      "slug": "giza-plateau-tours",
+      "province": "Giza",
+      "type": "events",
+      "sources": [
+        "https://www.egypt.travel/en/things-to-do/giza-plateau"
+      ]
+    },
+    {
+      "place": "Ismailia Museum",
+      "slug": "ismailia-museum",
+      "province": "Ismailia",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ismailia_Museum"
+      ]
+    },
+    {
+      "place": "De Lesseps House",
+      "slug": "de-lesseps-house",
+      "province": "Ismailia",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ferdinand_de_Lesseps"
+      ]
+    },
+    {
+      "place": "Lake Timsah Waterfront",
+      "slug": "lake-timsah-waterfront",
+      "province": "Ismailia",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lake_Timsah"
+      ]
+    },
+    {
+      "place": "Ismailia Sports Club",
+      "slug": "ismailia-sports-club",
+      "province": "Ismailia",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ismaily_SC"
+      ]
+    },
+    {
+      "place": "Mercure Ismailia Forsan Island",
+      "slug": "mercure-ismailia-forsan-island",
+      "province": "Ismailia",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ismailia"
+      ]
+    },
+    {
+      "place": "Nefertari Hotel Ismailia",
+      "slug": "nefertari-hotel-ismailia",
+      "province": "Ismailia",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ismailia"
+      ]
+    },
+    {
+      "place": "Ismailia International Film Festival",
+      "slug": "ismailia-film-festival",
+      "province": "Ismailia",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ismailia_International_Film_Festival"
+      ]
+    },
+    {
+      "place": "Suez Canal Crossing Day",
+      "slug": "suez-canal-crossing-day",
+      "province": "Ismailia",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Crossing_of_the_Suez_Canal"
+      ]
+    },
+    {
+      "place": "Sakha Archaeological Site",
+      "slug": "sakha-archaeological-site",
+      "province": "Kafr El Sheikh",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Xois"
+      ]
+    },
+    {
+      "place": "Kafr El Sheikh Museum",
+      "slug": "kafr-el-sheikh-museum",
+      "province": "Kafr El Sheikh",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kafr_el-Sheikh"
+      ]
+    },
+    {
+      "place": "Burullus Lake Nature Reserve",
+      "slug": "burullus-lake-nature-reserve",
+      "province": "Kafr El Sheikh",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lake_Burullus"
+      ]
+    },
+    {
+      "place": "Kafr El Sheikh Family Park",
+      "slug": "kafr-el-sheikh-family-park",
+      "province": "Kafr El Sheikh",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kafr_el-Sheikh"
+      ]
+    },
+    {
+      "place": "Green Land Resort Baltim",
+      "slug": "green-land-resort-baltim",
+      "province": "Kafr El Sheikh",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Baltim"
+      ]
+    },
+    {
+      "place": "Kafr El Sheikh Plaza Hotel",
+      "slug": "kafr-el-sheikh-plaza-hotel",
+      "province": "Kafr El Sheikh",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kafr_el-Sheikh"
+      ]
+    },
+    {
+      "place": "Kafr El Sheikh Heritage Festival",
+      "slug": "kafr-el-sheikh-heritage-festival",
+      "province": "Kafr El Sheikh",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kafr_el-Sheikh_Governorate"
+      ]
+    },
+    {
+      "place": "Burullus Environmental Day",
+      "slug": "burullus-environmental-day",
+      "province": "Kafr El Sheikh",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lake_Burullus"
+      ]
+    },
+    {
+      "place": "Karnak Temple Complex",
+      "slug": "karnak-temple",
+      "province": "Luxor",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Karnak"
+      ]
+    },
+    {
+      "place": "Luxor Temple",
+      "slug": "luxor-temple",
+      "province": "Luxor",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Luxor_Temple"
+      ]
+    },
+    {
+      "place": "Valley of the Kings",
+      "slug": "valley-of-kings",
+      "province": "Luxor",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Valley_of_the_Kings"
+      ]
+    },
+    {
+      "place": "Temple of Hatshepsut",
+      "slug": "temple-hatshepsut",
+      "province": "Luxor",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mortuary_Temple_of_Hatshepsut"
+      ]
+    },
+    {
+      "place": "Hot Air Balloon Rides Luxor",
+      "slug": "hot-air-balloon-luxor",
+      "province": "Luxor",
+      "type": "entertainment",
+      "sources": [
+        "https://www.egypt.travel/en/things-to-do/luxor-hot-air-balloon"
+      ]
+    },
+    {
+      "place": "Luxor Museum",
+      "slug": "luxor-museum",
+      "province": "Luxor",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Luxor_Museum"
+      ]
+    },
+    {
+      "place": "Sofitel Winter Palace Luxor",
+      "slug": "winter-palace-luxor",
+      "province": "Luxor",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Winter_Palace_Hotel,_Luxor"
+      ]
+    },
+    {
+      "place": "Hilton Luxor Resort & Spa",
+      "slug": "hilton-luxor",
+      "province": "Luxor",
+      "type": "hotels",
+      "sources": [
+        "https://www.hilton.com/en/hotels/luxhitw-hilton-luxor-resort-and-spa/"
+      ]
+    },
+    {
+      "place": "Luxor Sound and Light Show",
+      "slug": "sound-light-karnak",
+      "province": "Luxor",
+      "type": "events",
+      "sources": [
+        "https://www.soundandlight.show/karnak/"
+      ]
+    },
+    {
+      "place": "Luxor African Film Festival",
+      "slug": "luxor-african-film-festival",
+      "province": "Luxor",
+      "type": "events",
+      "sources": [
+        "https://www.luxorfilmfestival.com/"
+      ]
+    },
+    {
+      "place": "Rommel Museum (Military Museum)",
+      "slug": "rommel-museum",
+      "province": "Matrouh",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rommel_Museum"
+      ]
+    },
+    {
+      "place": "Siwa Oasis - Temple of the Oracle",
+      "slug": "siwa-temple-oracle",
+      "province": "Matrouh",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Siwa_Oasis"
+      ]
+    },
+    {
+      "place": "Marsa Matrouh Beach and Corniche",
+      "slug": "marsa-matrouh-beach",
+      "province": "Matrouh",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Marsa_Matruh"
+      ]
+    },
+    {
+      "place": "Siwa Oasis - Cleopatra's Bath and Salt Lakes",
+      "slug": "siwa-cleopatra-bath",
+      "province": "Matrouh",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Siwa_Oasis"
+      ]
+    },
+    {
+      "place": "Jaz Almaza Bay Resort",
+      "slug": "jaz-almaza-bay-resort",
+      "province": "Matrouh",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Matrouh_Governorate"
+      ]
+    },
+    {
+      "place": "Beau Site Hotel Marsa Matrouh",
+      "slug": "beau-site-hotel-matrouh",
+      "province": "Matrouh",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Marsa_Matruh"
+      ]
+    },
+    {
+      "place": "El Alamein Commemoration Day",
+      "slug": "el-alamein-commemoration",
+      "province": "Matrouh",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Second_Battle_of_El_Alamein"
+      ]
+    },
+    {
+      "place": "Siwa Dates Festival",
+      "slug": "siwa-dates-festival",
+      "province": "Matrouh",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Siwa_Oasis"
+      ]
+    },
+    {
+      "place": "Tuna El-Gebel Necropolis",
+      "slug": "tuna-el-gebel-necropolis",
+      "province": "Minya",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tuna_el-Gebel"
+      ]
+    },
+    {
+      "place": "Beni Hassan Tombs",
+      "slug": "beni-hassan-tombs",
+      "province": "Minya",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Beni_Hasan"
+      ]
+    },
+    {
+      "place": "Minya Corniche and Nile Park",
+      "slug": "minya-corniche-nile-park",
+      "province": "Minya",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Minya,_Egypt"
+      ]
+    },
+    {
+      "place": "Minya Mall and Entertainment Center",
+      "slug": "minya-mall",
+      "province": "Minya",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Minya,_Egypt"
+      ]
+    },
+    {
+      "place": "Aton Hotel Minya",
+      "slug": "aton-hotel-minya",
+      "province": "Minya",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Minya,_Egypt"
+      ]
+    },
+    {
+      "place": "Nefertiti Hotel Minya",
+      "slug": "nefertiti-hotel-minya",
+      "province": "Minya",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Minya,_Egypt"
+      ]
+    },
+    {
+      "place": "Minya Cultural Festival",
+      "slug": "minya-cultural-festival",
+      "province": "Minya",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Minya_Governorate"
+      ]
+    },
+    {
+      "place": "Minya Agricultural Exhibition",
+      "slug": "minya-agricultural-exhibition",
+      "province": "Minya",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Minya_Governorate"
+      ]
+    },
+    {
+      "place": "Shibin El Kom Archaeological Museum",
+      "slug": "shibin-el-kom-museum",
+      "province": "Monufia",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shibin_El_Kom"
+      ]
+    },
+    {
+      "place": "Merimde Beni Salama",
+      "slug": "merimde-beni-salama",
+      "province": "Monufia",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Merimde"
+      ]
+    },
+    {
+      "place": "Sadat City Gardens and Park",
+      "slug": "sadat-city-gardens",
+      "province": "Monufia",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sadat_City"
+      ]
+    },
+    {
+      "place": "Monufia Entertainment Complex",
+      "slug": "monufia-entertainment-complex",
+      "province": "Monufia",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Monufia_Governorate"
+      ]
+    },
+    {
+      "place": "Hilton Pyramids Golf Resort",
+      "slug": "hilton-pyramids-golf-monufia",
+      "province": "Monufia",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Monufia_Governorate"
+      ]
+    },
+    {
+      "place": "Monufia Palace Hotel",
+      "slug": "monufia-palace-hotel",
+      "province": "Monufia",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shibin_El_Kom"
+      ]
+    },
+    {
+      "place": "Sadat City Industrial Fair",
+      "slug": "sadat-city-industrial-fair",
+      "province": "Monufia",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sadat_City"
+      ]
+    },
+    {
+      "place": "Monufia Youth Festival",
+      "slug": "monufia-youth-festival",
+      "province": "Monufia",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Monufia_Governorate"
+      ]
+    },
+    {
+      "place": "Kharga Oasis Museum",
+      "slug": "kharga-oasis-museum",
+      "province": "New Valley",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kharga_Oasis"
+      ]
+    },
+    {
+      "place": "Temple of Hibis",
+      "slug": "temple-of-hibis",
+      "province": "New Valley",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Temple_of_Hibis"
+      ]
+    },
+    {
+      "place": "Al-Bagawat Necropolis",
+      "slug": "al-bagawat-necropolis",
+      "province": "New Valley",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Necropolis_of_el-Bagawat"
+      ]
+    },
+    {
+      "place": "Dakhla Oasis Hot Springs",
+      "slug": "dakhla-hot-springs",
+      "province": "New Valley",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dakhla_Oasis"
+      ]
+    },
+    {
+      "place": "White Desert National Park",
+      "slug": "white-desert-national-park",
+      "province": "New Valley",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/White_Desert_National_Park"
+      ]
+    },
+    {
+      "place": "Pioneers Hotel Kharga",
+      "slug": "pioneers-hotel-kharga",
+      "province": "New Valley",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kharga_Oasis"
+      ]
+    },
+    {
+      "place": "Desert Lodge Dakhla",
+      "slug": "desert-lodge-dakhla",
+      "province": "New Valley",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dakhla_Oasis"
+      ]
+    },
+    {
+      "place": "New Valley Cultural Festival",
+      "slug": "new-valley-cultural-festival",
+      "province": "New Valley",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/New_Valley_Governorate"
+      ]
+    },
+    {
+      "place": "Desert Safari Rally",
+      "slug": "desert-safari-rally",
+      "province": "New Valley",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/New_Valley_Governorate"
+      ]
+    },
+    {
+      "place": "Pelusium Archaeological Site",
+      "slug": "pelusium-archaeological-site",
+      "province": "North Sinai",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pelusium"
+      ]
+    },
+    {
+      "place": "North Sinai Museum",
+      "slug": "north-sinai-museum",
+      "province": "North Sinai",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/El_Arish"
+      ]
+    },
+    {
+      "place": "El Arish Beach and Corniche",
+      "slug": "el-arish-beach",
+      "province": "North Sinai",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/El_Arish"
+      ]
+    },
+    {
+      "place": "Zaranik Protected Area",
+      "slug": "zaranik-protected-area",
+      "province": "North Sinai",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Zaranik_Protectorate"
+      ]
+    },
+    {
+      "place": "Semiramis Hotel El Arish",
+      "slug": "semiramis-hotel-el-arish",
+      "province": "North Sinai",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/El_Arish"
+      ]
+    },
+    {
+      "place": "Sinai Sun Hotel",
+      "slug": "sinai-sun-hotel",
+      "province": "North Sinai",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/North_Sinai_Governorate"
+      ]
+    },
+    {
+      "place": "Sinai Liberation Day Celebration",
+      "slug": "sinai-liberation-day",
+      "province": "North Sinai",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sinai_Peninsula"
+      ]
+    },
+    {
+      "place": "Bedouin Heritage Festival",
+      "slug": "bedouin-heritage-festival",
+      "province": "North Sinai",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bedouin"
+      ]
+    },
+    {
+      "place": "Port Said National Museum",
+      "slug": "port-said-national-museum",
+      "province": "Port Said",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Port_Said"
+      ]
+    },
+    {
+      "place": "Port Said Military Museum",
+      "slug": "port-said-military-museum",
+      "province": "Port Said",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Port_Said"
+      ]
+    },
+    {
+      "place": "Port Said Lighthouse and Waterfront",
+      "slug": "port-said-lighthouse",
+      "province": "Port Said",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Port_Said"
+      ]
+    },
+    {
+      "place": "Port Said Beach and Corniche",
+      "slug": "port-said-beach-corniche",
+      "province": "Port Said",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Port_Said"
+      ]
+    },
+    {
+      "place": "Helnan Port Said Hotel",
+      "slug": "helnan-port-said-hotel",
+      "province": "Port Said",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Port_Said"
+      ]
+    },
+    {
+      "place": "Holiday Inn Port Said",
+      "slug": "holiday-inn-port-said",
+      "province": "Port Said",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Port_Said"
+      ]
+    },
+    {
+      "place": "Port Said National Day Celebration",
+      "slug": "port-said-national-day",
+      "province": "Port Said",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Port_Said"
+      ]
+    },
+    {
+      "place": "Port Said International Folklore Festival",
+      "slug": "port-said-folklore-festival",
+      "province": "Port Said",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Port_Said"
+      ]
+    },
+    {
+      "place": "Athribis Archaeological Site",
+      "slug": "athribis-archaeological-site",
+      "province": "Qalyubia",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Athribis_(Lower_Egypt)"
+      ]
+    },
+    {
+      "place": "Benha Museum",
+      "slug": "benha-museum",
+      "province": "Qalyubia",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Benha"
+      ]
+    },
+    {
+      "place": "Qanater Al-Khayreya",
+      "slug": "qanater-al-khayreya",
+      "province": "Qalyubia",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Delta_Barrage"
+      ]
+    },
+    {
+      "place": "Shibin El Qanater Gardens",
+      "slug": "shibin-el-qanater-gardens",
+      "province": "Qalyubia",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shibin_El_Qanater"
+      ]
+    },
+    {
+      "place": "Sonesta Hotel Cairo",
+      "slug": "sonesta-hotel-cairo-qalyubia",
+      "province": "Qalyubia",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Qalyubia_Governorate"
+      ]
+    },
+    {
+      "place": "Benha Plaza Hotel",
+      "slug": "benha-plaza-hotel",
+      "province": "Qalyubia",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Benha"
+      ]
+    },
+    {
+      "place": "Qalyubia Spring Flower Festival",
+      "slug": "qalyubia-spring-flower-festival",
+      "province": "Qalyubia",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Qalyubia_Governorate"
+      ]
+    },
+    {
+      "place": "Benha University Science Fair",
+      "slug": "benha-university-science-fair",
+      "province": "Qalyubia",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Benha_University"
+      ]
+    },
+    {
+      "place": "Dendera Temple Complex",
+      "slug": "dendera-temple-complex",
+      "province": "Qena",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dendera_Temple_complex"
+      ]
+    },
+    {
+      "place": "Qena Museum",
+      "slug": "qena-museum",
+      "province": "Qena",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Qena"
+      ]
+    },
+    {
+      "place": "Qena Nile Corniche",
+      "slug": "qena-nile-corniche",
+      "province": "Qena",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Qena"
+      ]
+    },
+    {
+      "place": "Qena Family Entertainment Park",
+      "slug": "qena-family-park",
+      "province": "Qena",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Qena_Governorate"
+      ]
+    },
+    {
+      "place": "Basma Hotel Qena",
+      "slug": "basma-hotel-qena",
+      "province": "Qena",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Qena"
+      ]
+    },
+    {
+      "place": "New Palace Hotel Qena",
+      "slug": "new-palace-hotel-qena",
+      "province": "Qena",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Qena"
+      ]
+    },
+    {
+      "place": "Dendera Heritage Festival",
+      "slug": "dendera-heritage-festival",
+      "province": "Qena",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dendera_Temple_complex"
+      ]
+    },
+    {
+      "place": "Qena Sports Tournament",
+      "slug": "qena-sports-tournament",
+      "province": "Qena",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Qena_Governorate"
+      ]
+    },
+    {
+      "place": "Hurghada Grand Aquarium",
+      "slug": "hurghada-aquarium",
+      "province": "Red Sea",
+      "type": "entertainment",
+      "sources": [
+        "https://www.hurghadagrandaquarium.com/"
+      ]
+    },
+    {
+      "place": "Giftun Islands",
+      "slug": "giftun-islands",
+      "province": "Red Sea",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Giftun_Island"
+      ]
+    },
+    {
+      "place": "Mons Claudianus Roman Quarry",
+      "slug": "mons-claudianus",
+      "province": "Red Sea",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mons_Claudianus"
+      ]
+    },
+    {
+      "place": "Diving and Snorkeling Sites",
+      "slug": "red-sea-diving",
+      "province": "Red Sea",
+      "type": "entertainment",
+      "sources": [
+        "https://www.egypt.travel/en/things-to-do/diving-red-sea"
+      ]
+    },
+    {
+      "place": "Steigenberger Al Dau Beach Hotel",
+      "slug": "steigenberger-al-dau",
+      "province": "Red Sea",
+      "type": "hotels",
+      "sources": [
+        "https://www.steigenberger.com/hotels/all-hotels/egypt/hurghada/steigenberger-al-dau-beach-hotel"
+      ]
+    },
+    {
+      "place": "Kempinski Hotel Soma Bay",
+      "slug": "kempinski-soma-bay",
+      "province": "Red Sea",
+      "type": "hotels",
+      "sources": [
+        "https://www.kempinski.com/en/soma-bay/hotel-soma-bay"
+      ]
+    },
+    {
+      "place": "Makadi Bay Resort Hotels",
+      "slug": "makadi-bay-resorts",
+      "province": "Red Sea",
+      "type": "hotels",
+      "sources": [
+        "https://www.egypt.travel/en/accommodation/makadi-bay-resorts"
+      ]
+    },
+    {
+      "place": "Red Sea Kitesurfing Championship",
+      "slug": "red-sea-kitesurfing",
+      "province": "Red Sea",
+      "type": "events",
+      "sources": [
+        "https://www.redsea-kitesurfing.com/"
+      ]
+    },
+    {
+      "place": "El Gouna Film Festival",
+      "slug": "el-gouna-film-festival",
+      "province": "Red Sea",
+      "type": "events",
+      "sources": [
+        "https://elgounafilmfestival.com/"
+      ]
+    },
+    {
+      "place": "Hurghada Marina Boulevard",
+      "slug": "hurghada-marina",
+      "province": "Red Sea",
+      "type": "entertainment",
+      "sources": [
+        "https://www.egypt.travel/en/things-to-do/hurghada-marina"
+      ]
+    },
+    {
+      "place": "Tell el-Maskhuta Archaeological Site",
+      "slug": "tell-el-maskhuta",
+      "province": "Sharqia",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pithom"
+      ]
+    },
+    {
+      "place": "Zagazig Museum",
+      "slug": "zagazig-museum",
+      "province": "Sharqia",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Zagazig"
+      ]
+    },
+    {
+      "place": "Zagazig Zoo and Gardens",
+      "slug": "zagazig-zoo",
+      "province": "Sharqia",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Zagazig"
+      ]
+    },
+    {
+      "place": "Harraz Mall and Entertainment Center",
+      "slug": "harraz-mall",
+      "province": "Sharqia",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Zagazig"
+      ]
+    },
+    {
+      "place": "Tolip Al Salam Hotel",
+      "slug": "tolip-al-salam-hotel",
+      "province": "Sharqia",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Zagazig"
+      ]
+    },
+    {
+      "place": "Bubastis Hotel",
+      "slug": "bubastis-hotel",
+      "province": "Sharqia",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Zagazig"
+      ]
+    },
+    {
+      "place": "Sharqia International Festival",
+      "slug": "sharqia-international-festival",
+      "province": "Sharqia",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sharqia_Governorate"
+      ]
+    },
+    {
+      "place": "Ahmed Orabi Memorial Day",
+      "slug": "ahmed-orabi-memorial-day",
+      "province": "Sharqia",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ahmed_Orabi"
+      ]
+    },
+    {
+      "place": "Sohag National Museum",
+      "slug": "sohag-national-museum",
+      "province": "Sohag",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sohag"
+      ]
+    },
+    {
+      "place": "White Monastery (Deir Anba Shenouda)",
+      "slug": "white-monastery",
+      "province": "Sohag",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/White_Monastery"
+      ]
+    },
+    {
+      "place": "Red Monastery (Deir Anba Bishay)",
+      "slug": "red-monastery",
+      "province": "Sohag",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Red_Monastery"
+      ]
+    },
+    {
+      "place": "Sohag Nile Corniche and Gardens",
+      "slug": "sohag-nile-corniche",
+      "province": "Sohag",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sohag"
+      ]
+    },
+    {
+      "place": "Akhmim Cultural Center",
+      "slug": "akhmim-cultural-center",
+      "province": "Sohag",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Akhmim"
+      ]
+    },
+    {
+      "place": "Panorama Sohag Hotel",
+      "slug": "panorama-sohag-hotel",
+      "province": "Sohag",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sohag"
+      ]
+    },
+    {
+      "place": "Al Salam Hotel Sohag",
+      "slug": "al-salam-hotel-sohag",
+      "province": "Sohag",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sohag"
+      ]
+    },
+    {
+      "place": "Sohag International Book Fair",
+      "slug": "sohag-book-fair",
+      "province": "Sohag",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sohag_Governorate"
+      ]
+    },
+    {
+      "place": "Monastery Pilgrimage Week",
+      "slug": "monastery-pilgrimage-week",
+      "province": "Sohag",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/White_Monastery"
+      ]
+    },
+    {
+      "place": "Saint Catherine's Monastery",
+      "slug": "saint-catherines-monastery",
+      "province": "South Sinai",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery"
+      ]
+    },
+    {
+      "place": "Mount Sinai (Jebel Musa)",
+      "slug": "mount-sinai",
+      "province": "South Sinai",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mount_Sinai"
+      ]
+    },
+    {
+      "place": "Ras Mohammed National Park",
+      "slug": "ras-mohammed",
+      "province": "South Sinai",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ras_Mohammed"
+      ]
+    },
+    {
+      "place": "Na'ama Bay",
+      "slug": "naama-bay",
+      "province": "South Sinai",
+      "type": "entertainment",
+      "sources": [
+        "https://www.egypt.travel/en/destinations/sharm-el-sheikh/naama-bay"
+      ]
+    },
+    {
+      "place": "Blue Hole Dahab",
+      "slug": "blue-hole-dahab",
+      "province": "South Sinai",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Blue_Hole_(Red_Sea)"
+      ]
+    },
+    {
+      "place": "Colored Canyon",
+      "slug": "colored-canyon-sinai",
+      "province": "South Sinai",
+      "type": "entertainment",
+      "sources": [
+        "https://www.egypt.travel/en/things-to-do/colored-canyon"
+      ]
+    },
+    {
+      "place": "Four Seasons Resort Sharm El Sheikh",
+      "slug": "four-seasons-sharm",
+      "province": "South Sinai",
+      "type": "hotels",
+      "sources": [
+        "https://www.fourseasons.com/sharmelsheikh/"
+      ]
+    },
+    {
+      "place": "Rixos Premium Seagate",
+      "slug": "rixos-seagate-sharm",
+      "province": "South Sinai",
+      "type": "hotels",
+      "sources": [
+        "https://www.rixos.com/en/hotels/premium-seagate"
+      ]
+    },
+    {
+      "place": "Sharm El Sheikh International Film Festival",
+      "slug": "sharm-film-festival",
+      "province": "South Sinai",
+      "type": "events",
+      "sources": [
+        "https://www.sharmfilmfestival.org/"
+      ]
+    },
+    {
+      "place": "Camel Festival South Sinai",
+      "slug": "sinai-camel-festival",
+      "province": "South Sinai",
+      "type": "events",
+      "sources": [
+        "https://www.sinaicamelfestival.org/"
+      ]
+    },
+    {
+      "place": "Suez National Museum",
+      "slug": "suez-national-museum",
+      "province": "Suez",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Suez"
+      ]
+    },
+    {
+      "place": "Ain Sokhna Beach",
+      "slug": "ain-sokhna-beach",
+      "province": "Suez",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ain_Sukhna"
+      ]
+    },
+    {
+      "place": "Suez Canal Authority Building",
+      "slug": "suez-canal-authority-building",
+      "province": "Suez",
+      "type": "archaeological",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Suez_Canal_Authority"
+      ]
+    },
+    {
+      "place": "Green Plaza Suez",
+      "slug": "green-plaza-suez",
+      "province": "Suez",
+      "type": "entertainment",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Suez"
+      ]
+    },
+    {
+      "place": "Jaz Little Venice Resort Ain Sokhna",
+      "slug": "jaz-little-venice-ain-sokhna",
+      "province": "Suez",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ain_Sukhna"
+      ]
+    },
+    {
+      "place": "Suez Plaza Hotel",
+      "slug": "suez-plaza-hotel",
+      "province": "Suez",
+      "type": "hotels",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Suez"
+      ]
+    },
+    {
+      "place": "Suez Liberation Day",
+      "slug": "suez-liberation-day",
+      "province": "Suez",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Suez"
+      ]
+    },
+    {
+      "place": "Ain Sokhna Water Sports Festival",
+      "slug": "ain-sokhna-water-sports-festival",
+      "province": "Suez",
+      "type": "events",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ain_Sukhna"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Kharga Oasis Museum",
+    "slug": "kharga-oasis-museum",
+    "type": "archaeological",
+    "description": "The Kharga Oasis Museum showcases the New Valley's rich archaeological heritage spanning prehistoric times through the Islamic era. The collection includes artifacts from ancient Kharga settlements, Persian period temples, Roman fortresses, and early Christian communities. Displays feature pottery, jewelry, tools, textiles, and everyday objects documenting oasis life across millennia. Special sections cover the unique desert ecosystem, traditional water management systems, and Bedouin culture. The museum provides essential context for understanding how human communities have thrived in this Western Desert environment for thousands of years despite harsh conditions.",
+    "shortDescription": "Comprehensive museum featuring desert oasis archaeology from prehistoric to Islamic periods and traditional culture.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Kharga_Museum.jpg/1280px-Kharga_Museum.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.5456, 25.4417]
+    },
+    "address": "Gamal Abdel Nasser Street, Kharga, New Valley Governorate",
+    "ticketPrice": 30,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "rating": 4.2,
+    "tags": ["museum", "archaeology", "oasis", "desert", "Persian", "Roman"],
+    "sources": ["https://en.wikipedia.org/wiki/Kharga_Oasis"]
+  },
+  {
+    "name": "Temple of Hibis",
+    "slug": "temple-of-hibis",
+    "type": "archaeological",
+    "description": "The Temple of Hibis is one of Egypt's best-preserved Persian period temples, built during the reign of Darius I (522-486 BCE). This remarkable structure features a hypostyle hall, sanctuary, and well-preserved reliefs showing Persian kings making offerings to Egyptian gods, demonstrating the blend of Persian rule and Egyptian religious traditions. The temple was later modified during Ptolemaic and Roman periods. Located in Kharga Oasis, it represents the importance of oasis communities during the Persian Empire. The temple's relatively remote location has contributed to its excellent preservation, offering insights into this less-studied period of Egyptian history.",
+    "shortDescription": "Well-preserved Persian period temple featuring unique reliefs of Persian kings and Egyptian gods.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Hibis_Temple.jpg/1280px-Hibis_Temple.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.5697, 25.4628]
+    },
+    "address": "Hibis, Kharga Oasis, New Valley Governorate",
+    "ticketPrice": 60,
+    "openingHours": "8:00 AM - 5:00 PM",
+    "rating": 4.6,
+    "tags": ["temple", "Persian period", "archaeology", "ancient Egypt", "oasis"],
+    "sources": ["https://en.wikipedia.org/wiki/Temple_of_Hibis"]
+  },
+  {
+    "name": "Al-Bagawat Necropolis",
+    "slug": "al-bagawat-necropolis",
+    "type": "archaeological",
+    "description": "Al-Bagawat is one of the oldest and best-preserved early Christian cemeteries in Egypt, dating from the 3rd to 7th centuries CE. The necropolis contains over 250 mud-brick chapels with distinctive domed architecture. Many chapels feature remarkable wall paintings depicting biblical scenes including the Exodus, Daniel in the lion's den, and various saints. The site demonstrates the strength of early Christianity in Egypt's oases and the development of Coptic art. The desert location has helped preserve these precious early Christian monuments, providing invaluable insights into the faith and artistic traditions of early Egyptian Christians.",
+    "shortDescription": "Early Christian necropolis with 250+ domed chapels featuring rare biblical wall paintings from 3rd-7th centuries.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Al-Bagawat.jpg/1280px-Al-Bagawat.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.5734, 25.4589]
+    },
+    "address": "Al-Bagawat, Kharga Oasis, New Valley Governorate",
+    "ticketPrice": 50,
+    "openingHours": "8:00 AM - 5:00 PM",
+    "rating": 4.7,
+    "tags": ["necropolis", "early Christian", "Coptic", "wall paintings", "archaeology"],
+    "sources": ["https://en.wikipedia.org/wiki/Necropolis_of_el-Bagawat"]
+  },
+  {
+    "name": "Dakhla Oasis Hot Springs",
+    "slug": "dakhla-hot-springs",
+    "type": "entertainment",
+    "description": "Dakhla Oasis features several natural hot springs offering therapeutic bathing experiences in desert settings. The mineral-rich waters, heated by geothermal activity, are believed to have healing properties beneficial for skin conditions, joint pain, and stress relief. Bir Gebel and other spring locations provide rustic bathing facilities surrounded by palm trees and desert landscapes. The combination of warm mineral waters, clean desert air, and stunning scenery creates unique wellness experiences. Evening soaks under star-filled desert skies add magical atmosphere. The springs attract visitors seeking natural healing, relaxation, and connection with nature.",
+    "shortDescription": "Natural geothermal hot springs offering therapeutic bathing in stunning desert oasis settings.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Desert_hot_springs.jpg/1280px-Desert_hot_springs.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [28.9833, 25.5000]
+    },
+    "address": "Bir Gebel, Dakhla Oasis, New Valley Governorate",
+    "ticketPrice": 30,
+    "openingHours": "8:00 AM - 10:00 PM",
+    "rating": 4.5,
+    "tags": ["hot springs", "wellness", "thermal baths", "desert", "oasis", "nature"],
+    "sources": ["https://en.wikipedia.org/wiki/Dakhla_Oasis"]
+  },
+  {
+    "name": "White Desert National Park",
+    "slug": "white-desert-national-park",
+    "type": "entertainment",
+    "description": "The White Desert is Egypt's most surreal natural wonder, featuring bizarre white chalk rock formations sculpted by wind into mushroom-like shapes, creating an otherworldly landscape. The protected area offers camping experiences under spectacular star-filled skies, surrounded by white limestone formations that glow in moonlight. Safari tours explore different formations, Crystal Mountain with quartz crystals, and the adjacent Yellow Desert. The stark beauty and unusual geology attract photographers, nature lovers, and adventure seekers. Overnight camping provides unforgettable experiences of desert silence, incredible night skies, and stunning sunrise illuminating the white formations - one of Egypt's most unique natural attractions.",
+    "shortDescription": "Surreal white chalk formations creating otherworldly landscapes, offering camping and desert safaris.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/White_Desert_Egypt.jpg/1280px-White_Desert_Egypt.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [27.9500, 27.4833]
+    },
+    "address": "White Desert National Park, Farafra Oasis, New Valley Governorate",
+    "ticketPrice": 80,
+    "openingHours": "24 hours (camping permitted)",
+    "rating": 4.9,
+    "tags": ["national park", "desert", "rock formations", "camping", "safari", "nature"],
+    "sources": ["https://en.wikipedia.org/wiki/White_Desert_National_Park"]
+  },
+  {
+    "name": "Pioneers Hotel Kharga",
+    "slug": "pioneers-hotel-kharga",
+    "type": "hotels",
+    "description": "Pioneers Hotel is Kharga Oasis's most established accommodation, offering comfortable three-star facilities in this remote desert location. The hotel features clean rooms with air conditioning essential for desert heat, a restaurant serving Egyptian cuisine and some international dishes, a swimming pool providing welcome relief, and gardens with palm trees creating oasis ambiance. The staff arranges tours to Hibis Temple, Al-Bagawat, and other archaeological sites. While remote from major cities, the hotel provides good service and amenities for travelers exploring the New Valley's unique desert heritage and landscapes.",
+    "shortDescription": "Three-star desert hotel with pool, gardens, and tour arrangements to oasis archaeological sites.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Desert_oasis_hotel.jpg/1280px-Desert_oasis_hotel.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.5423, 25.4389]
+    },
+    "address": "Gamal Abdel Nasser Street, Kharga, New Valley Governorate",
+    "ticketPrice": 480,
+    "openingHours": "24/7 Check-in",
+    "rating": 3.8,
+    "tags": ["hotel", "three-star", "oasis", "pool", "desert", "archaeological tours"],
+    "sources": ["https://en.wikipedia.org/wiki/Kharga_Oasis"]
+  },
+  {
+    "name": "Desert Lodge Dakhla",
+    "slug": "desert-lodge-dakhla",
+    "type": "hotels",
+    "description": "Desert Lodge offers unique eco-friendly accommodations in Dakhla Oasis using traditional mud-brick construction techniques. The small boutique property features individually decorated rooms with local crafts and textiles, a restaurant serving organic vegetables from oasis farms, and terraces with panoramic desert views. The sustainable design uses natural cooling, solar power, and local materials. The intimate atmosphere and authentic architecture provide immersive desert oasis experiences. Staff arrange hot springs visits, desert safaris, and cultural encounters with local communities. It appeals to travelers seeking authentic, environmentally conscious experiences in spectacular natural settings.",
+    "shortDescription": "Eco-friendly mud-brick lodge with traditional architecture, organic cuisine, and desert safari arrangements.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Eco_desert_lodge.jpg/1280px-Eco_desert_lodge.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [29.0012, 25.5123]
+    },
+    "address": "Qasr, Dakhla Oasis, New Valley Governorate",
+    "ticketPrice": 650,
+    "openingHours": "24/7 Check-in",
+    "rating": 4.4,
+    "tags": ["lodge", "eco-friendly", "boutique", "traditional", "desert", "sustainable"],
+    "sources": ["https://en.wikipedia.org/wiki/Dakhla_Oasis"]
+  },
+  {
+    "name": "New Valley Cultural Festival",
+    "slug": "new-valley-cultural-festival",
+    "type": "events",
+    "description": "The annual New Valley Cultural Festival celebrates the unique heritage of Egypt's Western Desert oases, bringing together communities from Kharga, Dakhla, Farafra, and other oases. The multi-day event features exhibitions of traditional crafts including palm weaving, pottery, and textile production, performances of traditional music and dance, displays of oasis agricultural products including dates and olive oil, and demonstrations of traditional water management systems. Bedouin cultural elements blend with settled oasis traditions. The festival promotes cultural preservation, encourages tourism to this remote region, and strengthens identity among desert communities.",
+    "shortDescription": "Annual festival celebrating Western Desert oasis culture with crafts, performances, and traditional heritage.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Oasis_cultural_festival.jpg/1280px-Oasis_cultural_festival.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.5467, 25.4434]
+    },
+    "address": "Kharga Cultural Center, New Valley Governorate",
+    "ticketPrice": 20,
+    "openingHours": "March annually, 4:00 PM - 10:00 PM",
+    "rating": 4.3,
+    "tags": ["festival", "culture", "oasis", "desert", "heritage", "crafts", "annual"],
+    "sources": ["https://en.wikipedia.org/wiki/New_Valley_Governorate"]
+  },
+  {
+    "name": "Desert Safari Rally",
+    "slug": "desert-safari-rally",
+    "type": "events",
+    "description": "The annual Desert Safari Rally attracts adventure enthusiasts for off-road racing and navigation challenges through the spectacular landscapes of the New Valley. Participants in 4x4 vehicles, motorcycles, and buggies compete in timed stages crossing sand dunes, rocky plateaus, and oasis trails. The event includes amateur and professional categories, promoting safe desert driving skills and environmental awareness. Rally routes showcase the White Desert, Black Desert, and other natural wonders while testing driving abilities. Evening gatherings feature Bedouin hospitality, desert camping, and cultural exchanges. The rally promotes adventure tourism and highlights the New Valley's stunning desert environments.",
+    "shortDescription": "Annual off-road rally through White Desert and oases, featuring racing, navigation, and desert adventure.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Desert_rally_racing.jpg/1280px-Desert_rally_racing.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [28.0000, 26.5000]
+    },
+    "address": "Farafra Oasis Start Point, New Valley Governorate",
+    "ticketPrice": 500,
+    "openingHours": "November annually, 3-day event",
+    "rating": 4.6,
+    "tags": ["rally", "adventure", "off-road", "desert", "sports", "safari", "annual"],
+    "sources": ["https://en.wikipedia.org/wiki/New_Valley_Governorate"]
+  }
+]

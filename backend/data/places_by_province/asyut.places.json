@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Asyut Museum",
+    "slug": "asyut-museum",
+    "type": "archaeological",
+    "description": "The Asyut Museum displays archaeological treasures from this ancient provincial capital of Upper Egypt. Collections include Pharaonic artifacts from nearby sites including statuary, sarcophagi, jewelry, and everyday objects from the Old Kingdom through Roman periods. The museum features special exhibits on the local god Wepwawet, the 'Opener of the Ways,' and the provincial governors who ruled from ancient Asyut. Coptic Christian artifacts reflect the region's important early Christian heritage, while Islamic-era displays showcase ceramics, manuscripts, and architectural elements from Asyut's historic mosques.",
+    "shortDescription": "Regional museum featuring Pharaonic artifacts, Coptic heritage, and displays about ancient provincial governance.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Egyptian_provincial_museum.jpg/1280px-Egyptian_provincial_museum.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.1837, 27.1783]
+    },
+    "address": "Mohammed Ali Street, Asyut, Asyut Governorate",
+    "ticketPrice": 30,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "rating": 4.2,
+    "tags": ["museum", "archaeology", "Pharaonic", "Coptic", "provincial history"],
+    "sources": ["https://en.wikipedia.org/wiki/Asyut"]
+  },
+  {
+    "name": "Asyut Rock Tombs",
+    "slug": "asyut-rock-tombs",
+    "type": "archaeological",
+    "description": "Carved into the limestone cliffs overlooking modern Asyut, these rock-cut tombs belonged to provincial governors and nobles from the Middle Kingdom period. The tombs feature inscribed biographical texts, offering formulae, and some preserved decorative elements. While less ornate than some other sites, they provide valuable insights into provincial administration and the power of local governors during Egypt's Middle Kingdom. The location offers spectacular panoramic views of Asyut city and the Nile valley, and the climb up the cliff face adds adventure to the archaeological experience.",
+    "shortDescription": "Middle Kingdom cliff tombs of provincial governors offering historical inscriptions and panoramic valley views.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Cliff_tombs_Egypt.jpg/1280px-Cliff_tombs_Egypt.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.1956, 27.1889]
+    },
+    "address": "Western Mountain, Asyut, Asyut Governorate",
+    "ticketPrice": 40,
+    "openingHours": "8:00 AM - 4:00 PM",
+    "rating": 4.3,
+    "tags": ["rock tombs", "Middle Kingdom", "archaeology", "cliff", "panoramic views"],
+    "sources": ["https://en.wikipedia.org/wiki/Asyut"]
+  },
+  {
+    "name": "Asyut Nile Corniche",
+    "slug": "asyut-nile-corniche",
+    "type": "entertainment",
+    "description": "Asyut's modernized Nile corniche is one of Upper Egypt's finest waterfront promenades, featuring beautifully landscaped gardens, walking and cycling paths, and numerous cafes and restaurants. The corniche stretches for several kilometers along the river, offering peaceful environments for exercise, relaxation, and socializing. Traditional feluccas provide sailing trips, while modern coffee shops serve refreshments with Nile views. The area includes playgrounds for children, fitness equipment for outdoor exercise, and decorative lighting that creates magical evening atmospheres. It's Asyut's premier public space for recreation and social gathering.",
+    "shortDescription": "Extensive riverside promenade with gardens, cafes, playgrounds, and felucca rides along the Nile.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Upper_Egypt_corniche.jpg/1280px-Upper_Egypt_corniche.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.1723, 27.1812]
+    },
+    "address": "Corniche El Nile, Asyut, Asyut Governorate",
+    "ticketPrice": 0,
+    "openingHours": "Open 24 hours",
+    "rating": 4.5,
+    "tags": ["corniche", "Nile", "waterfront", "gardens", "cafes", "recreation"],
+    "sources": ["https://en.wikipedia.org/wiki/Asyut"]
+  },
+  {
+    "name": "Asyut Barrage and Gardens",
+    "slug": "asyut-barrage",
+    "type": "entertainment",
+    "description": "The Asyut Barrage is an impressive engineering structure controlling Nile water flow and irrigation for Upper Egypt's agricultural lands. The barrage area has been developed as a recreational destination with extensive gardens, picnic areas, and viewing platforms to watch boats navigate the locks. The surrounding park features walking paths, children's playgrounds, and vendors selling snacks and refreshments. Families gather here for weekend outings, enjoying the combination of engineering marvel and natural beauty. The site offers peaceful environments away from city bustle while remaining easily accessible.",
+    "shortDescription": "Historic barrage and surrounding gardens offering picnic areas, boat-watching, and recreational facilities.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Asyut_Barrage.jpg/1280px-Asyut_Barrage.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.2145, 27.1534]
+    },
+    "address": "Asyut Barrage, Asyut Governorate",
+    "ticketPrice": 5,
+    "openingHours": "8:00 AM - 10:00 PM",
+    "rating": 4.2,
+    "tags": ["barrage", "engineering", "gardens", "picnic", "Nile", "recreation"],
+    "sources": ["https://en.wikipedia.org/wiki/Assiut_Barrage"]
+  },
+  {
+    "name": "Badawi Hotel Asyut",
+    "slug": "badawi-hotel-asyut",
+    "type": "hotels",
+    "description": "Badawi Hotel is a well-established three-star property serving Asyut with comfortable accommodations and reliable service. The hotel features clean rooms with modern amenities, a restaurant serving Egyptian and international cuisine, a coffee shop, and meeting facilities for business events. Its location near the university and city center makes it convenient for both academic visitors and business travelers. The professional staff can arrange tours to local archaeological sites. The hotel's combination of comfort, central location, and reasonable rates has made it a trusted choice for visitors to Upper Egypt's largest city.",
+    "shortDescription": "Established three-star hotel with comfortable rooms, restaurant, and central location near university.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Regional_business_hotel.jpg/1280px-Regional_business_hotel.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.1801, 27.1798]
+    },
+    "address": "El Nile Street, Asyut, Asyut Governorate",
+    "ticketPrice": 500,
+    "openingHours": "24/7 Check-in",
+    "rating": 3.9,
+    "tags": ["hotel", "three-star", "business", "central", "university area"],
+    "sources": ["https://en.wikipedia.org/wiki/Asyut"]
+  },
+  {
+    "name": "Asyut Hotel",
+    "slug": "asyut-hotel",
+    "type": "hotels",
+    "description": "Asyut Hotel is a budget-friendly establishment offering basic accommodations for travelers seeking affordable lodging in Upper Egypt. The hotel provides simple but clean rooms with air conditioning, private bathrooms, and essential amenities. A small restaurant serves Egyptian breakfast and basic meals. While facilities are modest, the hotel's very affordable rates and helpful staff who assist with local transportation and tour arrangements make it suitable for budget-conscious travelers, students, and backpackers exploring the region. The central location provides access to Asyut's main attractions.",
+    "shortDescription": "Budget hotel offering clean basic rooms and helpful service at very affordable rates for budget travelers.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Simple_budget_hotel.jpg/1280px-Simple_budget_hotel.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.1823, 27.1776]
+    },
+    "address": "El Thawra Street, Asyut, Asyut Governorate",
+    "ticketPrice": 220,
+    "openingHours": "24/7 Check-in",
+    "rating": 3.2,
+    "tags": ["hotel", "budget", "affordable", "backpacker", "basic"],
+    "sources": ["https://en.wikipedia.org/wiki/Asyut"]
+  },
+  {
+    "name": "Asyut University Science Festival",
+    "slug": "asyut-university-science-festival",
+    "type": "events",
+    "description": "Asyut University's annual Science Festival is one of Upper Egypt's premier academic events, showcasing research and innovation across scientific disciplines. The multi-day festival features exhibitions from various faculties including medicine, engineering, agriculture, and sciences, with students and researchers presenting projects, inventions, and scientific discoveries. Interactive demonstrations engage visitors in hands-on experiments and activities. Lectures by prominent scientists cover cutting-edge research topics. The festival attracts students, educators, and science enthusiasts from across the region, promoting scientific education and inspiring future researchers while highlighting Asyut University's academic contributions.",
+    "shortDescription": "Annual university festival featuring scientific research, interactive demonstrations, and lectures across multiple disciplines.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/University_science_exhibition.jpg/1280px-University_science_exhibition.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.1623, 27.1897]
+    },
+    "address": "Asyut University Campus, Asyut Governorate",
+    "ticketPrice": 15,
+    "openingHours": "April annually, 9:00 AM - 6:00 PM",
+    "rating": 4.4,
+    "tags": ["festival", "university", "science", "research", "education", "annual"],
+    "sources": ["https://en.wikipedia.org/wiki/Assiut_University"]
+  },
+  {
+    "name": "Asyut Cultural Week",
+    "slug": "asyut-cultural-week",
+    "type": "events",
+    "description": "Asyut Cultural Week is an annual celebration of Upper Egyptian heritage, arts, and contemporary culture. The week-long event includes theatrical performances, concerts featuring traditional Upper Egyptian music, poetry readings by local and national poets, and art exhibitions showcasing paintings and sculptures. Traditional craft demonstrations display pottery, weaving, and metalwork techniques passed down through generations. Culinary events highlight regional specialties. The festival strengthens cultural identity, provides platforms for local artists, and educates younger generations about their heritage. It attracts cultural enthusiasts from across Egypt interested in Upper Egyptian traditions.",
+    "shortDescription": "Week-long cultural celebration with performances, art exhibitions, traditional crafts, and Upper Egyptian heritage.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Cultural_week_performance.jpg/1280px-Cultural_week_performance.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.1845, 27.1805]
+    },
+    "address": "Asyut Cultural Palace, Asyut Governorate",
+    "ticketPrice": 20,
+    "openingHours": "December annually, 5:00 PM - 11:00 PM",
+    "rating": 4.3,
+    "tags": ["festival", "culture", "arts", "heritage", "Upper Egypt", "annual"],
+    "sources": ["https://en.wikipedia.org/wiki/Asyut_Governorate"]
+  }
+]

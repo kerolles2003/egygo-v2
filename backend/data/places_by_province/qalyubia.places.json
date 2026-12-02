@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Athribis Archaeological Site",
+    "slug": "athribis-archaeological-site",
+    "type": "archaeological",
+    "description": "Athribis, modern-day Tell Atrib, is an ancient Egyptian city that served as the capital of the tenth nome of Lower Egypt. The archaeological site contains ruins from various periods including the Old Kingdom through the Roman era. Excavations have uncovered temple remains dedicated to the black bull Khenty-khety, residential areas, and numerous artifacts. The site provides valuable insights into provincial life in ancient Egypt and the evolution of Delta cities over millennia.",
+    "shortDescription": "Ancient Egyptian city ruins with temple remains and artifacts spanning from the Old Kingdom to Roman times.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Ancient_Egyptian_ruins.jpg/1280px-Ancient_Egyptian_ruins.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.2089, 30.4712]
+    },
+    "address": "Tell Atrib, Benha, Qalyubia Governorate",
+    "ticketPrice": 35,
+    "openingHours": "8:00 AM - 4:00 PM",
+    "rating": 4.0,
+    "tags": ["archaeology", "ancient Egypt", "temple", "excavation", "Delta"],
+    "sources": ["https://en.wikipedia.org/wiki/Athribis_(Lower_Egypt)"]
+  },
+  {
+    "name": "Benha Museum",
+    "slug": "benha-museum",
+    "type": "archaeological",
+    "description": "The Benha Museum, located in the capital of Qalyubia Governorate, showcases the region's archaeological treasures and cultural heritage. The museum's collection includes artifacts from nearby ancient sites, particularly Athribis, featuring statuary, pottery, jewelry, and everyday objects from Pharaonic times through the Islamic period. Interactive displays and detailed descriptions help visitors understand the historical significance of the Qalyubia region in Egypt's broader narrative.",
+    "shortDescription": "Regional museum displaying archaeological finds from Qalyubia's ancient sites, particularly Athribis and surrounding areas.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Museum_display_cases.jpg/1280px-Museum_display_cases.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.1844, 30.4656]
+    },
+    "address": "El Shaheed Street, Benha, Qalyubia Governorate",
+    "ticketPrice": 20,
+    "openingHours": "9:00 AM - 4:00 PM",
+    "rating": 3.9,
+    "tags": ["museum", "archaeology", "culture", "history", "artifacts"],
+    "sources": ["https://en.wikipedia.org/wiki/Benha"]
+  },
+  {
+    "name": "Qanater Al-Khayreya",
+    "slug": "qanater-al-khayreya",
+    "type": "entertainment",
+    "description": "The Qanater Al-Khayreya, or Delta Barrage, is a historic engineering marvel and popular recreational destination where the Nile divides into its two main branches. Built in the 19th century under Muhammad Ali, the site features beautiful gardens, walking paths along the water, and picnic areas. Families enjoy boat rides, the cool breeze, and scenic views of the barrage's distinctive architecture. The surrounding parks bloom with flowers in spring, making it especially attractive during that season.",
+    "shortDescription": "Historic 19th-century barrage and gardens where the Nile divides, offering scenic views and recreational activities.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Delta_Barrage.jpg/1280px-Delta_Barrage.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.1245, 30.1789]
+    },
+    "address": "Qanater Al-Khayreya, Qalyubia Governorate",
+    "ticketPrice": 10,
+    "openingHours": "8:00 AM - 10:00 PM",
+    "rating": 4.5,
+    "tags": ["historic site", "gardens", "Nile", "recreation", "picnic", "scenic"],
+    "sources": ["https://en.wikipedia.org/wiki/Delta_Barrage"]
+  },
+  {
+    "name": "Shibin El Qanater Gardens",
+    "slug": "shibin-el-qanater-gardens",
+    "type": "entertainment",
+    "description": "These expansive public gardens in Shibin El Qanater offer a green oasis for residents and visitors. The well-maintained grounds feature walking trails, children's play areas, sports facilities, and shaded seating areas perfect for relaxation. The gardens are particularly popular during weekends and holidays when families gather for picnics. Evening hours bring a festive atmosphere with food vendors, small amusement rides for children, and locals enjoying the cooler temperatures.",
+    "shortDescription": "Large public gardens with walking trails, playgrounds, sports facilities, and family-friendly recreational areas.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Public_gardens_Egypt.jpg/1280px-Public_gardens_Egypt.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.1156, 30.3012]
+    },
+    "address": "Shibin El Qanater, Qalyubia Governorate",
+    "ticketPrice": 5,
+    "openingHours": "7:00 AM - 10:00 PM",
+    "rating": 4.1,
+    "tags": ["gardens", "park", "family", "recreation", "outdoor"],
+    "sources": ["https://en.wikipedia.org/wiki/Shibin_El_Qanater"]
+  },
+  {
+    "name": "Sonesta Hotel Cairo",
+    "slug": "sonesta-hotel-cairo-qalyubia",
+    "type": "hotels",
+    "description": "Located on the border of Cairo and Qalyubia, the Sonesta Hotel offers five-star luxury with stunning Nile views. The hotel features elegantly appointed rooms and suites, multiple dining venues including Egyptian, Italian, and Asian restaurants, a rooftop pool, spa facilities, and state-of-the-art conference rooms. Its strategic location provides easy access to both Cairo's attractions and Qalyubia's sites, making it ideal for business and leisure travelers seeking premium accommodations.",
+    "shortDescription": "Five-star luxury hotel with Nile views, multiple restaurants, rooftop pool, and premium amenities.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Five_star_hotel.jpg/1280px-Five_star_hotel.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.2234, 30.0912]
+    },
+    "address": "Corniche El Nile, Qalyubia Governorate",
+    "ticketPrice": 1500,
+    "openingHours": "24/7 Check-in",
+    "rating": 4.6,
+    "tags": ["hotel", "luxury", "five-star", "Nile view", "spa", "business"],
+    "sources": ["https://en.wikipedia.org/wiki/Qalyubia_Governorate"]
+  },
+  {
+    "name": "Benha Plaza Hotel",
+    "slug": "benha-plaza-hotel",
+    "type": "hotels",
+    "description": "Benha Plaza Hotel is a modern three-star establishment catering to both business and leisure travelers in Qalyubia's capital. The hotel offers comfortable rooms with contemporary furnishings, complimentary Wi-Fi, a restaurant serving local and international dishes, and meeting facilities for small conferences. Its central location in Benha provides convenient access to the train station, making it easy to reach Cairo and other Delta cities.",
+    "shortDescription": "Modern three-star hotel in central Benha with comfortable rooms and convenient access to transportation.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Three_star_hotel_building.jpg/1280px-Three_star_hotel_building.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.1889, 30.4678]
+    },
+    "address": "Farid Nada Street, Benha, Qalyubia Governorate",
+    "ticketPrice": 450,
+    "openingHours": "24/7 Check-in",
+    "rating": 3.8,
+    "tags": ["hotel", "three-star", "business", "central location", "budget-friendly"],
+    "sources": ["https://en.wikipedia.org/wiki/Benha"]
+  },
+  {
+    "name": "Qalyubia Spring Flower Festival",
+    "slug": "qalyubia-spring-flower-festival",
+    "type": "events",
+    "description": "The annual Spring Flower Festival celebrates Qalyubia's agricultural heritage and the blooming season at Qanater Al-Khayreya gardens. The multi-day event showcases elaborate floral displays, gardening workshops, competitions for best flower arrangements, and exhibitions of ornamental plants. Local nurseries and agricultural schools participate, offering plants for sale and demonstrating horticultural techniques. The festival includes children's activities, traditional music performances, and food stalls featuring seasonal produce.",
+    "shortDescription": "Annual spring celebration featuring floral displays, gardening workshops, plant exhibitions, and traditional entertainment.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Flower_festival_display.jpg/1280px-Flower_festival_display.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.1267, 30.1812]
+    },
+    "address": "Qanater Al-Khayreya Gardens, Qalyubia Governorate",
+    "ticketPrice": 15,
+    "openingHours": "March-April annually, 9:00 AM - 8:00 PM",
+    "rating": 4.4,
+    "tags": ["festival", "flowers", "spring", "gardens", "family", "annual"],
+    "sources": ["https://en.wikipedia.org/wiki/Qalyubia_Governorate"]
+  },
+  {
+    "name": "Benha University Science Fair",
+    "slug": "benha-university-science-fair",
+    "type": "events",
+    "description": "Benha University's annual Science Fair is a prestigious academic event showcasing research and innovation from students and faculty across various scientific disciplines. The fair features interactive exhibits, scientific demonstrations, poster presentations, and competitions in fields including engineering, medicine, agriculture, and computer science. Industry representatives attend to scout talent and discuss collaboration opportunities. The event plays a crucial role in promoting scientific education and inspiring the next generation of Egyptian researchers.",
+    "shortDescription": "Annual university science fair featuring student research, interactive exhibits, and competitions across multiple disciplines.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Science_fair_exhibition.jpg/1280px-Science_fair_exhibition.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.1923, 30.4701]
+    },
+    "address": "Benha University Campus, Benha, Qalyubia Governorate",
+    "ticketPrice": 10,
+    "openingHours": "May annually, 9:00 AM - 5:00 PM",
+    "rating": 4.3,
+    "tags": ["science fair", "university", "research", "education", "innovation", "annual"],
+    "sources": ["https://en.wikipedia.org/wiki/Benha_University"]
+  }
+]

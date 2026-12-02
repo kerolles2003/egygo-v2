@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Sakha Archaeological Site",
+    "slug": "sakha-archaeological-site",
+    "type": "archaeological",
+    "description": "Sakha, ancient Xois, was the capital of the 6th nome of Lower Egypt and an important city throughout Egyptian history. The archaeological site contains remains from the Old Kingdom through the Roman period, including temple foundations, residential structures, and burial sites. Excavations have uncovered artifacts that illuminate life in the Delta during various dynasties. While less famous than other sites, Sakha offers valuable insights into provincial Egyptian culture and administration. The site is particularly significant for understanding Delta urbanization patterns and ancient agricultural practices.",
+    "shortDescription": "Ancient capital of the 6th nome featuring multi-period ruins from Old Kingdom to Roman times.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Delta_archaeological_site.jpg/1280px-Delta_archaeological_site.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.9500, 31.0942]
+    },
+    "address": "Sakha, Kafr El Sheikh Governorate",
+    "ticketPrice": 25,
+    "openingHours": "8:00 AM - 4:00 PM",
+    "rating": 3.9,
+    "tags": ["archaeology", "ancient Egypt", "Delta", "excavation", "ruins"],
+    "sources": ["https://en.wikipedia.org/wiki/Xois"]
+  },
+  {
+    "name": "Kafr El Sheikh Museum",
+    "slug": "kafr-el-sheikh-museum",
+    "type": "archaeological",
+    "description": "The Kafr El Sheikh Museum showcases archaeological discoveries from the governorate's numerous ancient sites, with emphasis on artifacts from the Nile Delta's unique cultural heritage. Collections include Pharaonic statuary, pottery, jewelry, and tools from settlements like Buto and Sakha. The museum also features exhibits on traditional Delta life, including agricultural implements, fishing equipment, and handicrafts. Islamic-era displays include Quranic manuscripts, ceramics, and architectural elements from historic mosques. The museum plays an important educational role in preserving regional identity and history.",
+    "shortDescription": "Regional museum displaying Delta archaeological finds, traditional life exhibits, and Islamic heritage collections.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Egyptian_regional_museum.jpg/1280px-Egyptian_regional_museum.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.9395, 31.1113]
+    },
+    "address": "El Geish Street, Kafr El Sheikh, Kafr El Sheikh Governorate",
+    "ticketPrice": 20,
+    "openingHours": "9:00 AM - 4:00 PM",
+    "rating": 4.0,
+    "tags": ["museum", "archaeology", "Delta heritage", "Islamic art", "traditional culture"],
+    "sources": ["https://en.wikipedia.org/wiki/Kafr_el-Sheikh"]
+  },
+  {
+    "name": "Burullus Lake Nature Reserve",
+    "slug": "burullus-lake-nature-reserve",
+    "type": "entertainment",
+    "description": "Burullus Lake is the second-largest coastal lagoon in Egypt and a protected wetland of international importance for migratory birds. The nature reserve supports incredible biodiversity with over 135 bird species, extensive fish populations, and unique aquatic vegetation. Eco-tourism activities include bird watching from observation platforms, boat tours through reed channels, photography safaris, and visits to traditional fishing villages. The reserve offers environmental education programs explaining wetland ecology and conservation challenges. Spring and autumn migrations bring spectacular concentrations of waterfowl, making it a paradise for nature enthusiasts.",
+    "shortDescription": "Major coastal wetland and bird sanctuary with boat tours, wildlife observation, and traditional fishing communities.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Burullus_Lake.jpg/1280px-Burullus_Lake.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.8500, 31.3500]
+    },
+    "address": "Burullus, Kafr El Sheikh Governorate",
+    "ticketPrice": 20,
+    "openingHours": "7:00 AM - 5:00 PM",
+    "rating": 4.6,
+    "tags": ["nature reserve", "wetland", "birdwatching", "eco-tourism", "lake", "conservation"],
+    "sources": ["https://en.wikipedia.org/wiki/Lake_Burullus"]
+  },
+  {
+    "name": "Kafr El Sheikh Family Park",
+    "slug": "kafr-el-sheikh-family-park",
+    "type": "entertainment",
+    "description": "This modern family entertainment park in the governorate's capital offers diverse recreational facilities for all ages. The park features amusement rides including a Ferris wheel, bumper cars, and carousel, along with extensive green spaces, playgrounds, and walking paths. A small lake with paddle boats provides water-based fun, while sports facilities accommodate basketball and football. Food courts and ice cream stands cater to hungry visitors. The park hosts special events during holidays and weekends, including musical performances and children's activities, making it a popular family destination.",
+    "shortDescription": "Modern amusement park with rides, lake, sports facilities, playgrounds, and family entertainment venues.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Family_amusement_park.jpg/1280px-Family_amusement_park.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.9423, 31.1089]
+    },
+    "address": "Ring Road, Kafr El Sheikh, Kafr El Sheikh Governorate",
+    "ticketPrice": 30,
+    "openingHours": "10:00 AM - 11:00 PM",
+    "rating": 4.2,
+    "tags": ["amusement park", "family", "rides", "playground", "recreation", "entertainment"],
+    "sources": ["https://en.wikipedia.org/wiki/Kafr_el-Sheikh"]
+  },
+  {
+    "name": "Green Land Resort Baltim",
+    "slug": "green-land-resort-baltim",
+    "type": "hotels",
+    "description": "Located in the coastal town of Baltim on the Mediterranean, Green Land Resort offers beachfront accommodations with a relaxed atmosphere. The three-star resort features comfortable chalets and rooms, direct beach access, swimming pools, and restaurants serving fresh seafood and Egyptian cuisine. The property's gardens and palm-lined walkways create a tropical feel. Water sports, beach volleyball, and evening entertainment programs cater to active guests, while the peaceful beach setting appeals to those seeking relaxation. It's a popular summer destination for Egyptian families.",
+    "shortDescription": "Mediterranean beachfront resort with chalets, pools, seafood restaurants, and water sports in Baltim.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Beach_resort_chalets.jpg/1280px-Beach_resort_chalets.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.0667, 31.5333]
+    },
+    "address": "Baltim Beach, Kafr El Sheikh Governorate",
+    "ticketPrice": 650,
+    "openingHours": "24/7 Check-in",
+    "rating": 4.0,
+    "tags": ["resort", "beach", "Mediterranean", "chalets", "seafood", "family"],
+    "sources": ["https://en.wikipedia.org/wiki/Baltim"]
+  },
+  {
+    "name": "Kafr El Sheikh Plaza Hotel",
+    "slug": "kafr-el-sheikh-plaza-hotel",
+    "type": "hotels",
+    "description": "Kafr El Sheikh Plaza Hotel is a centrally located three-star establishment serving the city's business and tourist needs with dependable accommodations. The hotel offers clean, air-conditioned rooms with modern amenities including Wi-Fi, satellite TV, and mini-fridges. A restaurant serves Egyptian breakfast and lunch buffets, while a lobby cafe provides refreshments throughout the day. Meeting rooms accommodate small conferences and business gatherings. The hotel's location near government offices and commercial areas makes it practical for business travelers, while its reasonable rates attract budget-conscious tourists.",
+    "shortDescription": "Central three-star business hotel with modern amenities, restaurant, and meeting facilities in Kafr El Sheikh city.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Business_hotel_exterior.jpg/1280px-Business_hotel_exterior.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.9412, 31.1101]
+    },
+    "address": "El Gomhoreya Street, Kafr El Sheikh, Kafr El Sheikh Governorate",
+    "ticketPrice": 380,
+    "openingHours": "24/7 Check-in",
+    "rating": 3.5,
+    "tags": ["hotel", "three-star", "business", "central", "budget"],
+    "sources": ["https://en.wikipedia.org/wiki/Kafr_el-Sheikh"]
+  },
+  {
+    "name": "Kafr El Sheikh Heritage Festival",
+    "slug": "kafr-el-sheikh-heritage-festival",
+    "type": "events",
+    "description": "The annual Heritage Festival celebrates Kafr El Sheikh's rich cultural traditions, agricultural heritage, and Delta lifestyle. The multi-day event showcases traditional crafts including palm weaving, pottery, and textile production, with artisans demonstrating their skills and selling handmade products. Folk music groups perform traditional Delta songs and dances, while storytellers share local legends and oral histories. Culinary exhibitions feature regional specialties made from local fish, rice, and vegetables. The festival strengthens community bonds and educates younger generations about their cultural roots.",
+    "shortDescription": "Annual celebration of Delta traditions featuring crafts, folk performances, local cuisine, and cultural demonstrations.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Traditional_crafts_festival.jpg/1280px-Traditional_crafts_festival.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.9434, 31.1123]
+    },
+    "address": "Kafr El Sheikh Cultural Palace, Kafr El Sheikh Governorate",
+    "ticketPrice": 15,
+    "openingHours": "April annually, 4:00 PM - 10:00 PM",
+    "rating": 4.3,
+    "tags": ["festival", "heritage", "crafts", "folk culture", "traditional", "annual"],
+    "sources": ["https://en.wikipedia.org/wiki/Kafr_el-Sheikh_Governorate"]
+  },
+  {
+    "name": "Burullus Environmental Day",
+    "slug": "burullus-environmental-day",
+    "type": "events",
+    "description": "This annual event at Burullus Lake Nature Reserve promotes environmental awareness and wetland conservation. Activities include guided bird-watching tours led by ornithologists, photography competitions, educational workshops on ecosystem preservation, and beach cleanup campaigns. Local schools participate in environmental education programs, while researchers present findings on lake ecology and conservation challenges. The event attracts environmentalists, students, and nature enthusiasts committed to protecting Egypt's precious wetland resources. Boat tours showcase the lake's biodiversity while emphasizing the importance of sustainable fishing practices.",
+    "shortDescription": "Annual environmental awareness event featuring bird-watching, conservation workshops, cleanups, and educational programs.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Environmental_awareness_event.jpg/1280px-Environmental_awareness_event.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.8523, 31.3512]
+    },
+    "address": "Burullus Lake Nature Reserve, Kafr El Sheikh Governorate",
+    "ticketPrice": 10,
+    "openingHours": "February annually, 8:00 AM - 3:00 PM",
+    "rating": 4.4,
+    "tags": ["environmental", "conservation", "birdwatching", "education", "wetland", "annual"],
+    "sources": ["https://en.wikipedia.org/wiki/Lake_Burullus"]
+  }
+]

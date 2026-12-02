@@ -1,0 +1,23 @@
+# Dependencies & builds
+node_modules/
+.next/
+out/
+dist/
+coverage/
+*.log
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Env files (templates are allowed)
+.env
+.env.*
+!.env.example
+
+# Credentials: never commit service-account keys
+*firebase-adminsdk*.json
+*service-account*.json
+*serviceAccount*.json
+*-credentials.json

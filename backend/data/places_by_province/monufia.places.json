@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Shibin El Kom Archaeological Museum",
+    "slug": "shibin-el-kom-museum",
+    "type": "archaeological",
+    "description": "The Shibin El Kom Museum showcases archaeological discoveries from the Monufia Governorate, particularly from the ancient city of Merimde Beni Salama, one of Egypt's oldest Neolithic settlements. The collection includes prehistoric tools, pottery, and artifacts demonstrating early agricultural development in the Nile Delta. Additional exhibits feature Pharaonic, Greco-Roman, and Islamic-era objects including statuary, jewelry, coins, and everyday items. The museum plays an important role in documenting the region's continuous human habitation from prehistoric times to the modern era.",
+    "shortDescription": "Museum featuring Neolithic artifacts from Merimde Beni Salama and collections spanning prehistoric to Islamic periods.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Archaeological_museum_interior.jpg/1280px-Archaeological_museum_interior.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.5608, 30.5526]
+    },
+    "address": "Gamal Abdel Nasser Street, Shibin El Kom, Monufia Governorate",
+    "ticketPrice": 20,
+    "openingHours": "9:00 AM - 4:00 PM",
+    "rating": 4.0,
+    "tags": ["museum", "archaeology", "Neolithic", "prehistoric", "ancient Egypt"],
+    "sources": ["https://en.wikipedia.org/wiki/Shibin_El_Kom"]
+  },
+  {
+    "name": "Merimde Beni Salama",
+    "slug": "merimde-beni-salama",
+    "type": "archaeological",
+    "description": "Merimde Beni Salama is one of the earliest known farming communities in Egypt, dating to approximately 4800-4300 BCE. This Neolithic settlement provides crucial evidence of early agricultural development, permanent housing, and social organization in the Nile Delta. Excavations have revealed oval houses, storage facilities, pottery, stone tools, and evidence of domesticated animals and crops. The site represents a transitional period from hunter-gatherer societies to settled agricultural communities, making it invaluable for understanding Egyptian prehistory and the development of civilization.",
+    "shortDescription": "One of Egypt's oldest Neolithic settlements showing early agricultural development and permanent housing from 4800 BCE.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Neolithic_settlement_excavation.jpg/1280px-Neolithic_settlement_excavation.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.9167, 30.2833]
+    },
+    "address": "Merimde Beni Salama, Monufia Governorate",
+    "ticketPrice": 30,
+    "openingHours": "8:00 AM - 4:00 PM",
+    "rating": 4.2,
+    "tags": ["Neolithic", "prehistoric", "settlement", "archaeology", "ancient"],
+    "sources": ["https://en.wikipedia.org/wiki/Merimde"]
+  },
+  {
+    "name": "Sadat City Gardens and Park",
+    "slug": "sadat-city-gardens",
+    "type": "entertainment",
+    "description": "Sadat City's Central Gardens offer a green oasis in this planned industrial city, featuring extensive landscaping, water features, and recreational facilities. The park includes walking and jogging paths, children's playgrounds, sports courts for basketball and tennis, and designated picnic areas with shade trees. Decorative gardens showcase ornamental plants and flowers, while a small artificial lake provides aesthetic appeal and bird habitat. The park serves as an important community gathering space for residents of this relatively new city, hosting events and providing space for outdoor activities.",
+    "shortDescription": "Modern urban park in Sadat City with gardens, lake, sports facilities, and family recreational areas.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Modern_urban_park.jpg/1280px-Modern_urban_park.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.3722, 30.4667]
+    },
+    "address": "Central District, Sadat City, Monufia Governorate",
+    "ticketPrice": 5,
+    "openingHours": "7:00 AM - 10:00 PM",
+    "rating": 4.1,
+    "tags": ["park", "gardens", "recreation", "sports", "family", "urban"],
+    "sources": ["https://en.wikipedia.org/wiki/Sadat_City"]
+  },
+  {
+    "name": "Monufia Entertainment Complex",
+    "slug": "monufia-entertainment-complex",
+    "type": "entertainment",
+    "description": "This modern entertainment facility in Shibin El Kom provides diverse recreational options including a cinema showing Egyptian and international films, a bowling alley, billiards hall, and video game arcade. The complex also features a food court with various dining options, coffee shops, and ice cream parlors. Family-friendly entertainment includes a children's play zone with supervised activities. The venue hosts special events, birthday parties, and occasionally live music performances. Its modern amenities and air-conditioned comfort make it a popular destination for youth and families throughout the governorate.",
+    "shortDescription": "Modern entertainment complex with cinema, bowling, arcade, food court, and family play areas.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Entertainment_complex_interior.jpg/1280px-Entertainment_complex_interior.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.5634, 30.5498]
+    },
+    "address": "Tanta Road, Shibin El Kom, Monufia Governorate",
+    "ticketPrice": 40,
+    "openingHours": "11:00 AM - 1:00 AM",
+    "rating": 4.2,
+    "tags": ["entertainment", "cinema", "bowling", "arcade", "family", "food court"],
+    "sources": ["https://en.wikipedia.org/wiki/Monufia_Governorate"]
+  },
+  {
+    "name": "Hilton Pyramids Golf Resort",
+    "slug": "hilton-pyramids-golf-monufia",
+    "type": "hotels",
+    "description": "While primarily associated with Giza, this Hilton property near the Monufia border offers five-star luxury with championship golf facilities. The resort features elegant rooms and suites, an 18-hole golf course designed by international standards, multiple swimming pools, tennis courts, and spa facilities. Dining options include fine dining restaurants, casual eateries, and a clubhouse. The resort caters to golf enthusiasts, business conferences, and luxury travelers seeking comprehensive amenities. Its location provides convenient access to both Cairo attractions and Delta destinations.",
+    "shortDescription": "Five-star golf resort with championship course, luxury rooms, spa, and comprehensive recreational facilities.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Golf_resort_hotel.jpg/1280px-Golf_resort_hotel.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.8234, 30.2145]
+    },
+    "address": "Cairo-Alexandria Desert Road, Near Monufia Border",
+    "ticketPrice": 2000,
+    "openingHours": "24/7 Check-in",
+    "rating": 4.6,
+    "tags": ["resort", "five-star", "golf", "luxury", "spa", "conference"],
+    "sources": ["https://en.wikipedia.org/wiki/Monufia_Governorate"]
+  },
+  {
+    "name": "Monufia Palace Hotel",
+    "slug": "monufia-palace-hotel",
+    "type": "hotels",
+    "description": "Monufia Palace Hotel is a comfortable three-star establishment in Shibin El Kom offering practical accommodations for business and leisure travelers. The hotel features clean rooms with air conditioning, satellite TV, and Wi-Fi, a restaurant serving Egyptian and international cuisine, and a coffee shop for informal meetings. Conference facilities accommodate business events and small gatherings. The hotel's central location near government offices and commercial areas, combined with professional service and reasonable rates, makes it a popular choice for visitors to the governorate capital.",
+    "shortDescription": "Three-star hotel in Shibin El Kom with comfortable rooms, restaurant, and business facilities at competitive rates.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Three_star_business_hotel.jpg/1280px-Three_star_business_hotel.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.5621, 30.5512]
+    },
+    "address": "El Galaa Street, Shibin El Kom, Monufia Governorate",
+    "ticketPrice": 400,
+    "openingHours": "24/7 Check-in",
+    "rating": 3.7,
+    "tags": ["hotel", "three-star", "business", "central", "budget-friendly"],
+    "sources": ["https://en.wikipedia.org/wiki/Shibin_El_Kom"]
+  },
+  {
+    "name": "Sadat City Industrial Fair",
+    "slug": "sadat-city-industrial-fair",
+    "type": "events",
+    "description": "The annual Sadat City Industrial Fair showcases the manufacturing and industrial capabilities of this planned industrial city, which houses hundreds of factories producing diverse products. The multi-day event features exhibitions from local manufacturers in sectors including textiles, food processing, electronics, pharmaceuticals, and engineering. Companies display their products, demonstrate manufacturing processes, and network with potential buyers and business partners. The fair includes seminars on industrial development, investment opportunities, and technological innovation. It promotes Sadat City as a major industrial hub and facilitates commercial relationships.",
+    "shortDescription": "Annual industrial exhibition showcasing manufacturing, products, and investment opportunities in Sadat City.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Industrial_exhibition_hall.jpg/1280px-Industrial_exhibition_hall.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.3745, 30.4689]
+    },
+    "address": "Sadat City Exhibition Center, Monufia Governorate",
+    "ticketPrice": 25,
+    "openingHours": "March annually, 10:00 AM - 7:00 PM",
+    "rating": 4.1,
+    "tags": ["fair", "industrial", "manufacturing", "business", "exhibition", "annual"],
+    "sources": ["https://en.wikipedia.org/wiki/Sadat_City"]
+  },
+  {
+    "name": "Monufia Youth Festival",
+    "slug": "monufia-youth-festival",
+    "type": "events",
+    "description": "The Monufia Youth Festival is an annual celebration targeting young people with sports competitions, cultural performances, art exhibitions, and educational workshops. Events include football tournaments, athletic competitions, talent shows featuring music and dance, poetry readings, and art contests. The festival promotes healthy activities, discovers young talent, and provides platforms for creative expression. Universities, schools, and youth centers throughout the governorate participate. Workshops cover topics like career development, entrepreneurship, and social issues. The festival strengthens youth engagement and fosters a sense of community among Monufia's younger generation.",
+    "shortDescription": "Annual youth festival with sports tournaments, talent shows, art competitions, and educational workshops.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Youth_festival_activities.jpg/1280px-Youth_festival_activities.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.5645, 30.5534]
+    },
+    "address": "Shibin El Kom Youth Center, Monufia Governorate",
+    "ticketPrice": 10,
+    "openingHours": "August annually, 9:00 AM - 9:00 PM",
+    "rating": 4.3,
+    "tags": ["festival", "youth", "sports", "arts", "culture", "education", "annual"],
+    "sources": ["https://en.wikipedia.org/wiki/Monufia_Governorate"]
+  }
+]

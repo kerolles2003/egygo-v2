@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Suez National Museum",
+    "slug": "suez-national-museum",
+    "type": "archaeological",
+    "description": "The Suez National Museum documents the city's strategic importance throughout history, from ancient times through modern conflicts. The museum's exhibits include artifacts from the ancient port of Clysma, displays about the Suez Canal's construction and strategic significance, and extensive documentation of the city's role in the 1956, 1967, and 1973 wars. Personal stories of Suez residents who endured bombardment and evacuation bring emotional depth to the historical narrative, making it a powerful testament to resilience.",
+    "shortDescription": "Museum chronicling Suez's strategic history from ancient times through modern wars, featuring Canal history and war exhibits.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Regional_museum_Egypt.jpg/1280px-Regional_museum_Egypt.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.5498, 29.9668]
+    },
+    "address": "Tarh El Bahr Street, Suez, Suez Governorate",
+    "ticketPrice": 25,
+    "openingHours": "9:00 AM - 4:00 PM",
+    "rating": 4.2,
+    "tags": ["museum", "history", "Suez Canal", "military history", "archaeology"],
+    "sources": ["https://en.wikipedia.org/wiki/Suez"]
+  },
+  {
+    "name": "Ain Sokhna Beach",
+    "slug": "ain-sokhna-beach",
+    "type": "entertainment",
+    "description": "Ain Sokhna, meaning 'hot spring,' is a premier Red Sea resort destination located just 55 km from Suez city. The area boasts pristine beaches with crystal-clear turquoise waters, perfect for swimming, snorkeling, and diving. Multiple beach clubs and resorts line the coast, offering water sports, beach volleyball, and family-friendly facilities. The nearby mountains provide a dramatic backdrop, and the area's natural hot springs add therapeutic appeal. It's a favorite weekend escape for Cairo residents seeking seaside relaxation.",
+    "shortDescription": "Premier Red Sea beach resort with crystal waters, water sports, beach clubs, and natural hot springs.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Red_Sea_beach.jpg/1280px-Red_Sea_beach.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.3489, 29.6023]
+    },
+    "address": "Ain Sokhna, Suez Governorate",
+    "ticketPrice": 50,
+    "openingHours": "Open 24 hours (beach clubs vary)",
+    "rating": 4.6,
+    "tags": ["beach", "Red Sea", "resort", "swimming", "water sports", "diving"],
+    "sources": ["https://en.wikipedia.org/wiki/Ain_Sukhna"]
+  },
+  {
+    "name": "Suez Canal Authority Building",
+    "slug": "suez-canal-authority-building",
+    "type": "archaeological",
+    "description": "The historic Suez Canal Authority building is an architectural landmark representing Egypt's management of this vital waterway. While primarily an administrative building, its exterior colonial architecture and historical significance make it a notable attraction. The building symbolizes Egyptian sovereignty over the canal following nationalization in 1956. Visitors can view the impressive facade and learn about the canal's operations from nearby viewing platforms where ships can be observed navigating this engineering marvel.",
+    "shortDescription": "Historic colonial building symbolizing Egyptian sovereignty over the Suez Canal, with architectural and historical significance.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Suez_Canal_Authority.jpg/1280px-Suez_Canal_Authority.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.5567, 29.9745]
+    },
+    "address": "Ismailia Road, Suez, Suez Governorate",
+    "ticketPrice": 0,
+    "openingHours": "External viewing only",
+    "rating": 4.0,
+    "tags": ["historic building", "Suez Canal", "architecture", "landmark", "colonial"],
+    "sources": ["https://en.wikipedia.org/wiki/Suez_Canal_Authority"]
+  },
+  {
+    "name": "Green Plaza Suez",
+    "slug": "green-plaza-suez",
+    "type": "entertainment",
+    "description": "Green Plaza is Suez's modern entertainment and shopping complex, offering a contemporary retail experience with international and Egyptian brands, a cinema showing the latest films, and a diverse food court. The air-conditioned mall provides a comfortable escape from the heat with gaming zones for children, coffee shops, and regular promotional events. Its modern design and amenities have made it the city's premier destination for shopping and family entertainment.",
+    "shortDescription": "Modern shopping mall with retail stores, cinema, food court, and family entertainment facilities.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Modern_shopping_center.jpg/1280px-Modern_shopping_center.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.5423, 29.9589]
+    },
+    "address": "El Salam District, Suez, Suez Governorate",
+    "ticketPrice": 0,
+    "openingHours": "10:00 AM - 12:00 AM",
+    "rating": 4.2,
+    "tags": ["mall", "shopping", "cinema", "entertainment", "food court", "family"],
+    "sources": ["https://en.wikipedia.org/wiki/Suez"]
+  },
+  {
+    "name": "Jaz Little Venice Resort Ain Sokhna",
+    "slug": "jaz-little-venice-ain-sokhna",
+    "type": "hotels",
+    "description": "Jaz Little Venice is a luxury five-star resort in Ain Sokhna featuring Venetian-inspired architecture with canals, bridges, and gondolas. The resort offers elegant rooms and suites, private beach access, multiple swimming pools, water slides, spa facilities, and diverse dining options including Italian, Asian, and seafood restaurants. With its comprehensive all-inclusive packages, kids' club, and extensive water sports facilities, it's an ideal destination for families and couples seeking a premium Red Sea vacation experience.",
+    "shortDescription": "Luxury five-star Venetian-themed resort with private beach, multiple pools, spa, and all-inclusive packages.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Luxury_beach_resort.jpg/1280px-Luxury_beach_resort.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.3534, 29.5967]
+    },
+    "address": "Ain Sokhna, Suez Governorate",
+    "ticketPrice": 2500,
+    "openingHours": "24/7 Check-in",
+    "rating": 4.5,
+    "tags": ["resort", "luxury", "five-star", "beach", "all-inclusive", "spa", "family"],
+    "sources": ["https://en.wikipedia.org/wiki/Ain_Sukhna"]
+  },
+  {
+    "name": "Suez Plaza Hotel",
+    "slug": "suez-plaza-hotel",
+    "type": "hotels",
+    "description": "Suez Plaza Hotel is a comfortable three-star establishment in the heart of Suez city, catering to business travelers and tourists exploring the Canal region. The hotel offers clean, well-maintained rooms with modern amenities, a restaurant serving Egyptian and international cuisine, and meeting facilities for corporate events. Its central location provides easy access to the Suez Canal viewing points, local markets, and transportation hubs, making it a practical choice for visitors on business or sightseeing trips.",
+    "shortDescription": "Comfortable three-star hotel in central Suez with modern amenities and convenient access to Canal attractions.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/City_center_hotel.jpg/1280px-City_center_hotel.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.5512, 29.9701]
+    },
+    "address": "Saad Zaghloul Street, Suez, Suez Governorate",
+    "ticketPrice": 550,
+    "openingHours": "24/7 Check-in",
+    "rating": 3.8,
+    "tags": ["hotel", "three-star", "business", "central location", "budget-friendly"],
+    "sources": ["https://en.wikipedia.org/wiki/Suez"]
+  },
+  {
+    "name": "Suez Liberation Day",
+    "slug": "suez-liberation-day",
+    "type": "events",
+    "description": "Celebrated annually on October 24th, Suez Liberation Day commemorates the city's liberation from Israeli occupation in 1973 following the October War. The day features military ceremonies, parades, and wreath-laying at martyrs' memorials. Cultural performances, poetry recitations, and exhibitions document Suez's suffering during the War of Attrition and the heroism of its defenders. The entire city participates in this deeply emotional commemoration of sacrifice and ultimate victory, reinforcing local and national pride.",
+    "shortDescription": "Annual October 24 celebration commemorating the 1973 liberation with military ceremonies, parades, and cultural events.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Egyptian_military_ceremony.jpg/1280px-Egyptian_military_ceremony.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.5489, 29.9712]
+    },
+    "address": "October Square, Suez, Suez Governorate",
+    "ticketPrice": 0,
+    "openingHours": "October 24 annually, all day",
+    "rating": 4.7,
+    "tags": ["national day", "liberation", "military", "commemoration", "patriotic", "annual"],
+    "sources": ["https://en.wikipedia.org/wiki/Suez"]
+  },
+  {
+    "name": "Ain Sokhna Water Sports Festival",
+    "slug": "ain-sokhna-water-sports-festival",
+    "type": "events",
+    "description": "This annual summer festival celebrates Red Sea water sports with competitions in jet skiing, windsurfing, kitesurfing, and beach volleyball. Professional athletes and amateurs compete in various categories while spectators enjoy beachside entertainment, music performances, and food vendors. The festival includes diving demonstrations, marine conservation workshops, and exhibitions of water sports equipment. It attracts enthusiasts from across Egypt and neighboring countries, promoting Ain Sokhna as a premier water sports destination.",
+    "shortDescription": "Annual summer festival featuring water sports competitions, beach entertainment, and marine conservation activities.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Water_sports_competition.jpg/1280px-Water_sports_competition.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.3501, 29.6012]
+    },
+    "address": "Ain Sokhna Beach, Suez Governorate",
+    "ticketPrice": 30,
+    "openingHours": "July annually, 8:00 AM - 6:00 PM",
+    "rating": 4.4,
+    "tags": ["festival", "water sports", "Red Sea", "competition", "beach", "summer", "annual"],
+    "sources": ["https://en.wikipedia.org/wiki/Ain_Sukhna"]
+  }
+]

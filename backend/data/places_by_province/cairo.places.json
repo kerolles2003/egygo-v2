@@ -1,0 +1,706 @@
+{
+  "Cairo": {
+    "archaeological": [
+      {
+        "name": "Egyptian Museum",
+        "slug": "egyptian-museum-cairo",
+        "type": "archaeological",
+        "description": "A landmark museum on Tahrir Square with one of the world's most significant collections of ancient Egyptian artifacts, including royal mummies and iconic treasures spanning millennia.",
+        "shortDescription": "Iconic Tahrir Square museum with vast ancient Egyptian collections.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/en/3/3b/Egyptian_Museum_logo.png"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            31.2336,
+            30.0478
+          ]
+        },
+        "address": "Tahrir Square, Cairo",
+        "ticketPrice": 200,
+        "currency": "USD",
+        "openingHours": "9:00 AM - 7:00 PM daily",
+        "rating": 4.7,
+        "reviewsCount": 18420,
+        "tags": [
+          "museum",
+          "ancient-egypt",
+          "tutankhamun",
+          "mummies",
+          "history"
+        ],
+        "phone": "+20 2 2579 6974",
+        "website": "https://egymonuments.gov.eg/",
+        "amenities": [
+          "Guided Tours",
+          "Gift Shop",
+          "Security"
+        ],
+        "facilities": [
+          "Restrooms",
+          "Ticket Office",
+          "Information Desk"
+        ],
+        "suggestedDuration": "2-3 hours",
+        "bestTimeToVisit": "Morning on weekdays to avoid queues",
+        "tips": [
+          {
+            "text": "Arrive early for quieter galleries",
+            "category": "timing"
+          },
+          {
+            "text": "Keep your ticket for any add-on halls",
+            "category": "general"
+          },
+          {
+            "text": "Wear comfortable shoes; it’s a lot of walking",
+            "category": "general"
+          }
+        ],
+        "reviews": [
+          {
+            "userName": "Noura A.",
+            "userAvatar": "https://i.pravatar.cc/150?img=5",
+            "rating": 5,
+            "title": "A must for history lovers",
+            "comment": "So many legendary pieces in one place. Give yourself time and don’t rush.",
+            "date": "2025-10-12",
+            "helpful": 21
+          }
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Egyptian_Museum"
+        ]
+      },
+      {
+        "name": "Khan el-Khalili Bazaar",
+        "slug": "khan-el-khalili",
+        "type": "archaeological",
+        "description": "A historic bazaar and souq in Islamic Cairo, known for traditional crafts, jewelry, spices, antiques, and bustling cafés tucked into centuries-old lanes.",
+        "shortDescription": "Historic Islamic Cairo market for crafts, spices, and souvenirs.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/7/74/%D8%AE%D8%A7%D9%86_%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84%D9%8A_1.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            31.2624,
+            30.0475
+          ]
+        },
+        "address": "El-Gamaleya, Cairo Governorate",
+        "ticketPrice": 0,
+        "currency": "USD",
+        "openingHours": "9:00 AM - 11:00 PM daily",
+        "rating": 4.4,
+        "reviewsCount": 13250,
+        "tags": [
+          "bazaar",
+          "shopping",
+          "islamic-cairo",
+          "historic",
+          "souvenirs"
+        ],
+        "amenities": [
+          "Cafes",
+          "Photo Opportunities"
+        ],
+        "facilities": [
+          "ATM Nearby"
+        ],
+        "suggestedDuration": "1-2 hours",
+        "bestTimeToVisit": "Late afternoon into evening for atmosphere",
+        "tips": [
+          {
+            "text": "Negotiate prices politely; bargaining is expected",
+            "category": "money"
+          },
+          {
+            "text": "Keep small cash for quick purchases",
+            "category": "money"
+          },
+          {
+            "text": "Stay aware of your belongings in crowded lanes",
+            "category": "safety"
+          }
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Khan_el-Khalili"
+        ]
+      },
+      {
+        "name": "Citadel of Saladin",
+        "slug": "citadel-saladin",
+        "type": "archaeological",
+        "description": "A medieval Islamic fortification built in the 12th century. The Citadel complex includes major mosques and museums and offers sweeping views over Cairo.",
+        "shortDescription": "12th-century fortress complex with museums, mosques, and city views.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/9/93/Flickr_-_HuTect_ShOts_-_Citadel_of_Salah_El.Din_and_Masjid_Muhammad_Ali_%D9%82%D9%84%D8%B9%D8%A9_%D8%B5%D9%84%D8%A7%D8%AD_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D8%A8%D9%8A_%D9%88%D9%85%D8%B3%D8%AC%D8%AF_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A_-_Cairo_-_Egypt_-_17_04_2010_%284%29.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            31.2606,
+            30.0288
+          ]
+        },
+        "address": "Al Abageyah, Cairo Governorate",
+        "ticketPrice": 180,
+        "currency": "USD",
+        "openingHours": "8:00 AM - 5:00 PM daily",
+        "rating": 4.6,
+        "reviewsCount": 10410,
+        "tags": [
+          "fortress",
+          "islamic",
+          "saladin",
+          "historic",
+          "views"
+        ],
+        "amenities": [
+          "Guided Tours",
+          "Photo Opportunities",
+          "Gift Shop"
+        ],
+        "facilities": [
+          "Restrooms",
+          "Ticket Office"
+        ],
+        "suggestedDuration": "2-3 hours",
+        "bestTimeToVisit": "Late afternoon for golden light over the city",
+        "tips": [
+          {
+            "text": "Bring water—there’s a lot of walking in open areas",
+            "category": "general"
+          },
+          {
+            "text": "Dress modestly when entering mosques",
+            "category": "general"
+          }
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cairo_Citadel"
+        ]
+      },
+      {
+        "name": "Mosque of Muhammad Ali (Alabaster Mosque)",
+        "slug": "muhammad-ali-mosque-cairo",
+        "type": "archaeological",
+        "description": "An Ottoman-style mosque inside the Cairo Citadel, famed for its alabaster-clad interior and dramatic skyline presence.",
+        "shortDescription": "Citadel mosque with iconic skyline views and alabaster interiors.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/4/49/%D8%AC%D8%A7%D9%85%D8%B9_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%84%D9%8A.JPG"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            31.2619,
+            30.0296
+          ]
+        },
+        "address": "Cairo Citadel, Al Abageyah, Cairo",
+        "ticketPrice": 180,
+        "currency": "USD",
+        "openingHours": "8:00 AM - 5:00 PM daily",
+        "rating": 4.7,
+        "reviewsCount": 8940,
+        "tags": [
+          "mosque",
+          "citadel",
+          "views",
+          "architecture"
+        ],
+        "amenities": [
+          "Photo Opportunities"
+        ],
+        "facilities": [
+          "Restrooms"
+        ],
+        "suggestedDuration": "45 minutes - 1 hour",
+        "bestTimeToVisit": "Afternoon for views and cooler temperatures",
+        "tips": [
+          {
+            "text": "Remove shoes before entering prayer halls",
+            "category": "general"
+          },
+          {
+            "text": "Check prayer times if you want quiet interiors",
+            "category": "timing"
+          }
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mosque_of_Muhammad_Ali"
+        ]
+      },
+      {
+        "name": "Al-Azhar Mosque",
+        "slug": "al-azhar-mosque",
+        "type": "archaeological",
+        "description": "A historic mosque founded in the Fatimid era and one of the most influential centers of Islamic learning.",
+        "shortDescription": "A major historic mosque and global center of Islamic learning.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/b/b1/Cairo_-_Islamic_district_-_Al_Azhar_Mosque_and_University.JPG"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            31.2628,
+            30.0458
+          ]
+        },
+        "address": "Al-Darb Al-Ahmar, Cairo",
+        "ticketPrice": 0,
+        "currency": "USD",
+        "openingHours": "Open for prayers; visits outside prayer times",
+        "rating": 4.7,
+        "reviewsCount": 7020,
+        "tags": [
+          "mosque",
+          "islamic",
+          "historic",
+          "fatimid"
+        ],
+        "amenities": [
+          "Photo Opportunities"
+        ],
+        "facilities": [],
+        "suggestedDuration": "30-45 minutes",
+        "bestTimeToVisit": "Mid-morning between prayer times",
+        "tips": [
+          {
+            "text": "Dress modestly and be respectful during prayers",
+            "category": "general"
+          }
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Al-Azhar_Mosque"
+        ]
+      },
+      {
+        "name": "Mosque-Madrasa of Sultan Hassan",
+        "slug": "sultan-hassan-mosque-cairo",
+        "type": "archaeological",
+        "description": "A monumental Mamluk-era mosque and madrasa known for its scale, stonework, and serene inner courtyard.",
+        "shortDescription": "One of Cairo’s most impressive Mamluk monuments.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/8/84/Flickr_-_archer10_%28Dennis%29_-_Egypt-13A-061_%28cropped%29.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            31.2596,
+            30.0293
+          ]
+        },
+        "address": "Salah Salem St, Cairo",
+        "ticketPrice": 120,
+        "currency": "USD",
+        "openingHours": "9:00 AM - 5:00 PM daily",
+        "rating": 4.8,
+        "reviewsCount": 4120,
+        "tags": [
+          "mamluk",
+          "mosque",
+          "architecture",
+          "historic"
+        ],
+        "amenities": [
+          "Guided Tours"
+        ],
+        "facilities": [
+          "Restrooms"
+        ],
+        "suggestedDuration": "45 minutes - 1 hour",
+        "bestTimeToVisit": "Weekday mornings",
+        "tips": [
+          {
+            "text": "Bring a light jacket—interiors can feel cool",
+            "category": "general"
+          }
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mosque-Madrasa_of_Sultan_Hassan"
+        ]
+      }
+    ],
+    "entertainment": [
+      {
+        "name": "Cairo Tower",
+        "slug": "cairo-tower",
+        "type": "entertainment",
+        "description": "A 187-meter tower on Gezira Island with panoramic city views and a revolving restaurant.",
+        "shortDescription": "Observation tower with 360° Cairo views.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/8/83/Cairo_Tower_%2814795997855%29.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            31.2245,
+            30.0459
+          ]
+        },
+        "address": "Gezira Island, Zamalek, Cairo",
+        "ticketPrice": 150,
+        "currency": "USD",
+        "openingHours": "9:00 AM - 12:00 AM daily",
+        "rating": 4.3,
+        "reviewsCount": 9650,
+        "tags": [
+          "tower",
+          "views",
+          "restaurant",
+          "landmark"
+        ],
+        "phone": "+20 2 2736 5112",
+        "amenities": [
+          "Observation Deck",
+          "Restaurant"
+        ],
+        "facilities": [
+          "Ticket Office",
+          "Restrooms"
+        ],
+        "suggestedDuration": "1 hour",
+        "bestTimeToVisit": "Sunset for the best skyline views",
+        "tips": [
+          {
+            "text": "Go near sunset; lines may be longer but views are best",
+            "category": "timing"
+          },
+          {
+            "text": "Bring a light layer—wind can be strong at the top",
+            "category": "general"
+          }
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cairo_Tower"
+        ]
+      },
+      {
+        "name": "Al-Azhar Park",
+        "slug": "al-azhar-park",
+        "type": "entertainment",
+        "description": "A celebrated urban park with landscaped gardens, walking paths, cafés, and scenic views over historic Cairo.",
+        "shortDescription": "Green escape with sweeping views of old Cairo.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/6/63/Al_Azhar_park_Egpyt.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            31.2655,
+            30.0353
+          ]
+        },
+        "address": "Salah Salem St, Cairo",
+        "ticketPrice": 20,
+        "currency": "USD",
+        "openingHours": "9:00 AM - 10:00 PM daily",
+        "rating": 4.6,
+        "reviewsCount": 11230,
+        "tags": [
+          "park",
+          "gardens",
+          "family",
+          "views",
+          "picnic"
+        ],
+        "phone": "+20 2 2510 7378",
+        "amenities": [
+          "Restaurants",
+          "Walking Paths",
+          "Photo Opportunities"
+        ],
+        "facilities": [
+          "Restrooms",
+          "Parking"
+        ],
+        "suggestedDuration": "1-2 hours",
+        "bestTimeToVisit": "Late afternoon and evening",
+        "tips": [
+          {
+            "text": "Weekends get busy; weekdays are calmer",
+            "category": "timing"
+          },
+          {
+            "text": "Bring a picnic blanket if you plan to sit on the lawns",
+            "category": "general"
+          }
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Al-Azhar_Park"
+        ]
+      },
+      {
+        "name": "Cairo Opera House",
+        "slug": "cairo-opera-house",
+        "type": "entertainment",
+        "description": "Cairo’s main performing arts venue, hosting opera, concerts, ballet, and cultural events in the Gezira district.",
+        "shortDescription": "Top venue for concerts, opera, and ballet.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/c/c3/Cairo_opera_house.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            31.2242,
+            30.0428
+          ]
+        },
+        "address": "Gezira, Zamalek, Cairo",
+        "ticketPrice": 0,
+        "currency": "USD",
+        "openingHours": "Event-dependent",
+        "rating": 4.6,
+        "reviewsCount": 5360,
+        "tags": [
+          "culture",
+          "concerts",
+          "opera",
+          "ballet"
+        ],
+        "amenities": [
+          "Performances",
+          "Cafes Nearby"
+        ],
+        "facilities": [
+          "Restrooms"
+        ],
+        "suggestedDuration": "2-3 hours",
+        "bestTimeToVisit": "Evenings for performances",
+        "tips": [
+          {
+            "text": "Check the schedule and book ahead for popular shows",
+            "category": "timing"
+          }
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cairo_Opera_House"
+        ]
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Four Seasons Hotel Cairo at Nile Plaza",
+        "slug": "four-seasons-nile-plaza",
+        "type": "hotels",
+        "description": "Luxury 5-star hotel on the Nile Corniche with upscale dining, spa services, and refined rooms in a central location.",
+        "shortDescription": "Luxury Nile-front hotel with top-tier amenities.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/en/thumb/a/a1/Four_Seasons_logo.svg/250px-Four_Seasons_logo.svg.png"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            31.2282,
+            30.0407
+          ]
+        },
+        "address": "1089 Corniche El Nil, Cairo",
+        "ticketPrice": 0,
+        "currency": "USD",
+        "openingHours": "24 hours",
+        "rating": 4.8,
+        "reviewsCount": 6200,
+        "stars": 5,
+        "tags": [
+          "luxury",
+          "nile-view",
+          "5-star",
+          "spa",
+          "business"
+        ],
+        "phone": "+20 2 2791 7000",
+        "website": "https://www.fourseasons.com/cairogp/",
+        "amenities": [
+          "WiFi",
+          "Spa",
+          "Pool",
+          "Restaurants",
+          "Concierge"
+        ],
+        "facilities": [
+          "Parking",
+          "Business Center"
+        ],
+        "suggestedDuration": "1-3 nights",
+        "bestTimeToVisit": "Autumn and spring",
+        "sources": [
+          "https://www.fourseasons.com/cairogp/"
+        ]
+      },
+      {
+        "name": "Kempinski Nile Hotel",
+        "slug": "kempinski-nile-hotel",
+        "type": "hotels",
+        "description": "A contemporary luxury hotel in Garden City, known for polished service, elegant rooms, and Nile-adjacent location.",
+        "shortDescription": "Contemporary 5-star hotel in Garden City.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Kempinski_Logo_2015.svg/250px-Kempinski_Logo_2015.svg.png"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            31.2308,
+            30.0372
+          ]
+        },
+        "address": "12 Ahmed Ragheb St, Cairo",
+        "ticketPrice": 0,
+        "currency": "USD",
+        "openingHours": "24 hours",
+        "rating": 4.6,
+        "reviewsCount": 4880,
+        "stars": 5,
+        "tags": [
+          "luxury",
+          "nile-view",
+          "5-star",
+          "fine-dining"
+        ],
+        "phone": "+20 2 2798 0000",
+        "website": "https://www.kempinski.com/en/cairo/nile-hotel",
+        "amenities": [
+          "WiFi",
+          "Spa",
+          "Rooftop Pool",
+          "Restaurants"
+        ],
+        "facilities": [
+          "Parking"
+        ],
+        "suggestedDuration": "1-3 nights",
+        "bestTimeToVisit": "Autumn and spring",
+        "sources": [
+          "https://www.kempinski.com/en/cairo/nile-hotel"
+        ]
+      },
+      {
+        "name": "Steigenberger Hotel El Tahrir",
+        "slug": "steigenberger-el-tahrir-cairo",
+        "type": "hotels",
+        "description": "Modern hotel near Tahrir Square with quick access to museums and downtown districts.",
+        "shortDescription": "Comfortable central hotel near Tahrir Square.",
+        "images": [
+          "https://res.cloudinary.com/dr0vwz9uc/image/upload/v1765894413/egygo/places/cairo/steigenberger-el-tahrir-cairo.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            31.2356,
+            30.0455
+          ]
+        },
+        "address": "Kasr El Nil, Cairo",
+        "ticketPrice": 0,
+        "currency": "USD",
+        "openingHours": "24 hours",
+        "rating": 4.5,
+        "reviewsCount": 3560,
+        "stars": 4,
+        "tags": [
+          "central",
+          "business",
+          "comfortable"
+        ],
+        "amenities": [
+          "WiFi",
+          "Restaurant",
+          "Gym"
+        ],
+        "facilities": [
+          "Parking"
+        ],
+        "suggestedDuration": "1-3 nights",
+        "bestTimeToVisit": "Year-round",
+        "sources": [
+          "https://www.steigenberger.com/en/hotels/all-hotels/egypt/cairo/steigenberger-hotel-el-tahrir"
+        ]
+      }
+    ],
+    "events": [
+      {
+        "name": "Cairo International Film Festival",
+        "slug": "cairo-film-festival",
+        "type": "events",
+        "description": "A long-running annual festival showcasing international and Arab cinema with screenings and industry events across Cairo venues.",
+        "shortDescription": "Annual film festival showcasing international and Arab cinema.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/en/b/bf/Cairo_International_Film_Festival.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            31.2232,
+            30.0561
+          ]
+        },
+        "address": "Cairo Opera House area, Gezira, Cairo",
+        "ticketPrice": 100,
+        "currency": "USD",
+        "openingHours": "Varies by program",
+        "rating": 4.5,
+        "reviewsCount": 2410,
+        "tags": [
+          "film",
+          "festival",
+          "cultural",
+          "international"
+        ],
+        "eventDate": null,
+        "eventEndDate": null,
+        "tips": [
+          {
+            "text": "Check the official program and venues before you go",
+            "category": "timing"
+          }
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cairo_International_Film_Festival"
+        ]
+      },
+      {
+        "name": "Cairo Jazz Festival",
+        "slug": "cairo-jazz-festival",
+        "type": "events",
+        "description": "A festival celebrating jazz and world music featuring international and Egyptian artists across multiple Cairo venues.",
+        "shortDescription": "Jazz and world music festival across Cairo venues.",
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/d/db/Cairo_From_Tower_%28cropped%29.jpg"
+        ],
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            31.2245,
+            30.0459
+          ]
+        },
+        "address": "Various venues, Cairo",
+        "ticketPrice": 200,
+        "currency": "USD",
+        "openingHours": "Varies by venue",
+        "rating": 4.4,
+        "reviewsCount": 1680,
+        "tags": [
+          "music",
+          "jazz",
+          "festival",
+          "live-performance"
+        ],
+        "eventDate": null,
+        "eventEndDate": null,
+        "tips": [
+          {
+            "text": "Arrive early for better seating at small venues",
+            "category": "timing"
+          }
+        ],
+        "sources": [
+          "https://cairojazzfestival.com/"
+        ]
+      }
+    ]
+  }
+}

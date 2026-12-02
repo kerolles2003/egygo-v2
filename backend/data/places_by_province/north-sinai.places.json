@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Pelusium Archaeological Site",
+    "slug": "pelusium-archaeological-site",
+    "type": "archaeological",
+    "description": "Pelusium was one of ancient Egypt's most important frontier cities, guarding the eastern Delta and the route between Egypt and Asia. The archaeological site preserves ruins from Pharaonic through Roman and Byzantine periods, including city walls, theater remains, temples, and residential areas. Pelusium witnessed many historical events including Persian invasions, Alexander's conquest, and early Christian developments. The site's strategic location made it crucial for Egypt's defense and trade. Excavations continue to reveal artifacts documenting this major port city's role in Egypt's interactions with the wider Mediterranean and Near Eastern worlds.",
+    "shortDescription": "Ancient frontier city ruins spanning Pharaonic to Byzantine periods, showing Egypt's eastern gateway history.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Ancient_ruins_Sinai.jpg/1280px-Ancient_ruins_Sinai.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.5500, 31.0333]
+    },
+    "address": "Tell el-Farama, North Sinai Governorate",
+    "ticketPrice": 40,
+    "openingHours": "8:00 AM - 4:00 PM",
+    "rating": 4.0,
+    "tags": ["archaeology", "ancient city", "frontier", "Pharaonic", "Roman", "Byzantine"],
+    "sources": ["https://en.wikipedia.org/wiki/Pelusium"]
+  },
+  {
+    "name": "North Sinai Museum",
+    "slug": "north-sinai-museum",
+    "type": "archaeological",
+    "description": "The North Sinai Museum in El Arish showcases the region's archaeological heritage and Bedouin cultural traditions. Collections include artifacts from Pelusium and other ancient sites, demonstrating Sinai's historical role as a land bridge between continents. Exhibits cover Pharaonic, Persian, Greek, Roman, and Islamic periods. Special sections document traditional Bedouin life including clothing, jewelry, tools, and household items. The museum educates visitors about Sinai's unique position in Egyptian and world history while preserving Bedouin cultural heritage that remains vital in contemporary North Sinai communities.",
+    "shortDescription": "Museum featuring archaeological finds from Sinai sites and extensive Bedouin cultural heritage exhibits.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Regional_Sinai_museum.jpg/1280px-Regional_Sinai_museum.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.7989, 31.1312]
+    },
+    "address": "23rd of July Street, El Arish, North Sinai Governorate",
+    "ticketPrice": 25,
+    "openingHours": "9:00 AM - 4:00 PM",
+    "rating": 3.9,
+    "tags": ["museum", "archaeology", "Bedouin culture", "Sinai", "heritage"],
+    "sources": ["https://en.wikipedia.org/wiki/El_Arish"]
+  },
+  {
+    "name": "El Arish Beach and Corniche",
+    "slug": "el-arish-beach",
+    "type": "entertainment",
+    "description": "El Arish's Mediterranean beach features distinctive black sand and palm-lined corniche creating a unique coastal atmosphere. The beach stretches for kilometers, offering swimming, sunbathing, and beach activities. The corniche promenade includes walking paths, cafes, restaurants serving fresh seafood and Bedouin specialties, and vendors selling traditional crafts. Palm trees provide shade and tropical ambiance unusual for Mediterranean Egypt. During summer, the beach becomes a popular destination for families seeking seaside relaxation. The combination of black sand beaches, palm trees, and Bedouin cultural influences creates a distinctive experience different from other Egyptian coastal areas.",
+    "shortDescription": "Unique black-sand Mediterranean beach with palm-lined corniche, seafood restaurants, and Bedouin crafts.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/El_Arish_beach.jpg/1280px-El_Arish_beach.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.8123, 31.1389]
+    },
+    "address": "Mediterranean Corniche, El Arish, North Sinai Governorate",
+    "ticketPrice": 0,
+    "openingHours": "Open 24 hours",
+    "rating": 4.2,
+    "tags": ["beach", "Mediterranean", "corniche", "black sand", "seafood", "Bedouin"],
+    "sources": ["https://en.wikipedia.org/wiki/El_Arish"]
+  },
+  {
+    "name": "Zaranik Protected Area",
+    "slug": "zaranik-protected-area",
+    "type": "entertainment",
+    "description": "Zaranik Protected Area is a vital wetland ecosystem on the Mediterranean coast serving as a crucial stopover for migratory birds traveling between Europe, Asia, and Africa. The protected area includes coastal lagoons, salt marshes, and sand dunes supporting diverse wildlife. Birdwatchers can observe hundreds of species during migration seasons, including rare and endangered birds. The visitor center provides information about the ecosystem and conservation efforts. Guided tours explore different habitats while minimizing environmental impact. Zaranik demonstrates North Sinai's ecological importance and commitment to protecting natural heritage while offering unique nature-based tourism experiences.",
+    "shortDescription": "Coastal wetland protected area offering birdwatching, nature trails, and unique ecosystem exploration.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Wetland_protected_area.jpg/1280px-Wetland_protected_area.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [32.9500, 31.0667]
+    },
+    "address": "Zaranik, North Sinai Governorate",
+    "ticketPrice": 30,
+    "openingHours": "7:00 AM - 5:00 PM",
+    "rating": 4.4,
+    "tags": ["protected area", "wetland", "birdwatching", "nature", "conservation", "eco-tourism"],
+    "sources": ["https://en.wikipedia.org/wiki/Zaranik_Protectorate"]
+  },
+  {
+    "name": "Semiramis Hotel El Arish",
+    "slug": "semiramis-hotel-el-arish",
+    "type": "hotels",
+    "description": "Semiramis Hotel is El Arish's established three-star property offering comfortable accommodations near the Mediterranean. The hotel features clean rooms with modern amenities, a restaurant serving Egyptian and Bedouin-influenced cuisine, and proximity to the beach and corniche. The staff provides information about local attractions and can arrange tours to archaeological sites and Bedouin communities. While facilities are standard three-star, the hotel's reliable service, reasonable rates, and convenient location make it suitable for travelers exploring North Sinai's unique cultural and natural attractions.",
+    "shortDescription": "Three-star hotel near the beach with Bedouin-influenced cuisine and convenient access to Sinai attractions.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Coastal_city_hotel.jpg/1280px-Coastal_city_hotel.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.8045, 31.1334]
+    },
+    "address": "Fouad Zekry Street, El Arish, North Sinai Governorate",
+    "ticketPrice": 400,
+    "openingHours": "24/7 Check-in",
+    "rating": 3.6,
+    "tags": ["hotel", "three-star", "beach access", "Bedouin cuisine", "Sinai"],
+    "sources": ["https://en.wikipedia.org/wiki/El_Arish"]
+  },
+  {
+    "name": "Sinai Sun Hotel",
+    "slug": "sinai-sun-hotel",
+    "type": "hotels",
+    "description": "Sinai Sun Hotel provides budget-friendly accommodations for travelers exploring North Sinai on limited budgets. The two-star hotel offers basic but clean rooms with essential amenities, air conditioning, and private bathrooms. A small restaurant serves simple Egyptian meals and traditional Bedouin dishes. While modest, the hotel's affordable rates, friendly Bedouin hospitality, and helpful staff who assist with local travel arrangements make it practical for budget travelers, adventure seekers, and those interested in experiencing authentic Sinai culture. The informal atmosphere encourages interaction with local staff and other travelers.",
+    "shortDescription": "Budget hotel with basic rooms, Bedouin hospitality, and affordable rates for adventurous travelers.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Simple_local_hotel.jpg/1280px-Simple_local_hotel.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.7967, 31.1289]
+    },
+    "address": "El Galaa Street, El Arish, North Sinai Governorate",
+    "ticketPrice": 180,
+    "openingHours": "24/7 Check-in",
+    "rating": 3.1,
+    "tags": ["hotel", "budget", "Bedouin", "affordable", "backpacker"],
+    "sources": ["https://en.wikipedia.org/wiki/North_Sinai_Governorate"]
+  },
+  {
+    "name": "Sinai Liberation Day Celebration",
+    "slug": "sinai-liberation-day",
+    "type": "events",
+    "description": "Sinai Liberation Day on April 25th celebrates the final Israeli withdrawal from Sinai following the 1979 Egypt-Israel Peace Treaty. The day holds special significance in North Sinai with celebrations including flag-raising ceremonies, military parades, speeches by officials, and cultural performances. Schools, government buildings, and homes display Egyptian flags. The event commemorates Egypt's successful diplomatic and military efforts to regain Sinai, honoring those who fought in 1973 and subsequent operations. Cultural programs highlight Sinai's heritage and importance to Egyptian identity. It's a day of national pride especially meaningful for Sinai residents.",
+    "shortDescription": "Annual April 25 celebration commemorating Sinai's return with parades, ceremonies, and cultural programs.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/National_celebration_parade.jpg/1280px-National_celebration_parade.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.8001, 31.1323]
+    },
+    "address": "Liberation Square, El Arish, North Sinai Governorate",
+    "ticketPrice": 0,
+    "openingHours": "April 25 annually, all day",
+    "rating": 4.5,
+    "tags": ["national day", "liberation", "celebration", "Sinai", "patriotic", "annual"],
+    "sources": ["https://en.wikipedia.org/wiki/Sinai_Peninsula"]
+  },
+  {
+    "name": "Bedouin Heritage Festival",
+    "slug": "bedouin-heritage-festival",
+    "type": "events",
+    "description": "The annual Bedouin Heritage Festival celebrates the traditional culture of Sinai's Bedouin communities through performances, crafts, and cultural exchanges. The multi-day event features traditional Bedouin music and poetry, folk dances, camel races, and demonstrations of desert survival skills. Craftspeople display traditional weaving, embroidery, jewelry-making, and other handicrafts. Bedouin cuisine including zarb (underground-cooked meat) and traditional bread is prepared using traditional methods. Storytelling sessions share Bedouin oral traditions and history. The festival preserves indigenous culture while promoting understanding and appreciation of Bedouin contributions to Sinai's unique identity.",
+    "shortDescription": "Annual festival celebrating Bedouin culture with music, crafts, camel races, traditional food, and storytelling.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Bedouin_cultural_festival.jpg/1280px-Bedouin_cultural_festival.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.8067, 31.1345]
+    },
+    "address": "El Arish Cultural Center, North Sinai Governorate",
+    "ticketPrice": 25,
+    "openingHours": "March annually, 3:00 PM - 10:00 PM",
+    "rating": 4.6,
+    "tags": ["festival", "Bedouin", "heritage", "crafts", "culture", "traditional", "annual"],
+    "sources": ["https://en.wikipedia.org/wiki/Bedouin"]
+  }
+]

@@ -1,0 +1,193 @@
+/* Otp.module.css - Adapted from RegisterModal.module.css */
+
+.pageWrapper {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: url("/images/3.svg") center/cover no-repeat; /* Use same background or similar */
+  position: relative;
+}
+
+.pageOverlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  z-index: 1;
+}
+
+.container {
+  display: flex;
+  width: 100%;
+  max-width: 900px;
+  height: auto;
+  min-height: 500px;
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  position: relative;
+  z-index: 2;
+  margin: 20px;
+  animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* Left Section (Image) */
+.imageSection {
+  flex: 1;
+  background: url("/images/3.svg") center/cover no-repeat;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 40px;
+  color: white;
+}
+
+.imageOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.1) 60%);
+  z-index: 1;
+}
+
+.imageContent {
+  position: relative;
+  z-index: 2;
+  text-align: left;
+}
+
+.imageContent h2 {
+  font-size: 26px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.imageContent p {
+  font-size: 15px;
+  opacity: 0.9;
+  line-height: 1.5;
+}
+
+/* Right Section (Form) */
+.formSection {
+  flex: 1;
+  background: #fff;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center; /* Center content for OTP */
+  text-align: center;
+}
+
+.heading {
+  font-size: 24px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.subHeading {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.otpInputs {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.otpBox {
+  width: 50px;
+  height: 60px;
+  border-radius: 10px;
+  border: 1px solid #e0e0e0;
+  background: #fdfdfd;
+  font-size: 24px;
+  font-weight: 700;
+  text-align: center;
+  transition: all 0.2s ease;
+  outline: none;
+  color: #333;
+}
+
+.otpBox:focus {
+  border-color: #E85F25;
+  box-shadow: 0 0 0 4px rgba(232, 95, 37, 0.1);
+  background: #fff;
+}
+
+.submitBtn {
+  background-color: #d2a16e;
+  color: white;
+  border: none;
+  padding: 14px 40px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.1s ease, box-shadow 0.2s ease;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.submitBtn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(124, 58, 237, 0.3);
+}
+
+.resendLink {
+  background: none;
+  border: none;
+  color: #7C3AED;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 15px;
+  text-decoration: underline;
+}
+
+.errorText {
+  color: #dc2626;
+  font-size: 13px;
+  margin-top: 10px;
+  background: #fef2f2;
+  padding: 8px;
+  border-radius: 6px;
+  width: 100%;
+}
+
+.successWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.successIcon {
+  margin: 20px 0;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    height: auto;
+    max-height: 90vh;
+  }
+
+  .imageSection {
+    display: none; /* Hide image on mobile like modal */
+  }
+}

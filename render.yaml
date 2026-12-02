@@ -1,0 +1,82 @@
+# Render Blueprint for EgyGo (monorepo: backend/ + frontend/)
+# Database: MongoDB Atlas (Render has no managed MongoDB) -> set MONGO_URI.
+# Variables marked `sync: false` are entered in the Render dashboard; never commit their values.
+
+services:
+  # ---------- Backend: Express REST API + Socket.IO ----------
+  - type: web
+    name: egygo-api
+    runtime: node
+    plan: free
+    region: frankfurt
+    rootDir: backend
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: NODE_ENV
+        value: production
+      # Required at startup
+      - key: MONGO_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CLOUDINARY_CLOUD_NAME
+        sync: false
+      - key: CLOUDINARY_API_KEY
+        sync: false
+      - key: CLOUDINARY_API_SECRET
+        sync: false
+      # URLs (see REPORT.md for exact values)
+      - key: FRONTEND_URL          # https://egygo-web.onrender.com
+        sync: false
+      - key: STRIPE_SUCCESS_URL    # https://egygo-web.onrender.com/my-trips/{tripId}/payment/success?session_id={CHECKOUT_SESSION_ID}
+        sync: false
+      # Features
+      - key: BREVO_API_KEY         # emails (OTP, password reset)
+        sync: false
+      - key: EMAIL_FROM            # sender address verified in Brevo
+        sync: false
+      - key: EMAIL_FROM_NAME
+        value: EgyGo
+      - key: STRIPE_SECRET_KEY
+        sync: false
+      - key: STRIPE_WEBHOOK_SECRET
+        sync: false
+      - key: AGORA_APP_ID
+        sync: false
+      - key: AGORA_APP_CERTIFICATE
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: FIREBASE_SERVICE_ACCOUNT   # optional: push notifications
+        sync: false
+
+  # ---------- Frontend: Next.js (server-rendered, `next start`) ----------
+  - type: web
+    name: egygo-web
+    runtime: node
+    plan: free
+    region: frankfurt
+    rootDir: frontend
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: NEXT_TELEMETRY_DISABLED
+        value: "1"
+      # Baked in at build time: redeploy after changing
+      - key: NEXT_PUBLIC_API_URL     # https://egygo-api.onrender.com   (no /api)
+        sync: false
+      - key: NEXT_PUBLIC_SOCKET_URL  # https://egygo-api.onrender.com
+        sync: false
+      - key: NEXT_PUBLIC_BASE_URL    # https://egygo-web.onrender.com
+        sync: false
+      - key: NEXT_PUBLIC_GOOGLE_MAPS_API_KEY
+        sync: false
+      - key: NEXT_PUBLIC_MAPBOX_TOKEN
+        sync: false

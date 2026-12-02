@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Rommel Museum (Military Museum)",
+    "slug": "rommel-museum",
+    "type": "archaeological",
+    "description": "The Rommel Museum, housed in a cave that served as German Field Marshal Erwin Rommel's headquarters during World War II's North African Campaign, documents the dramatic battles fought in Egypt's Western Desert. Exhibits include military equipment, weapons, uniforms, maps, photographs, and personal items from British, German, Italian, and Allied forces. The museum tells the story of the El Alamein battles that proved decisive in halting the Axis advance. The cave location itself provides atmospheric context, and the museum honors all combatants while educating visitors about this crucial theater of World War II.",
+    "shortDescription": "WWII museum in Rommel's cave headquarters featuring military artifacts and North African Campaign history.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Rommel_Museum_Egypt.jpg/1280px-Rommel_Museum_Egypt.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [28.9545, 30.8324]
+    },
+    "address": "El Alamein, Matrouh Governorate",
+    "ticketPrice": 50,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "rating": 4.6,
+    "tags": ["museum", "WWII", "military history", "El Alamein", "Rommel"],
+    "sources": ["https://en.wikipedia.org/wiki/Rommel_Museum"]
+  },
+  {
+    "name": "Siwa Oasis - Temple of the Oracle",
+    "slug": "siwa-temple-oracle",
+    "type": "archaeological",
+    "description": "The Temple of the Oracle at Siwa is one of Egypt's most mystical ancient sites, famous as the place where Alexander the Great consulted the oracle of Amun and was confirmed as a deity. Built in the 6th century BCE atop a rocky outcrop, the temple ruins offer spectacular desert views. The site's remote location in Siwa Oasis, 560 km from Cairo, adds to its allure. Visitors can explore the partially preserved temple structure while imagining the dramatic moment when Alexander received the oracle's pronouncement. The combination of ancient history, dramatic landscape, and Alexander legend makes it unforgettable.",
+    "shortDescription": "Ancient oracle temple where Alexander the Great was declared divine, offering desert views in remote Siwa Oasis.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Temple_of_the_Oracle_Siwa.jpg/1280px-Temple_of_the_Oracle_Siwa.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [25.5167, 29.2000]
+    },
+    "address": "Aghurmi, Siwa Oasis, Matrouh Governorate",
+    "ticketPrice": 60,
+    "openingHours": "8:00 AM - 5:00 PM",
+    "rating": 4.8,
+    "tags": ["temple", "oracle", "Alexander the Great", "ancient", "Siwa", "desert"],
+    "sources": ["https://en.wikipedia.org/wiki/Siwa_Oasis"]
+  },
+  {
+    "name": "Marsa Matrouh Beach and Corniche",
+    "slug": "marsa-matrouh-beach",
+    "type": "entertainment",
+    "description": "Marsa Matrouh boasts some of Egypt's most beautiful Mediterranean beaches with white sand and stunning turquoise waters. The city's corniche stretches along the coast, featuring beaches like Cleopatra Beach, Rommel Beach, and the protected Agiba Beach with its dramatic cliffs. Beach clubs offer chairs, umbrellas, and water sports, while the promenade is lined with cafes, restaurants serving fresh seafood, and ice cream shops. Summer months transform Marsa Matrouh into a bustling resort destination popular with Egyptian families seeking seaside vacations. The pristine beaches and clear waters rival any Mediterranean destination.",
+    "shortDescription": "Stunning white-sand Mediterranean beaches with turquoise waters, beach clubs, and seafood restaurants.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Marsa_Matrouh_beach.jpg/1280px-Marsa_Matrouh_beach.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [27.2373, 31.3543]
+    },
+    "address": "Mediterranean Corniche, Marsa Matrouh, Matrouh Governorate",
+    "ticketPrice": 0,
+    "openingHours": "Open 24 hours",
+    "rating": 4.7,
+    "tags": ["beach", "Mediterranean", "corniche", "swimming", "water sports", "resort"],
+    "sources": ["https://en.wikipedia.org/wiki/Marsa_Matruh"]
+  },
+  {
+    "name": "Siwa Oasis - Cleopatra's Bath and Salt Lakes",
+    "slug": "siwa-cleopatra-bath",
+    "type": "entertainment",
+    "description": "Siwa Oasis offers unique natural attractions including Cleopatra's Bath, a natural spring pool where legend says Cleopatra swam, and stunning salt lakes. The spring provides refreshing swimming in crystal-clear water surrounded by palm trees and desert landscapes. Nearby salt lakes create surreal landscapes where visitors can float effortlessly in hyper-saline water similar to the Dead Sea. Sunset over the salt lakes produces spectacular photography opportunities with reflections creating mirror-like effects. Siwa's unique desert ecosystem, traditional Berber culture, and natural wonders make it one of Egypt's most distinctive destinations.",
+    "shortDescription": "Natural spring pool and surreal salt lakes offering unique swimming and stunning desert landscapes in Siwa Oasis.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Cleopatra_Bath_Siwa.jpg/1280px-Cleopatra_Bath_Siwa.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [25.4667, 29.2167]
+    },
+    "address": "Siwa Oasis, Matrouh Governorate",
+    "ticketPrice": 20,
+    "openingHours": "8:00 AM - sunset",
+    "rating": 4.9,
+    "tags": ["natural spring", "salt lakes", "swimming", "desert", "Siwa", "nature"],
+    "sources": ["https://en.wikipedia.org/wiki/Siwa_Oasis"]
+  },
+  {
+    "name": "Jaz Almaza Bay Resort",
+    "slug": "jaz-almaza-bay-resort",
+    "type": "hotels",
+    "description": "Jaz Almaza Bay is a luxury five-star resort on the North Coast offering pristine Mediterranean beachfront, multiple swimming pools, water sports facilities, and comprehensive entertainment. The resort features spacious rooms and chalets with sea views, diverse restaurants serving international and Egyptian cuisine, a spa with massage and beauty treatments, and kids' clubs. All-inclusive packages provide excellent value. The extensive grounds include beautifully landscaped gardens, beach volleyball courts, and evening entertainment programs. Its location between Alexandria and Marsa Matrouh makes it ideal for Mediterranean beach vacations.",
+    "shortDescription": "Five-star beachfront resort with all-inclusive packages, multiple pools, spa, and comprehensive entertainment.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Mediterranean_luxury_resort.jpg/1280px-Mediterranean_luxury_resort.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [28.4523, 31.0234]
+    },
+    "address": "North Coast, Matrouh Governorate",
+    "ticketPrice": 2200,
+    "openingHours": "24/7 Check-in",
+    "rating": 4.5,
+    "tags": ["resort", "five-star", "beach", "luxury", "all-inclusive", "Mediterranean"],
+    "sources": ["https://en.wikipedia.org/wiki/Matrouh_Governorate"]
+  },
+  {
+    "name": "Beau Site Hotel Marsa Matrouh",
+    "slug": "beau-site-hotel-matrouh",
+    "type": "hotels",
+    "description": "Beau Site Hotel is an established three-star property on Marsa Matrouh's corniche offering comfortable beachfront accommodations at reasonable rates. The hotel features clean rooms with sea or city views, a restaurant serving Egyptian and Mediterranean cuisine with emphasis on fresh seafood, and direct beach access. The informal atmosphere and friendly service create a welcoming environment for families and couples. Its central corniche location provides easy access to beaches, restaurants, and entertainment. The hotel represents good value for visitors seeking comfortable Mediterranean seaside stays without luxury resort prices.",
+    "shortDescription": "Three-star beachfront hotel on the corniche with sea views, seafood restaurant, and direct beach access.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Beachfront_city_hotel.jpg/1280px-Beachfront_city_hotel.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [27.2356, 31.3512]
+    },
+    "address": "Mediterranean Corniche, Marsa Matrouh, Matrouh Governorate",
+    "ticketPrice": 650,
+    "openingHours": "24/7 Check-in",
+    "rating": 3.9,
+    "tags": ["hotel", "three-star", "beachfront", "seafood", "corniche"],
+    "sources": ["https://en.wikipedia.org/wiki/Marsa_Matruh"]
+  },
+  {
+    "name": "El Alamein Commemoration Day",
+    "slug": "el-alamein-commemoration",
+    "type": "events",
+    "description": "The annual El Alamein Commemoration on October 23rd honors all soldiers who fought and died in the North African Campaign during World War II. The ceremony at El Alamein War Cemetery brings together representatives from Egypt, Britain, Commonwealth nations, Germany, Italy, and other countries whose soldiers are buried there. Wreath-laying ceremonies, military honors, and speeches remember the sacrifices made. The event promotes peace, reconciliation, and international understanding while acknowledging the historical significance of the battles that turned the tide of WWII. It's a solemn and moving tribute to all combatants.",
+    "shortDescription": "Annual WWII commemoration ceremony honoring fallen soldiers with international wreath-laying and tributes.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/El_Alamein_Cemetery.jpg/1280px-El_Alamein_Cemetery.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [28.9512, 30.8301]
+    },
+    "address": "El Alamein War Cemetery, Matrouh Governorate",
+    "ticketPrice": 0,
+    "openingHours": "October 23 annually, 10:00 AM - 2:00 PM",
+    "rating": 4.7,
+    "tags": ["commemoration", "WWII", "military", "international", "memorial", "annual"],
+    "sources": ["https://en.wikipedia.org/wiki/Second_Battle_of_El_Alamein"]
+  },
+  {
+    "name": "Siwa Dates Festival",
+    "slug": "siwa-dates-festival",
+    "type": "events",
+    "description": "The Siwa Dates Festival celebrates the annual date harvest, which is central to the oasis economy and culture. During harvest season, the festival features date tastings of various varieties, traditional date-based foods and sweets, and competitions for best quality dates. Siwan Berber cultural performances include traditional music, dance, and storytelling. Craftspeople demonstrate palm weaving and other traditional skills. The marketplace offers dates, olive oil, handicrafts, and traditional Siwan products. The festival attracts visitors interested in authentic oasis culture and provides economic opportunities for Siwan farmers and artisans while preserving cultural traditions.",
+    "shortDescription": "Annual harvest festival celebrating dates with tastings, Berber performances, crafts, and traditional culture.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Date_palm_harvest.jpg/1280px-Date_palm_harvest.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [25.5189, 29.2034]
+    },
+    "address": "Siwa Town Square, Matrouh Governorate",
+    "ticketPrice": 30,
+    "openingHours": "October annually, 10:00 AM - 9:00 PM",
+    "rating": 4.6,
+    "tags": ["festival", "harvest", "dates", "Berber culture", "traditional", "annual"],
+    "sources": ["https://en.wikipedia.org/wiki/Siwa_Oasis"]
+  }
+]

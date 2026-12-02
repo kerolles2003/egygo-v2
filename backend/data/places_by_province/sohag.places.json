@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Sohag National Museum",
+    "slug": "sohag-national-museum",
+    "type": "archaeological",
+    "description": "The Sohag National Museum, one of Egypt's newer regional museums, showcases the governorate's rich archaeological heritage in a modern, well-designed facility. Collections include Pharaonic artifacts from nearby Abydos and Akhmim, Greco-Roman objects, Coptic Christian art and manuscripts highlighting the region's early Christian significance, and Islamic-era pieces. The museum features interactive displays, multimedia presentations, and well-lit galleries that bring ancient objects to life. Special sections document Sohag's role in Egyptian religious history from pharaonic cults to early Christianity, making it an essential stop for understanding Upper Egypt's layered civilization.",
+    "shortDescription": "Modern museum featuring Pharaonic, Coptic, and Islamic artifacts with interactive displays and multimedia presentations.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Sohag_Museum.jpg/1280px-Sohag_Museum.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.6948, 26.5601]
+    },
+    "address": "El Kawther District, Sohag, Sohag Governorate",
+    "ticketPrice": 40,
+    "openingHours": "9:00 AM - 5:00 PM",
+    "rating": 4.5,
+    "tags": ["museum", "archaeology", "Pharaonic", "Coptic", "modern facility"],
+    "sources": ["https://en.wikipedia.org/wiki/Sohag"]
+  },
+  {
+    "name": "White Monastery (Deir Anba Shenouda)",
+    "slug": "white-monastery",
+    "type": "archaeological",
+    "description": "The White Monastery, named for its white limestone exterior, is one of Egypt's most important early Christian monuments, founded by Saint Shenouda in the 5th century CE. The monastery complex features a remarkable church with architectural elements resembling Pharaonic temples, including massive walls and a tripartite sanctuary. Beautiful Coptic frescoes, some recently restored, decorate interior walls. The monastery remains an active spiritual center with resident monks, a theological school, and pilgrimage destination for Coptic Christians. Its combination of architectural significance, religious importance, and continuous monastic tradition makes it invaluable for understanding Egyptian Christianity's development.",
+    "shortDescription": "5th-century Coptic monastery with temple-like architecture, restored frescoes, and active monastic community.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/White_Monastery.jpg/1280px-White_Monastery.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.7167, 26.4833]
+    },
+    "address": "Sohag-Akhmim Road, Sohag Governorate",
+    "ticketPrice": 50,
+    "openingHours": "8:00 AM - 5:00 PM",
+    "rating": 4.8,
+    "tags": ["monastery", "Coptic", "early Christian", "frescoes", "pilgrimage", "architecture"],
+    "sources": ["https://en.wikipedia.org/wiki/White_Monastery"]
+  },
+  {
+    "name": "Red Monastery (Deir Anba Bishay)",
+    "slug": "red-monastery",
+    "type": "archaeological",
+    "description": "The Red Monastery, constructed with red brick, stands near its companion White Monastery and dates to the same early Christian period. The monastery church contains some of Egypt's finest preserved Coptic wall paintings, recently conserved and revealing brilliant colors and detailed biblical scenes. The frescoes cover walls and ceilings with depictions of Christ, saints, and angels in a unique Egyptian Christian artistic style. Like the White Monastery, it remains an active religious institution with monks maintaining centuries-old traditions. Together, the Red and White Monasteries represent the pinnacle of early Coptic monastic architecture and art.",
+    "shortDescription": "Early Christian monastery famous for exceptionally preserved colorful Coptic frescoes covering walls and ceilings.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Red_Monastery.jpg/1280px-Red_Monastery.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.7234, 26.4789]
+    },
+    "address": "Sohag-Akhmim Road, Sohag Governorate",
+    "ticketPrice": 50,
+    "openingHours": "8:00 AM - 5:00 PM",
+    "rating": 4.7,
+    "tags": ["monastery", "Coptic", "frescoes", "early Christian", "art", "pilgrimage"],
+    "sources": ["https://en.wikipedia.org/wiki/Red_Monastery"]
+  },
+  {
+    "name": "Sohag Nile Corniche and Gardens",
+    "slug": "sohag-nile-corniche",
+    "type": "entertainment",
+    "description": "Sohag's Nile corniche offers a beautiful riverside environment for recreation and relaxation, featuring landscaped gardens, wide pedestrian paths, and family-friendly facilities. The waterfront promenade includes playgrounds for children, exercise equipment, seating areas with Nile views, and cafes serving refreshments. Traditional felucca boats provide peaceful sailing experiences, while modern coffee shops and restaurants cater to diverse tastes. Evening hours transform the corniche into a vibrant social space with families strolling, youth gathering, and everyone enjoying the cooler temperatures and river breezes. It exemplifies Upper Egyptian urban development's focus on public spaces.",
+    "shortDescription": "Riverside promenade with landscaped gardens, cafes, playgrounds, and felucca rides creating vibrant social atmosphere.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Nile_waterfront_promenade.jpg/1280px-Nile_waterfront_promenade.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.6912, 26.5534]
+    },
+    "address": "Corniche El Nile, Sohag, Sohag Governorate",
+    "ticketPrice": 0,
+    "openingHours": "Open 24 hours",
+    "rating": 4.4,
+    "tags": ["corniche", "Nile", "gardens", "recreation", "waterfront", "family"],
+    "sources": ["https://en.wikipedia.org/wiki/Sohag"]
+  },
+  {
+    "name": "Akhmim Cultural Center",
+    "slug": "akhmim-cultural-center",
+    "type": "entertainment",
+    "description": "The Akhmim Cultural Center promotes arts, culture, and community engagement in this historic city known for textile production. The center hosts theatrical performances, musical concerts, art exhibitions, and educational workshops. Its library provides resources for students and researchers, while performance spaces accommodate various cultural events. The center organizes programs preserving traditional Akhmim crafts including weaving and embroidery, offers courses in arts and music, and serves as a gathering place for cultural activities. It plays a vital role in maintaining cultural identity and providing creative outlets for community members.",
+    "shortDescription": "Community cultural center hosting performances, exhibitions, workshops, and programs preserving traditional crafts.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Cultural_center_building.jpg/1280px-Cultural_center_building.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.7456, 26.5667]
+    },
+    "address": "Akhmim, Sohag Governorate",
+    "ticketPrice": 10,
+    "openingHours": "10:00 AM - 9:00 PM",
+    "rating": 4.1,
+    "tags": ["cultural center", "arts", "performances", "workshops", "community", "crafts"],
+    "sources": ["https://en.wikipedia.org/wiki/Akhmim"]
+  },
+  {
+    "name": "Panorama Sohag Hotel",
+    "slug": "panorama-sohag-hotel",
+    "type": "hotels",
+    "description": "Panorama Sohag Hotel is a modern three-star property offering comfortable accommodations with good amenities in the heart of the city. The hotel features well-appointed rooms with air conditioning, satellite TV, and Wi-Fi, a restaurant serving Egyptian and international cuisine, and meeting facilities for business events. Its rooftop area provides city views, while the central location ensures easy access to the Nile corniche, museums, and commercial districts. The professional service and reasonable rates make it suitable for both tourists visiting nearby monasteries and archaeological sites and business travelers.",
+    "shortDescription": "Modern three-star hotel with comfortable rooms, restaurant, city views, and central location.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Modern_city_hotel.jpg/1280px-Modern_city_hotel.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.6967, 26.5589]
+    },
+    "address": "El Mahatta Street, Sohag, Sohag Governorate",
+    "ticketPrice": 480,
+    "openingHours": "24/7 Check-in",
+    "rating": 4.0,
+    "tags": ["hotel", "three-star", "modern", "central", "business"],
+    "sources": ["https://en.wikipedia.org/wiki/Sohag"]
+  },
+  {
+    "name": "Al Salam Hotel Sohag",
+    "slug": "al-salam-hotel-sohag",
+    "type": "hotels",
+    "description": "Al Salam Hotel provides budget-friendly accommodations for travelers exploring Sohag's rich Coptic heritage and archaeological sites. The two-star hotel offers basic but clean rooms with essential amenities including air conditioning and private bathrooms. A small restaurant serves Egyptian breakfast and simple meals. The friendly staff can arrange transportation to the White and Red Monasteries and other attractions. While facilities are modest, the hotel's affordable rates, helpful service, and proximity to transportation hubs make it practical for budget-conscious travelers and religious pilgrims visiting the area's historic monasteries.",
+    "shortDescription": "Budget hotel with basic clean rooms and helpful staff arranging monastery tours at affordable rates.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Budget_traveler_hotel.jpg/1280px-Budget_traveler_hotel.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.6934, 26.5612]
+    },
+    "address": "Al Kawther Street, Sohag, Sohag Governorate",
+    "ticketPrice": 280,
+    "openingHours": "24/7 Check-in",
+    "rating": 3.4,
+    "tags": ["hotel", "budget", "affordable", "monastery tours", "pilgrimage"],
+    "sources": ["https://en.wikipedia.org/wiki/Sohag"]
+  },
+  {
+    "name": "Sohag International Book Fair",
+    "slug": "sohag-book-fair",
+    "type": "events",
+    "description": "The Sohag International Book Fair is an annual cultural event promoting reading, literacy, and intellectual exchange in Upper Egypt. The week-long fair brings together publishers from across Egypt and the Arab world, offering books on diverse subjects at discounted prices. Author signings, poetry readings, panel discussions on literary topics, and children's storytelling sessions create a vibrant cultural atmosphere. Educational workshops for students and aspiring writers provide learning opportunities. The fair has become an important cultural institution, making books accessible to Sohag residents and fostering a culture of reading and learning in the community.",
+    "shortDescription": "Annual book fair featuring publishers, author signings, literary discussions, and educational workshops.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Book_fair_exhibition.jpg/1280px-Book_fair_exhibition.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.6978, 26.5601]
+    },
+    "address": "Sohag Exhibition Center, Sohag Governorate",
+    "ticketPrice": 10,
+    "openingHours": "January annually, 10:00 AM - 9:00 PM",
+    "rating": 4.3,
+    "tags": ["book fair", "culture", "literature", "education", "publishers", "annual"],
+    "sources": ["https://en.wikipedia.org/wiki/Sohag_Governorate"]
+  },
+  {
+    "name": "Monastery Pilgrimage Week",
+    "slug": "monastery-pilgrimage-week",
+    "type": "events",
+    "description": "The annual Monastery Pilgrimage Week celebrates the feast days of Saint Shenouda and other Coptic saints associated with Sohag's monasteries. Thousands of Coptic Christians from across Egypt and abroad make pilgrimages to the White and Red Monasteries for prayers, religious ceremonies, and spiritual renewal. The week features special liturgies, processions, hymn singing, and religious lectures. Pilgrims camp around the monasteries, creating a temporary spiritual community. The event represents the living continuation of Egyptian Christianity's ancient monastic traditions and provides powerful expressions of faith that connect modern believers to their religious heritage.",
+    "shortDescription": "Annual Coptic pilgrimage with religious ceremonies, liturgies, and spiritual gatherings at historic monasteries.",
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Religious_pilgrimage_gathering.jpg/1280px-Religious_pilgrimage_gathering.jpg"
+    ],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.7201, 26.4811]
+    },
+    "address": "White and Red Monasteries, Sohag Governorate",
+    "ticketPrice": 0,
+    "openingHours": "July annually (dates vary), all day",
+    "rating": 4.6,
+    "tags": ["pilgrimage", "Coptic", "religious", "monastery", "spiritual", "annual"],
+    "sources": ["https://en.wikipedia.org/wiki/White_Monastery"]
+  }
+]
