@@ -44,7 +44,7 @@ const run = async () => {
       ? raw
       : Object.values(Object.values(raw)[0] || {}).flat();
     {
-      for (const { coordinates: c, location, currency, province, ...place } of places_) {
+      for (const { coordinates: c, location, province, ...place } of places_) {
         const coordinates = c || location?.coordinates;
         try {
           await Place.updateOne(

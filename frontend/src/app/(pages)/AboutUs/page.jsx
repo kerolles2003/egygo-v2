@@ -26,7 +26,7 @@ export default function AboutUs() {
     },
     {
       name: 'Kerolles Sobhy',
-      role: 'Backend Developer',
+      role: 'Team Lead · Full-Stack & AI',
       icon: '⚙️',
       image: '/images/team/kero.jpeg',
       color: '#68a063',

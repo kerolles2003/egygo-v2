@@ -579,11 +579,11 @@ class GuideService {
    */
   async listGuidesByProvince(provinceSlug, filters = {}) {
     // Import province repository to get province by slug
-    const { default: provinceRepository } = await import(
+    const { findBySlug } = await import(
       "../repositories/provinceRepository.js"
     );
 
-    const province = await provinceRepository.findBySlug(provinceSlug);
+    const province = await findBySlug(provinceSlug);
     if (!province) {
       throw new Error("Province not found");
     }

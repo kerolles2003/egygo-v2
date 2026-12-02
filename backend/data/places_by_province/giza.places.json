@@ -309,6 +309,7 @@
         },
         "address": "Cairo-Alexandria Desert Road, Giza",
         "ticketPrice": 400,
+        "currency": "EGP",
         "openingHours": "9:00 AM - 6:00 PM",
         "rating": 4.9,
         "tags": ["museum", "ancient-egypt", "tutankhamun", "artifacts"],
